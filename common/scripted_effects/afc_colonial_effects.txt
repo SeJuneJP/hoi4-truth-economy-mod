@@ -1,0 +1,97 @@
+# COUNTRY scope. One shared timer; reaching either cap never overflows it.
+afc_gain_exploitation_bonus = {
+	add_to_variable = { afc_construction_bonus = 0.05 }
+	clamp_variable = { var = afc_construction_bonus min = 0 max = 0.20 }
+	add_to_variable = { afc_exploitation_days = 30 }
+	clamp_variable = { var = afc_exploitation_days min = 0 max = 120 }
+	afc_refresh_construction_bonus = yes
+}
+
+# Keep independent sources, clamp only their displayed/applied sum.
+afc_refresh_construction_bonus = {
+	set_variable = { afc_total_construction_bonus = afc_construction_bonus }
+	if = {
+		limit = { check_variable = { afc_subject_days > 0 } }
+		add_to_variable = { afc_total_construction_bonus = 0.15 }
+	}
+	clamp_variable = { var = afc_total_construction_bonus min = 0 max = 0.30 }
+	if = {
+		limit = { check_variable = { afc_total_construction_bonus > 0 } }
+		add_dynamic_modifier = { modifier = afc_colonial_exploitation }
+		force_update_dynamic_modifier = yes
+	}
+	if = {
+		limit = { check_variable = { afc_total_construction_bonus = 0 } }
+		remove_dynamic_modifier = { modifier = afc_colonial_exploitation }
+	}
+}
+
+# COUNTRY scope. Called once per country by on_daily, not in every_country.
+afc_tick_exploitation_bonus = {
+	if = {
+		limit = { check_variable = { afc_exploitation_days > 0 } }
+		subtract_from_variable = { afc_exploitation_days = 1 }
+		if = {
+			limit = { check_variable = { afc_exploitation_days = 0 } }
+			set_variable = { afc_construction_bonus = 0 }
+			afc_refresh_construction_bonus = yes
+		}
+	}
+}
+
+# COUNTRY scope. Scan only our controlled states; each state has one controller.
+afc_check_colonial_uprisings = {
+	save_event_target_as = afc_colonizer
+	every_controlled_state = {
+		limit = {
+			is_on_continent = africa
+			is_controlled_by = event_target:afc_colonizer
+			has_state_flag = afc_labor_exploitation_used
+			NOT = { is_core_of = event_target:afc_colonizer }
+			NOT = { resistance < 50 }
+			has_resistance = yes
+		}
+		save_event_target_as = afc_uprising_state
+		# The engine identifies which core country this resistance belongs to.
+		# Includes countries not yet on the map; exactly one occupied tag matches.
+		every_possible_country = {
+			limit = {
+				event_target:afc_uprising_state = {
+					occupied_country_tag = PREV
+					is_core_of = PREV
+				}
+			}
+			save_event_target_as = afc_liberated_country
+			set_temp_variable = { afc_was_independent = 0 }
+			if = {
+				limit = { exists = yes is_subject = no }
+				set_temp_variable = { afc_was_independent = 1 }
+			}
+			# Transfer precisely this country's African cores still in our hands.
+			# Do not use release: it can include states outside the chosen scope.
+			every_core_state = {
+				limit = {
+					is_on_continent = africa
+					is_controlled_by = event_target:afc_colonizer
+				}
+				event_target:afc_liberated_country = { transfer_state = PREV }
+			}
+			if = {
+				limit = { is_subject_of = event_target:afc_colonizer }
+				event_target:afc_colonizer = {
+					set_autonomy = {
+						target = event_target:afc_liberated_country
+						autonomy_state = autonomy_free
+						end_wars = no
+						end_civil_wars = no
+					}
+				}
+			}
+			if = {
+				limit = { check_variable = { afc_was_independent = 0 } }
+				afc_grant_independence_reconstruction = yes
+			}
+			event_target:afc_colonizer = { country_event = { id = afc_colonial.1 } }
+		}
+	}
+}

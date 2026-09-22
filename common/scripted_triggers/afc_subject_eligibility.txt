@@ -1,0 +1,18 @@
+# Only tiers whose next step REMAINS a subject may be exploited.
+# Highest tiers (including dominions) must use independence paths instead.
+afc_eligible_exploitation_subject = {
+ is_subject = yes
+ NOT = { has_country_flag = afc_transition_active }
+ OR = {
+  has_autonomy_state = autonomy_collaboration_government
+  has_autonomy_state = autonomy_integrated_puppet
+  has_autonomy_state = autonomy_puppet
+  has_autonomy_state = autonomy_colony
+  has_autonomy_state = autonomy_reichskommissariat
+  has_autonomy_state = autonomy_volkskommissariat
+  has_autonomy_state = autonomy_reichsprotectorate
+  has_autonomy_state = autonomy_wtt_imperial_protectorate
+  has_autonomy_state = autonomy_wtt_imperial_associate
+  has_autonomy_state = autonomy_sea_integrated_warlord_subject
+ }
+}

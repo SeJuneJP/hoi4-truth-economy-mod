@@ -1,0 +1,48 @@
+on_actions = {
+    # on_startup has no implicit country scope. Initialize from every country
+    # so the economy cache and rankings are built before decisions are shown.
+    on_startup = {
+        effect = {
+            every_country = {
+                limit = { afc_econ_country = yes }
+                afc_econ_initialize = yes
+            }
+        }
+    }
+    on_daily = {
+        effect = {
+            afc_econ_initialize = yes
+            if = {
+                limit = { afc_econ_country = yes }
+                afc_econ_refresh_country = yes
+                # Independent seven-day counter; does not depend on a tag surviving.
+                add_to_variable = { afc_econ_rank_days = 1 }
+                if = {
+                    limit = { check_variable = { afc_econ_rank_days > 6 } }
+                    afc_econ_rank_country = yes
+                    set_variable = { afc_econ_rank_days = 0 }
+                }
+            }
+        }
+    }
+    on_state_control_changed = {
+        effect = {
+            if = {
+                limit = { has_global_flag = afc_econ_initialized }
+                FROM.FROM = { clr_state_flag = afc_econ_cached }
+                if = {
+                    limit = { afc_econ_country = yes }
+                    set_country_flag = afc_econ_dirty
+                    afc_econ_refresh_country = yes
+                }
+                FROM = {
+                    if = {
+                        limit = { NOT = { tag = ANT } }
+                        set_country_flag = afc_econ_dirty
+                        afc_econ_refresh_country = yes
+                    }
+                }
+            }
+        }
+    }
+}

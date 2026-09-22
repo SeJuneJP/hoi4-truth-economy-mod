@@ -1,0 +1,84 @@
+afc_antarctica_category = {
+    afc_antarctica_immigration = {
+        icon = generic_prepare_civil_war
+        state_target = any_owned_state
+        cost = 0
+        ai_hint_pp_cost = 30
+        custom_cost_trigger = { has_political_power > 29.999 }
+        custom_cost_text = afc_cost_pp_30
+        target_root_trigger = { afc_antarctica_coastal_country = yes has_political_power > 29.999 }
+        target_trigger = { FROM = { afc_antarctica_migration_target = yes } }
+        visible = { FROM = { afc_antarctica_migration_target = yes } }
+        available = {
+            has_political_power > 29.999
+            any_owned_state = { afc_antarctica_migration_source = yes }
+        }
+        complete_effect = {
+            custom_effect_tooltip = afc_antarctica_immigration_tt
+            hidden_effect = { afc_antarctica_migrate = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    afc_antarctica_expedition = {
+        icon = generic_prepare_civil_war
+        state_target = yes
+        cost = 0
+        ai_hint_pp_cost = 200
+        custom_cost_trigger = { has_political_power > 199.999 }
+        custom_cost_text = afc_cost_pp_200
+        target_root_trigger = { afc_antarctica_coastal_country = yes }
+        target_trigger = { FROM = { afc_antarctica_open = yes } }
+        visible = { afc_antarctica_coastal_country = yes FROM = { afc_antarctica_open = yes } }
+        available = { has_political_power > 199 }
+        complete_effect = {
+            custom_effect_tooltip = afc_antarctica_start_tt
+            hidden_effect = { afc_antarctica_start = yes }
+        }
+        ai_will_do = { factor = 1 }
+    }
+    afc_antarctica_cancel_expedition = {
+        icon = generic_prepare_civil_war
+        state_target = yes
+        cost = 0
+        custom_cost_text = afc_cost_refund_200
+        target_trigger = { FROM = { afc_antarctica_my_reservation = yes } }
+        visible = { FROM = { afc_antarctica_my_reservation = yes } }
+        complete_effect = {
+            custom_effect_tooltip = afc_antarctica_cancel_tt
+            hidden_effect = { afc_antarctica_cancel = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+    afc_antarctica_incorporate = {
+        icon = generic_nationalism
+        state_target = any_owned_state
+        cost = 0
+        ai_hint_pp_cost = 50
+        custom_cost_trigger = { has_political_power > 49 }
+        custom_cost_text = afc_cost_pp_50
+        target_trigger = { FROM = { afc_antarctica_can_core = yes } }
+        visible = { FROM = { afc_antarctica_can_core = yes } }
+        available = { has_political_power > 49 }
+        complete_effect = { afc_antarctica_core = yes }
+        ai_will_do = { factor = 1 }
+    }
+}
+afc_antarctica_rapid_category = {
+    afc_antarctica_rapid = {
+        icon = generic_prepare_civil_war
+        state_target = yes
+        cost = 0
+        ai_hint_pp_cost = 300
+        custom_cost_trigger = { has_political_power > 299 }
+        custom_cost_text = afc_cost_pp_300
+        target_root_trigger = { afc_antarctica_coastal_country = yes }
+        target_trigger = { FROM = { afc_antarctica_open = yes } }
+        visible = { afc_antarctica_coastal_country = yes FROM = { afc_antarctica_open = yes } }
+        available = { has_political_power > 299 }
+        complete_effect = {
+            custom_effect_tooltip = afc_antarctica_instant_tt
+            hidden_effect = { afc_antarctica_instant = yes }
+        }
+        ai_will_do = { factor = 0 }
+    }
+}

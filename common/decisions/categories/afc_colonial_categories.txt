@@ -1,0 +1,23 @@
+afc_colonial_administration = {
+	icon = generic_construction
+	visible = {
+		NOT = { tag = ANT }
+		OR = {
+			any_controlled_state = {
+				is_on_continent = africa
+				NOT = { is_core_of = ROOT }
+			}
+			check_variable = { afc_exploitation_days > 0 }
+		}
+	}
+}
+afc_subject_administration = {
+	icon = generic_construction
+	visible = {
+		NOT = { tag = ANT }
+		OR = {
+			any_subject_country = { afc_eligible_exploitation_subject = yes }
+			AND = { original_tag = ENG any_subject_country = { always = yes } }
+		}
+	}
+}

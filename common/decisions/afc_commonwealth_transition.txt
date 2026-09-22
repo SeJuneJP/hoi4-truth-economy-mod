@@ -1,0 +1,34 @@
+afc_subject_administration = {
+	afc_begin_independence_transition = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { original_tag = ENG }
+		target_trigger = {
+			ROOT = { original_tag = ENG }
+			FROM = {
+				NOT = { tag = CAN }
+				exists = yes
+				is_subject_of = ROOT
+				NOT = { has_country_flag = afc_transition_used }
+			}
+		}
+		available = {
+			original_tag = ENG
+			FROM = {
+				NOT = { tag = CAN }
+				exists = yes
+				is_subject_of = ROOT
+				NOT = { has_country_flag = afc_transition_used }
+				NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+			}
+		}
+		cost = 200
+		fire_only_once = no
+		complete_effect = {
+			custom_effect_tooltip = afc_transition_effect_tt
+			hidden_effect = { afc_begin_transition_effect = yes }
+		}
+		ai_will_do = { factor = 0 }
+	}
+}
+

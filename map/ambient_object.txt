@@ -1,0 +1,193 @@
+type={
+	type="ambient_wind_entity"
+	use_animation=no
+	always_visible=yes
+	object={
+		name="ambient_wind"
+		position={
+			0 0 256.00000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+}
+type={
+	type="ambient_water_entity"
+	use_animation=no
+	scale=10.000000
+	object={
+		name="ambient_water"
+		position={
+			420.09 10 638.67000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			1234.89 10 663.44000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			2541.13984 10 626.87000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			4201.61952 10 614.56000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			685.15 10 1264.29000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			100 10 1256.00000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			3865.32992 10 811.21996 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			5217.91008 10 1261.38000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			5465.92 10 815.67000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			205.11 10 1773.91008 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			1773.60992 10 1551.37000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			2224.79008 10 1524.60000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			5315.16 10 1584.67008 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+	object={
+		name="ambient_water"
+		position={
+			2427.3 10 1911.70000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+}
+type={
+	type="frame_border_entity"
+	use_animation=no
+	scale=100.000000
+	always_visible=yes
+	object={
+		name="frame_border_entity_top"
+		position={
+			0 0 2446.00000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+}
+
+type={
+	type="frame_border_logo_entity"
+	use_animation=no
+	scale=300.000000
+	always_visible=yes
+	object={
+		name="frame_border_logo_entity_top"
+		position={
+			3000 -1 2386.00000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+}
+
+type={
+	type="chinese_wall_entity"
+	use_animation=no
+	scale=0.200000
+	always_visible=yes
+	dlc_allowed = { has_dlc = "No Compromise, No Surrender" }
+	object={
+		name="chinese_wall"
+		position={
+			-0.5 0 1280.00000 
+		}
+		rotation={
+			0 0 0 
+		}
+	}
+}

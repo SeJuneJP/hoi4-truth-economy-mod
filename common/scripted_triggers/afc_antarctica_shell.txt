@@ -1,0 +1,9 @@
+afc_antarctica_normal_diplomacy = {
+    NOT = { tag = ANT }
+    FROM = { NOT = { tag = ANT } }
+}
+DIPLOMACY_WAR_ENABLE_TRIGGER = { afc_antarctica_normal_diplomacy = yes }
+DIPLOMACY_NONAGGRESSIONPACT_ENABLE_TRIGGER = { afc_antarctica_normal_diplomacy = yes }
+DIPLOMACY_IMPROVERELATION_ENABLE_TRIGGER = { afc_antarctica_normal_diplomacy = yes }
+DIPLOMACY_SEND_ATTACHE_ENABLE_TRIGGER = { afc_antarctica_normal_diplomacy = yes }
+DIPLOMACY_OFFER_AIR_BASE_ACCESS_ENABLE_TRIGGER = { afc_antarctica_normal_diplomacy = yes }

@@ -1,0 +1,10 @@
+scripted_gui = {
+    afc_antarctica_shell_view = {
+        context_type = selected_country_context
+        parent_window_token = selected_country_view
+        window_name = afc_antarctica_shell_view
+        visible = { tag = ANT }
+        ai_enabled = { always = no }
+        effects = { afc_shell_block_click = { } }
+    }
+}

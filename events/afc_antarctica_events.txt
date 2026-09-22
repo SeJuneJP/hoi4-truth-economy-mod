@@ -1,0 +1,19 @@
+add_namespace = afc_antarctica
+country_event = {
+    id = afc_antarctica.1
+    title = afc_antarctica_penguins_title
+    desc = afc_antarctica_penguins_desc
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    immediate = { add_political_power = 50 add_stability = 0.05 }
+    option = { name = afc_antarctica_penguins_ok }
+}
+
+country_event = {
+    id = afc_antarctica.2
+    title = afc_antarctica_unifier_title
+    desc = afc_antarctica_unifier_desc
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = { name = afc_antarctica_unifier_ok }
+}

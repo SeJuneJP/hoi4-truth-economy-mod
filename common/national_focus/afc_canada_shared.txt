@@ -1,0 +1,747 @@
+# User draft mapping: docs/canada/implementation-plan.md
+
+shared_focus = {
+	id = afc_can_a01
+	icon = GFX_focus_generic_diplomatic_treaty
+	x = 70
+	y = 0
+	cost = 5.000000000
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+	}
+	bypass = { is_subject = no }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_political_power = 150
+		set_country_flag = afc_can_sovereignty_started
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.1 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_a02
+	icon = GFX_focus_generic_self_management
+	x = 70
+	y = 1
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_a01
+	}
+	available = {
+		tag = CAN
+		OR = { is_subject = no is_subject_of = ENG }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_stability = 0.10
+	}
+}
+
+shared_focus = {
+	id = afc_can_a03
+	icon = GFX_goal_generic_political_pressure
+	x = 70
+	y = 2
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_a02
+	}
+	available = {
+		tag = CAN
+		OR = { is_subject = no is_subject_of = ENG }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_political_power = 150
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.3 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_a04
+	icon = GFX_goal_generic_neutrality_focus
+	x = 70
+	y = 3
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_a03
+	}
+	available = {
+		tag = CAN
+		OR = { is_subject = no is_subject_of = ENG }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_political_power = 25
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.4 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_b01
+	icon = GFX_goal_generic_major_alliance
+	x = 64
+	y = 2
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_a02
+	}
+	available = {
+		tag = CAN
+		OR = { is_subject = no is_subject_of = ENG }
+		ENG = { exists = yes }
+		NOT = { has_war_with = ENG }
+		date > 1937.4.30
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_political_power = 25
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.5 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_b02
+	icon = GFX_focus_generic_concessions
+	x = 64
+	y = 3
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_b01
+	}
+	available = {
+		tag = CAN
+		OR = { is_subject = no is_subject_of = ENG }
+		NOT = { has_war_with = ENG }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_stability = 0.10
+	}
+}
+
+shared_focus = {
+	id = afc_can_b03
+	icon = GFX_goal_generic_propaganda
+	x = 64
+	y = 4
+	cost = 1.000000000
+	prerequisite = {
+		focus = afc_can_b02
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		ENG = { has_war_with = GER }
+	}
+	bypass = { OR = { is_subject = no has_war_with = GER } }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_political_power = 50
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.7 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_b04
+	icon = GFX_goal_generic_national_unity
+	x = 64
+	y = 5
+	cost = 2.000000000
+	prerequisite = {
+		focus = afc_can_b03
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		ENG = { has_war_with = GER }
+	}
+	bypass = { is_subject = no }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_war_support = 0.10
+	}
+}
+
+shared_focus = {
+	id = afc_can_c01
+	icon = GFX_goal_generic_trade
+	x = 76
+	y = 2
+	cost = 1.000000000
+	prerequisite = {
+		focus = afc_can_a02
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+	}
+	bypass = { is_subject = no }
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.9 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_c02
+	icon = GFX_goal_generic_construct_civ_factory
+	x = 75
+	y = 3
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_c01
+	}
+	mutually_exclusive = {
+		focus = afc_can_c03
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		NOT = { has_country_flag = afc_transition_active }
+	}
+	bypass = { is_subject = no }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_2_tt hidden_effect = { add_to_variable = { afc_can_p = 2 } afc_can_progress_changed = yes } }
+		ENG = { add_offsite_building = { type = industrial_complex level = 2 } }
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.10 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_c03
+	icon = GFX_goal_generic_military_deal
+	x = 77
+	y = 3
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_c01
+	}
+	mutually_exclusive = {
+		focus = afc_can_c02
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		NOT = { has_country_flag = afc_transition_active }
+	}
+	bypass = { is_subject = no }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_2_tt hidden_effect = { add_to_variable = { afc_can_p = 2 } afc_can_progress_changed = yes } }
+		ENG = { add_offsite_building = { type = arms_factory level = 2 } }
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.11 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_c04
+	icon = GFX_focus_generic_treaty
+	x = 76
+	y = 4
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_c02
+		focus = afc_can_c03
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+	}
+	bypass = { is_subject = no }
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		if = { limit = { is_subject_of = ENG } custom_effect_tooltip = afc_can_progress_1_tt hidden_effect = { add_to_variable = { afc_can_p = 1 } afc_can_progress_changed = yes } }
+		add_stability = 0.10
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.12 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_d01
+	icon = GFX_goal_generic_construction
+	x = 58
+	y = 2
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_a02
+	}
+	available = {
+		tag = CAN
+		
+		any_owned_state = {
+			is_owned_by = CAN
+			is_controlled_by = CAN
+			is_core_of = CAN
+			is_on_continent = north_america
+			free_building_slots = { building = arms_factory size > 1 include_locked = yes }
+		}
+	}
+	cancelable = yes
+	cancel_if_invalid = no
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		random_owned_state = {
+			limit = {
+				is_owned_by = CAN
+				is_controlled_by = CAN
+				is_core_of = CAN
+				is_on_continent = north_america
+				free_building_slots = { building = arms_factory size > 1 include_locked = yes }
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		}
+	}
+}
+
+shared_focus = {
+	id = afc_can_d02
+	icon = GFX_goal_generic_air_doctrine
+	x = 57
+	y = 3
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_d01
+	}
+	available = {
+		tag = CAN
+		date > 1939.11.30
+		ENG = { exists = yes }
+		NOT = { has_war_with = ENG }
+		OR = { is_in_faction_with = ENG any_enemy_country = { has_war_with = ENG } }
+		any_owned_state = {
+			is_owned_by = CAN
+			is_controlled_by = CAN
+			is_core_of = CAN
+			is_on_continent = north_america
+			free_building_slots = { building = arms_factory size > 1 include_locked = yes }
+		}
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		random_owned_state = {
+			limit = {
+				is_owned_by = CAN
+				is_controlled_by = CAN
+				is_core_of = CAN
+				is_on_continent = north_america
+				free_building_slots = { building = arms_factory size > 1 include_locked = yes }
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+		}
+		
+		air_experience = 25
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.14 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_d03
+	icon = GFX_goal_generic_navy_anti_submarine
+	x = 59
+	y = 3
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_d01
+	}
+	available = {
+		tag = CAN
+		has_war = yes
+		any_owned_state = {
+			is_owned_by = CAN
+			is_controlled_by = CAN
+			is_core_of = CAN
+			is_on_continent = north_america
+			is_coastal = yes
+			free_building_slots = { building = dockyard size > 1 include_locked = yes }
+		}
+	}
+	cancelable = yes
+	cancel_if_invalid = no
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		random_owned_state = {
+			limit = {
+				is_owned_by = CAN
+				is_controlled_by = CAN
+				is_core_of = CAN
+				is_on_continent = north_america
+				is_coastal = yes
+				free_building_slots = { building = dockyard size > 1 include_locked = yes }
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = dockyard level = 2 instant_build = yes }
+		}
+		
+		navy_experience = 15
+		if = { limit = { ENG = { exists = yes } any_enemy_country = { has_war_with = ENG } } ENG = { country_event = { id = afc_can.15 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_d04
+	icon = GFX_goal_generic_production2
+	x = 58
+	y = 4
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_d02
+	}
+	prerequisite = {
+		focus = afc_can_d03
+	}
+	available = {
+		tag = CAN
+		date > 1940.3.31
+		has_war = yes
+		any_owned_state = {
+			is_owned_by = CAN
+			is_controlled_by = CAN
+			is_core_of = CAN
+			is_on_continent = north_america
+			free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+		}
+	}
+	cancelable = yes
+	cancel_if_invalid = no
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		random_owned_state = {
+			limit = {
+				is_owned_by = CAN
+				is_controlled_by = CAN
+				is_core_of = CAN
+				is_on_continent = north_america
+				free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+			}
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		}
+		
+		army_experience = 15
+		if = { limit = { ENG = { exists = yes } any_enemy_country = { has_war_with = ENG } } ENG = { country_event = { id = afc_can.16 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_e01
+	icon = GFX_goal_generic_positive_trade_relations
+	x = 82
+	y = 3
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_a03
+	}
+	available = {
+		tag = CAN
+		USA = { exists = yes is_subject = no NOT = { has_war_with = CAN } NOT = { has_war_with = ENG } }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_political_power = 50
+		diplomatic_relation = { country = USA relation = non_aggression_pact active = yes }
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.17 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_e02
+	icon = GFX_focus_generic_home_defense
+	x = 82
+	y = 4
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_e01
+	}
+	available = {
+		tag = CAN
+		USA = { exists = yes is_subject = no NOT = { has_war_with = CAN } NOT = { has_war_with = ENG } }
+		date > 1940.7.31
+		has_war_with = GER
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_stability = 0.10
+		USA = { give_guarantee = CAN }
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.18 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_e03
+	icon = GFX_focus_generic_military_mission
+	x = 82
+	y = 5
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_e02
+	}
+	available = {
+		tag = CAN
+		USA = { exists = yes is_subject = no NOT = { has_war_with = CAN } NOT = { has_war_with = ENG } }
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_political_power = 100
+		army_experience = 25
+		air_experience = 25
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.19 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_e04
+	icon = GFX_goal_generic_alliance
+	x = 82
+	y = 6
+	cost = 21.428571429
+	prerequisite = {
+		focus = afc_can_e03
+	}
+	available = {
+		tag = CAN
+		USA = { exists = yes is_subject = no NOT = { has_war_with = CAN } NOT = { has_war_with = ENG } }
+		NOT = { any_country = { is_in_faction_with = USA has_war_with = CAN } }
+		OR = { is_subject = no is_subject_of = ENG }
+		NOT = { is_faction_leader = yes }
+	}
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_political_power = 50
+		afc_can_north_america = yes
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.20 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_f01
+	icon = GFX_goal_generic_territory_or_war
+	x = 68
+	y = 6
+	cost = 1.000000000
+	prerequisite = {
+		focus = afc_can_a04
+	}
+	prerequisite = {
+		focus = afc_can_b04
+	}
+	mutually_exclusive = {
+		focus = afc_can_f02
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		ENG = { has_war_with = GER }
+		NOT = { is_in_faction_with = GER }
+	}
+	bypass = { is_subject = no }
+	cancelable = no
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		country_event = { id = afc_can.100 }
+	}
+}
+
+shared_focus = {
+	id = afc_can_f02
+	icon = GFX_focus_generic_diplomatic_treaty
+	x = 72
+	y = 6
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_a04
+	}
+	prerequisite = {
+		focus = afc_can_c04
+	}
+	mutually_exclusive = {
+		focus = afc_can_f01
+	}
+	available = {
+		tag = CAN
+		is_subject_of = ENG
+		ENG = { exists = yes }
+		ENG = { exists = yes NOT = { has_war_with = CAN } }
+		NOT = { any_country = { is_in_faction_with = ENG has_war_with = CAN } }
+		check_variable = { afc_can_p > 3 }
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		NOT = { has_completed_focus = afc_can_e01 }
+	}
+	bypass = { OR = { is_subject = no has_country_flag = afc_can_transition } }
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		set_country_flag = afc_can_treaty_pending
+		ENG = { country_event = { id = afc_can.200 days = 1 } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_f03
+	icon = GFX_goal_generic_scientific_exchange
+	x = 70
+	y = 7
+	cost = 5.000000000
+	prerequisite = {
+		focus = afc_can_f01
+		focus = afc_can_f02
+	}
+	available = {
+		tag = CAN
+		is_subject = no
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_political_power = 150
+		add_stability = 0.10
+		if = { limit = { ENG = { exists = yes }  } ENG = { country_event = { id = afc_can.23 days = 1 } } }
+	}
+}
+
+shared_focus = {
+	id = afc_can_f04
+	icon = GFX_goal_generic_construction2
+	x = 70
+	y = 8
+	cost = 10.000000000
+	prerequisite = {
+		focus = afc_can_f03
+	}
+	available = {
+		tag = CAN
+		is_subject = no
+		any_owned_state = {
+			is_owned_by = CAN
+			is_controlled_by = CAN
+			is_core_of = CAN
+			is_on_continent = north_america
+			free_building_slots = { building = industrial_complex size > 3 include_locked = yes }
+		}
+	}
+	cancelable = yes
+	cancel_if_invalid = yes
+	continue_if_invalid = no
+	available_if_capitulated = no
+	ai_will_do = { factor = 8 modifier = { factor = 1.5 has_war = no } modifier = { factor = 2 has_country_flag = afc_can_sovereignty_started } }
+	completion_reward = {
+		add_political_power = 125
+		random_owned_state = {
+			limit = {
+				is_owned_by = CAN
+				is_controlled_by = CAN
+				is_core_of = CAN
+				is_on_continent = north_america
+				free_building_slots = { building = industrial_complex size > 3 include_locked = yes }
+			}
+			add_extra_state_shared_building_slots = 4
+			add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+		}
+	}
+}

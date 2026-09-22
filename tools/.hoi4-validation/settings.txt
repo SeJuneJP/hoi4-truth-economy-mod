@@ -1,0 +1,4 @@
+language="l_english"
+graphics={ size={ x=1280 y=720 } fullScreen=no borderless=no refreshRate=60 max_refresh_rate=30 }
+master_volume=0
+music_volume=0

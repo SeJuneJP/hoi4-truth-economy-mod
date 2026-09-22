@@ -1,0 +1,13 @@
+# Generated runtime packages and validation output
+build/
+
+# Local Python and map dependency caches
+tools/.debug-deps/
+tools/.map-deps/
+tools/__pycache__/
+**/__pycache__/
+**/.pytest_cache/
+
+# Local editor artifacts
+tools/focus-editor/node_modules/
+tools/focus-editor/test-results/

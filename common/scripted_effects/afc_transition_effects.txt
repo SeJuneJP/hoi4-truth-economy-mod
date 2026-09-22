@@ -1,0 +1,90 @@
+# Overlord COUNTRY scope; FROM is the selected subject.
+afc_begin_transition_effect = {
+	FROM = {
+		set_country_flag = afc_transition_active
+		set_country_flag = afc_transition_used
+		set_variable = { afc_transition_overlord = ROOT }
+	}
+	set_autonomy = {
+		target = FROM
+		autonomy_state = afc_autonomy_transition
+		freedom_level = 0.5
+		end_wars = no
+		end_civil_wars = no
+	}
+	FROM = {
+		# manpower_k is the available pool in thousands; convert to people.
+		set_variable = { afc_transition_manpower = manpower_k }
+		multiply_variable = { afc_transition_manpower = 150 }
+		round_variable = afc_transition_manpower
+		ROOT = { add_manpower = FROM.afc_transition_manpower }
+		multiply_variable = { afc_transition_manpower = -1 }
+		add_manpower = afc_transition_manpower
+		country_event = { id = afc_transition.1 days = 360 }
+	}
+	afc_refresh_administration_cost = yes
+}
+
+# Recompute from actual subjects, avoiding leaked or duplicated PP costs.
+afc_refresh_administration_cost = {
+	set_variable = { afc_administration_pp = 0 }
+	every_subject_country = {
+		limit = {
+			has_country_flag = afc_transition_active
+			NOT = { has_country_flag = afc_can_transition }
+			has_autonomy_state = afc_autonomy_transition
+			is_subject_of = var:afc_transition_overlord
+		}
+		PREV = { subtract_from_variable = { afc_administration_pp = 1 } }
+	}
+	# Canada contributes its negotiated rate instead of the legacy flat 1 PP.
+	if = {
+		limit = { tag = ENG CAN = { is_subject_of = ENG has_country_flag = afc_can_transition has_autonomy_state = afc_autonomy_transition } }
+		subtract_from_variable = { afc_administration_pp = CAN.afc_can_admin }
+	}
+	if = {
+		limit = { check_variable = { afc_administration_pp < 0 } }
+		add_dynamic_modifier = { modifier = afc_administration_cost }
+		force_update_dynamic_modifier = yes
+	}
+	if = {
+		limit = { check_variable = { afc_administration_pp = 0 } }
+		remove_dynamic_modifier = { modifier = afc_administration_cost }
+	}
+}
+
+# Subject COUNTRY scope. Never free it from an unrelated later conqueror.
+afc_complete_transition_effect = {
+	if = {
+		limit = {
+			has_country_flag = afc_transition_active
+			has_autonomy_state = afc_autonomy_transition
+			is_subject_of = var:afc_transition_overlord
+		}
+		save_event_target_as = afc_transition_country
+		var:afc_transition_overlord = {
+			set_autonomy = {
+				target = event_target:afc_transition_country
+				autonomy_state = autonomy_free
+				end_wars = no
+				end_civil_wars = no
+			}
+		}
+		afc_grant_independence_reconstruction = yes
+		country_event = { id = afc_transition.2 }
+	}
+	clr_country_flag = afc_transition_active
+	var:afc_transition_overlord = { afc_refresh_administration_cost = yes }
+}
+
+# Country scope, shared by all independence paths without double-refreshing.
+afc_grant_independence_reconstruction = {
+	if = {
+		limit = {
+			exists = yes
+			is_subject = no
+			NOT = { has_dynamic_modifier = { modifier = afc_independence_reconstruction } }
+		}
+		add_dynamic_modifier = { modifier = afc_independence_reconstruction days = 180 }
+	}
+}

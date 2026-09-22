@@ -1,0 +1,18 @@
+afc_econ_country = {
+    exists = yes
+    NOT = { tag = ANT }
+}
+
+# Collision-free input comparison, not a weighted sum/hash.
+afc_econ_state_changed = {
+    OR = {
+        NOT = { has_state_flag = afc_econ_cached }
+        NOT = { check_variable = { afc_econ_cache_population = afc_econ_input_population } }
+        NOT = { check_variable = { afc_econ_cache_factories = afc_econ_input_factories } }
+        NOT = { check_variable = { afc_econ_cache_working = afc_econ_input_working } }
+        NOT = { check_variable = { afc_econ_cache_compliance = afc_econ_input_compliance } }
+        NOT = { check_variable = { afc_econ_cache_core = afc_econ_input_core } }
+        NOT = { check_variable = { afc_econ_cache_productivity = afc_econ_productivity } }
+        NOT = { check_variable = { afc_econ_cache_person_value = afc_econ_person_value } }
+    }
+}

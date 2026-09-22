@@ -1,0 +1,7 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_afc_shell_block"
+        texturefile = "gfx/interface/afc_antarctica_shell.tga"
+        noOfFrames = 1
+    }
+}

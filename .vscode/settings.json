@@ -1,0 +1,21 @@
+{
+  "files.exclude": {
+    "**/.git": true,
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "build": true,
+    "tools/.debug-deps": true,
+    "tools/.map-deps": true
+  },
+  "search.exclude": {
+    "build": true,
+    "tools/.debug-deps": true,
+    "tools/.map-deps": true,
+    "**/__pycache__": true
+  },
+  "git.autofetch": true,
+  "git.confirmSync": true,
+  "git.enableSmartCommit": false,
+  "files.encoding": "utf8",
+  "files.eol": "\n"
+}

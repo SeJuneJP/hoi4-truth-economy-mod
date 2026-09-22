@@ -1,0 +1,7 @@
+afc_tick_subject_exploitation = {
+	if = {
+		limit = { check_variable = { afc_subject_days > 0 } }
+		subtract_from_variable = { afc_subject_days = 1 }
+		afc_refresh_construction_bonus = yes
+	}
+}

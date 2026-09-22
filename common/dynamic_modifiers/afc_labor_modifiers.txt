@@ -1,0 +1,21 @@
+afc_colonial_exploitation = {
+	icon = GFX_idea_unknown
+	enable = { always = yes }
+	production_speed_buildings_factor = afc_total_construction_bonus
+}
+
+afc_subject_exploitation_penalty = {
+	icon = GFX_idea_unknown
+	enable = { always = yes }
+	conscription_factor = -0.20
+	consumer_goods_factor = 0.60
+}
+
+# Permanent local consequences. Inactive under a core country's rule.
+afc_exploitation_backlash = {
+	icon = GFX_idea_unknown
+	enable = { NOT = { is_core_of = CONTROLLER } }
+	required_garrison_factor = 0.50
+	compliance_growth = -0.03
+	resistance_target = 0.15
+}

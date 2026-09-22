@@ -1,0 +1,7 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_afc_economy_background"
+        texturefile = "gfx/interface/afc_economy_background.tga"
+        noOfFrames = 1
+    }
+}

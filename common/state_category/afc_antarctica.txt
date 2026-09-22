@@ -1,0 +1,4 @@
+state_categories = {
+    afc_antarctic_colony = { local_building_slots = 2 color = { 180 210 230 } }
+    afc_antarctic_core = { local_building_slots = 5 color = { 100 180 220 } }
+}

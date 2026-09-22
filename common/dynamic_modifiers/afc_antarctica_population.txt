@@ -1,0 +1,5 @@
+afc_antarctica_population_modifier = {
+    icon = GFX_idea_unknown
+    enable = { has_state_flag = afc_antarctica_state }
+    state_production_speed_buildings_factor = afc_antarctica_construction_bonus
+}

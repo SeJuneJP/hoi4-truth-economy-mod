@@ -1,0 +1,9 @@
+add_namespace = afc_colonial
+
+country_event = {
+	id = afc_colonial.1
+	title = afc_colonial.1.t
+	desc = afc_colonial.1.d
+	is_triggered_only = yes
+	option = { name = afc_colonial.1.a }
+}

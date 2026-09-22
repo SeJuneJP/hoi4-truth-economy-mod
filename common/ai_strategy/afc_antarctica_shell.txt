@@ -1,0 +1,11 @@
+afc_antarctica_dormant = {
+    allowed = { original_tag = ANT }
+    enable = { always = yes }
+    abort = { always = no }
+    ai_strategy = { type = build_army value = -1000 }
+    ai_strategy = { type = build_ship value = -1000 }
+    ai_strategy = { type = build_airplane value = -1000 }
+    ai_strategy = { type = build_building id = industrial_complex value = -1000 }
+    ai_strategy = { type = build_building id = arms_factory value = -1000 }
+    ai_strategy = { type = build_building id = dockyard value = -1000 }
+}

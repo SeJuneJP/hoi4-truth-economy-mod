@@ -1,0 +1,244 @@
+# State scope. Profiles are geographical and initialized only once, never from
+# the current controller's tag. Generated historical profiles override defaults.
+afc_econ_default_profile = {
+    set_variable = { afc_econ_person_value = 68 }
+    set_variable = { afc_econ_productivity = 1 }
+    if = {
+        limit = { is_on_continent = africa }
+        set_variable = { afc_econ_person_value = 15 }
+        set_variable = { afc_econ_productivity = 0.25 }
+        if = {
+            limit = { is_coastal = yes }
+            set_variable = { afc_econ_person_value = 22 }
+            set_variable = { afc_econ_productivity = 0.35 }
+        }
+    }
+    if = {
+        limit = { has_state_flag = afc_antarctica_state }
+        set_variable = { afc_econ_person_value = 15 }
+        set_variable = { afc_econ_productivity = 0.25 }
+    }
+    set_state_flag = afc_econ_profile
+}
+
+# No ROOT/FROM dependency: works from a daily tick, migration or transfer.
+afc_econ_refresh_state = {
+    if = {
+        limit = { NOT = { has_state_flag = afc_econ_profile } }
+        afc_econ_default_profile = yes
+    }
+    set_variable = { afc_econ_input_population = state_population_k }
+    set_variable = { afc_econ_input_factories = building_level@industrial_complex }
+    add_to_variable = { afc_econ_input_factories = building_level@arms_factory }
+    set_variable = { afc_econ_input_working = non_damaged_building_level@industrial_complex }
+    add_to_variable = { afc_econ_input_working = non_damaged_building_level@arms_factory }
+    set_variable = { afc_econ_input_compliance = compliance }
+    set_variable = { afc_econ_input_core = 0 }
+    if = {
+        limit = { is_core_of = CONTROLLER }
+        set_variable = { afc_econ_input_core = 1 }
+    }
+    if = {
+        limit = { afc_econ_state_changed = yes }
+        afc_econ_calculate_state = yes
+        set_variable = { afc_econ_cache_population = afc_econ_input_population }
+        set_variable = { afc_econ_cache_factories = afc_econ_input_factories }
+        set_variable = { afc_econ_cache_working = afc_econ_input_working }
+        set_variable = { afc_econ_cache_compliance = afc_econ_input_compliance }
+        set_variable = { afc_econ_cache_core = afc_econ_input_core }
+        set_variable = { afc_econ_cache_productivity = afc_econ_productivity }
+        set_variable = { afc_econ_cache_person_value = afc_econ_person_value }
+        set_state_flag = afc_econ_cached
+        controller = { set_country_flag = afc_econ_dirty }
+    }
+}
+
+# All population inputs are thousands; money is millions of 1936 dollars.
+afc_econ_calculate_state = {
+    set_variable = { afc_econ_utilization = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_input_factories > 0 } }
+        set_variable = { afc_econ_utilization = afc_econ_input_population }
+        divide_variable = { afc_econ_utilization = 200 }
+        divide_variable = { afc_econ_utilization = afc_econ_input_factories }
+        if = {
+            limit = { check_variable = { afc_econ_utilization > 1 } }
+            subtract_from_variable = { afc_econ_utilization = 1 }
+            multiply_variable = { afc_econ_utilization = 0.4 }
+            add_to_variable = { afc_econ_utilization = 1 }
+        }
+        clamp_variable = { var = afc_econ_utilization min = 0 max = 1.2 }
+    }
+    set_variable = { afc_econ_capture = 1 }
+    if = {
+        limit = { check_variable = { afc_econ_input_core = 0 } }
+        # Divide by 400 instead of multiplying by .0025 (engine precision).
+        set_variable = { afc_econ_capture = afc_econ_input_compliance }
+        divide_variable = { afc_econ_capture = 400 }
+        add_to_variable = { afc_econ_capture = 0.25 }
+        clamp_variable = { var = afc_econ_capture min = 0.25 max = 0.5 }
+    }
+    set_variable = { afc_econ_labor_factories = afc_econ_input_working }
+    multiply_variable = { afc_econ_labor_factories = afc_econ_utilization }
+    set_variable = { afc_econ_local_factories = afc_econ_labor_factories }
+    multiply_variable = { afc_econ_local_factories = afc_econ_productivity }
+    set_variable = { afc_econ_effective_factories = afc_econ_local_factories }
+    multiply_variable = { afc_econ_effective_factories = afc_econ_capture }
+    # Divide before multiply: a very populous state must not overflow 2^21.
+    set_variable = { afc_econ_population_gdp_usd_m = afc_econ_input_population }
+    divide_variable = { afc_econ_population_gdp_usd_m = 1000 }
+    multiply_variable = { afc_econ_population_gdp_usd_m = afc_econ_person_value }
+    set_variable = { afc_econ_local_gdp_usd_m = afc_econ_local_factories }
+    multiply_variable = { afc_econ_local_gdp_usd_m = 460 }
+    add_to_variable = { afc_econ_local_gdp_usd_m = afc_econ_population_gdp_usd_m }
+    set_variable = { afc_econ_captured_gdp_usd_m = afc_econ_local_gdp_usd_m }
+    multiply_variable = { afc_econ_captured_gdp_usd_m = afc_econ_capture }
+    set_variable = { afc_econ_local_gdp_usd_b = afc_econ_local_gdp_usd_m }
+    divide_variable = { afc_econ_local_gdp_usd_b = 1000 }
+    set_variable = { afc_econ_captured_gdp_usd_b = afc_econ_captured_gdp_usd_m }
+    divide_variable = { afc_econ_captured_gdp_usd_b = 1000 }
+}
+
+# Country scope: state cache checks are cheap. Re-sum only when an input or
+# controlled-state membership changes. Transfer hooks cover same-count swaps.
+afc_econ_refresh_country = {
+    if = {
+        limit = { NOT = { has_country_flag = afc_econ_listed } }
+        add_to_array = { global.afc_econ_countries = THIS }
+        set_country_flag = afc_econ_listed
+    }
+    set_variable = { afc_econ_state_count = 0 }
+    every_controlled_state = {
+        afc_econ_refresh_state = yes
+        PREV = { add_to_variable = { afc_econ_state_count = 1 } }
+    }
+    if = {
+        limit = {
+            OR = {
+                NOT = { has_country_flag = afc_econ_ready }
+                NOT = { has_country_flag = afc_econ_hud_population_ready }
+                has_country_flag = afc_econ_dirty
+                NOT = { check_variable = { afc_econ_cached_state_count = afc_econ_state_count } }
+            }
+        }
+        afc_econ_sum_country = yes
+        set_variable = { afc_econ_cached_state_count = afc_econ_state_count }
+        clr_country_flag = afc_econ_dirty
+        set_country_flag = afc_econ_ready
+    }
+    afc_econ_apply_output = yes
+}
+
+afc_econ_sum_country = {
+    set_country_flag = afc_econ_hud_population_ready
+    set_variable = { afc_econ_local_gdp_usd_m = 0 }
+    set_variable = { afc_econ_captured_gdp_usd_m = 0 }
+    set_variable = { afc_econ_core_gdp_usd_m = 0 }
+    set_variable = { afc_econ_population_m = 0 }
+    set_variable = { afc_econ_effective_factories = 0 }
+    set_variable = { afc_econ_working_factories = 0 }
+    every_controlled_state = {
+        # Sum millions to avoid national population overflow in fixed-point math.
+        set_variable = { afc_econ_population_m = afc_econ_input_population }
+        divide_variable = { afc_econ_population_m = 1000 }
+        PREV = {
+            add_to_variable = { afc_econ_population_m = PREV.afc_econ_population_m }
+            add_to_variable = { afc_econ_local_gdp_usd_m = PREV.afc_econ_local_gdp_usd_m }
+            add_to_variable = { afc_econ_captured_gdp_usd_m = PREV.afc_econ_captured_gdp_usd_m }
+            add_to_variable = { afc_econ_effective_factories = PREV.afc_econ_effective_factories }
+            add_to_variable = { afc_econ_working_factories = PREV.afc_econ_input_working }
+        }
+        if = {
+            limit = { check_variable = { afc_econ_input_core = 1 } }
+            controller = { add_to_variable = { afc_econ_core_gdp_usd_m = PREV.afc_econ_local_gdp_usd_m } }
+        }
+    }
+    set_variable = { afc_econ_local_gdp_usd_b = afc_econ_local_gdp_usd_m }
+    divide_variable = { afc_econ_local_gdp_usd_b = 1000 }
+    set_variable = { afc_econ_captured_gdp_usd_b = afc_econ_captured_gdp_usd_m }
+    divide_variable = { afc_econ_captured_gdp_usd_b = 1000 }
+    set_variable = { afc_econ_core_gdp_usd_b = afc_econ_core_gdp_usd_m }
+    divide_variable = { afc_econ_core_gdp_usd_b = 1000 }
+    set_variable = { afc_econ_gdp_index = afc_econ_captured_gdp_usd_m }
+    divide_variable = { afc_econ_gdp_index = 848.3 }
+    set_variable = { afc_econ_industrial_index = afc_econ_effective_factories }
+    divide_variable = { afc_econ_industrial_index = global.afc_econ_us_industry_reference }
+    multiply_variable = { afc_econ_industrial_index = 100 }
+    set_variable = { afc_econ_strength_index = afc_econ_gdp_index }
+    multiply_variable = { afc_econ_strength_index = 0.6 }
+    set_variable = { afc_econ_industry_weight = afc_econ_industrial_index }
+    multiply_variable = { afc_econ_industry_weight = 0.4 }
+    add_to_variable = { afc_econ_strength_index = afc_econ_industry_weight }
+    set_variable = { afc_econ_industrial_factor = 1 }
+    if = {
+        limit = { check_variable = { afc_econ_working_factories > 0 } }
+        set_variable = { afc_econ_industrial_factor = afc_econ_effective_factories }
+        divide_variable = { afc_econ_industrial_factor = afc_econ_working_factories }
+    }
+}
+
+# National additive modifier adapter. Remove our previous contribution when
+# measuring other national bonuses, preventing compounding on daily refresh.
+# Building-specific and local construction bonuses still follow engine rules.
+afc_econ_apply_output = {
+    set_variable = { afc_econ_output_delta = afc_econ_industrial_factor }
+    subtract_from_variable = { afc_econ_output_delta = 1 }
+    set_variable = { afc_econ_military_modifier = afc_econ_output_delta }
+    set_variable = { afc_econ_construction_modifier = afc_econ_output_delta }
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = afc_economy_output } } }
+        add_dynamic_modifier = { modifier = afc_economy_output }
+    }
+    force_update_dynamic_modifier = yes
+}
+
+afc_econ_rank_country = {
+    set_variable = { afc_econ_gdp_rank = 1 }
+    set_variable = { afc_econ_industry_rank = 1 }
+    set_variable = { afc_econ_strength_rank = 1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > PREV.afc_econ_captured_gdp_usd_m } }
+            PREV = { add_to_variable = { afc_econ_gdp_rank = 1 } }
+        }
+        if = {
+            limit = { check_variable = { afc_econ_industrial_index > PREV.afc_econ_industrial_index } }
+            PREV = { add_to_variable = { afc_econ_industry_rank = 1 } }
+        }
+        if = {
+            limit = { check_variable = { afc_econ_strength_index > PREV.afc_econ_strength_index } }
+            PREV = { add_to_variable = { afc_econ_strength_rank = 1 } }
+        }
+    }
+}
+
+afc_econ_initialize = {
+    if = {
+        limit = { NOT = { has_global_flag = afc_econ_initialized } }
+        afc_econ_historical_profiles = yes
+        set_global_flag = afc_econ_initialized
+        every_country = {
+            limit = { afc_econ_country = yes }
+            afc_econ_refresh_country = yes
+        }
+        every_country = {
+            limit = { afc_econ_country = yes }
+            afc_econ_rank_country = yes
+        }
+    }
+}
+
+# The economy button is a UI-only toggle. The cache itself is refreshed by
+# on_daily and rankings are recalculated every seven days.
+afc_economy_toggle_rankings = {
+    if = {
+        limit = { has_country_flag = afc_econ_rankings_open }
+        clr_country_flag = afc_econ_rankings_open
+    }
+    else = { set_country_flag = afc_econ_rankings_open }
+}
+
+afc_economy_close_rankings = {
+    clr_country_flag = afc_econ_rankings_open
+}

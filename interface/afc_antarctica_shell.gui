@@ -1,0 +1,22 @@
+guiTypes = {
+    containerWindowType = {
+        name = "afc_antarctica_shell_view"
+        position = { x = 0 y = 0 }
+        size = { width = 550 height = 100%% }
+        clipping = yes
+        buttonType = {
+            name = "afc_shell_block"
+            position = { x = 0 y = 0 }
+            quadTextureSprite = "GFX_afc_shell_block"
+        }
+        instantTextboxType = {
+            name = "afc_shell_title"
+            position = { x = 25 y = 70 }
+            font = "hoi_36header"
+            text = "afc_antarctica_region"
+            maxWidth = 470
+            maxHeight = 48
+            format = center
+        }
+    }
+}

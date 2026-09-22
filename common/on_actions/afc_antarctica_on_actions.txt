@@ -1,0 +1,27 @@
+on_actions = {
+    on_daily = {
+        effect = {
+            if = {
+                limit = {
+                    OR = {
+                        any_owned_state = { has_state_flag = afc_antarctica_colonized }
+                        any_state = { has_state_flag = afc_antarctica_reserved }
+                    }
+                }
+                afc_antarctica_daily = yes
+            }
+        }
+    }
+    # Vanilla: ROOT=new controller, FROM=old controller, FROM.FROM=state.
+    # Ownership-only changes that do not fire this are covered by the owner's daily tick.
+    on_state_control_changed = {
+        effect = {
+            FROM.FROM = {
+                if = {
+                    limit = { has_state_flag = afc_antarctica_colonized }
+                    afc_antarctica_sync_owner = yes
+                }
+            }
+        }
+    }
+}

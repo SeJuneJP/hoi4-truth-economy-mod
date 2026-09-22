@@ -1,0 +1,11 @@
+afc_administration_cost = {
+	icon = GFX_idea_unknown
+	enable = { always = yes }
+	political_power_gain = afc_administration_pp
+}
+
+afc_independence_reconstruction = {
+	icon = GFX_idea_unknown
+	enable = { always = yes }
+	production_speed_buildings_factor = 0.20
+}

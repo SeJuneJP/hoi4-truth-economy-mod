@@ -1,0 +1,56 @@
+afc_antarctica_coastal_country = {
+    NOT = { tag = ANT }
+    exists = yes
+    is_subject = no
+    any_owned_state = { is_coastal = yes is_controlled_by = PREV }
+}
+afc_antarctica_uncolonized = {
+    has_state_flag = afc_antarctica_state
+    is_owned_by = ANT
+    is_controlled_by = ANT
+    NOT = { has_state_flag = afc_antarctica_colonized }
+}
+afc_antarctica_open = {
+    afc_antarctica_uncolonized = yes
+    NOT = { has_state_flag = afc_antarctica_reserved }
+    NOT = { has_state_flag = afc_antarctica_colonized }
+}
+afc_antarctica_my_reservation = {
+    has_state_flag = afc_antarctica_reserved
+    var:afc_antarctica_claimant = { tag = ROOT }
+}
+afc_antarctica_can_core = {
+    has_state_flag = afc_antarctica_colonized
+    is_owned_by = ROOT
+    is_controlled_by = ROOT
+    NOT = { is_core_of = ROOT }
+}
+
+# State scope; ROOT is the country paying for migration.
+afc_antarctica_migration_target = {
+    has_state_flag = afc_antarctica_state
+    has_state_flag = afc_antarctica_colonized
+    is_owned_by = ROOT
+    is_controlled_by = ROOT
+}
+afc_antarctica_migration_source = {
+    is_owned_by = ROOT
+    is_controlled_by = ROOT
+    NOT = { is_core_of = ROOT }
+    NOT = { has_state_flag = afc_antarctica_state }
+    state_population > 99999
+}
+# Country scope, invoked with that country as ROOT.
+afc_antarctica_unified = {
+    NOT = { tag = ANT }
+    any_owned_state = { has_state_flag = afc_antarctica_state }
+    NOT = {
+        any_state = {
+            has_state_flag = afc_antarctica_state
+            OR = {
+                NOT = { is_owned_by = ROOT }
+                NOT = { is_controlled_by = ROOT }
+            }
+        }
+    }
+}

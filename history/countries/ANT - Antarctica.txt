@@ -1,0 +1,14 @@
+capital = 1085
+set_research_slots = 0
+set_stability = 1
+set_war_support = 0
+set_popularities = { neutrality = 100 }
+set_politics = { ruling_party = neutrality elections_allowed = no }
+add_ideas = afc_antarctica_shell
+set_country_flag = afc_antarctica_shell
+set_rule = {
+    can_not_declare_war = yes
+    can_create_factions = no
+    can_join_factions = no
+    can_send_volunteers = no
+}

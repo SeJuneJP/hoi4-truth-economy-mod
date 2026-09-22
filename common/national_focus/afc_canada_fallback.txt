@@ -1,0 +1,6 @@
+focus_tree = {
+ id = afc_canada_without_tfv
+ country = { factor = 0 modifier = { add = 20 tag = CAN NOT = { has_dlc = "Together for Victory" } } }
+ default = no
+ shared_focus = afc_can_a01
+}

@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "同步模组到 HOI4 启动器",
+      "type": "shell",
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/tools/sync_launcher.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "查看 Git 状态",
+      "type": "shell",
+      "command": "git status --short",
+      "problemMatcher": []
+    }
+  ]
+}

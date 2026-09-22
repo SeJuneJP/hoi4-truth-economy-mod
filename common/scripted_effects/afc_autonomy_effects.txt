@@ -1,0 +1,214 @@
+# Overlord COUNTRY scope; FROM remains the selected subject throughout.
+# A single if/else_if chain prevents cascading through multiple levels.
+afc_raise_subject_one_level = {
+	if = {
+		limit = { FROM = { has_autonomy_state = autonomy_collaboration_government } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_integrated_puppet
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_integrated_puppet } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_puppet
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_puppet } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_colony
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_colony } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_dominion
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_dominion } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_reichskommissariat } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_reichsprotectorate
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_volkskommissariat } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_reichsprotectorate
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_reichsprotectorate } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_satellite
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_satellite } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_wtt_imperial_protectorate } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_wtt_imperial_associate
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_wtt_imperial_associate } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_wtt_imperial_subject
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_wtt_imperial_subject } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_sea_integrated_warlord_subject } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_sea_warlord_subject
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_sea_warlord_subject } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_associated_dominion } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_supervised_state } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_personal_union } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_aat_defense_council_member } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_taog_indonesian_union_state } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_austro_hungarian_subject } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+	else_if = {
+		limit = { FROM = { has_autonomy_state = autonomy_eu_member } }
+		set_autonomy = {
+			target = FROM
+			autonomy_state = autonomy_free
+			freedom_level = 0
+			end_wars = no
+			end_civil_wars = no
+		}
+	}
+}

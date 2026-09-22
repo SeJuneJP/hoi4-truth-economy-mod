@@ -1,0 +1,5 @@
+# Works for absent countries too: their history-defined capital is initialized.
+# Do not use any African core alone (that would also classify colonial France).
+afc_is_african_country = {
+	capital_scope = { is_on_continent = africa }
+}

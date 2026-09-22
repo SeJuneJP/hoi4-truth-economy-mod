@@ -1,0 +1,15 @@
+afc_antarctica_category = {
+    icon = GFX_decision_category_generic
+    visible = {
+        NOT = { tag = ANT }
+        OR = {
+            afc_antarctica_coastal_country = yes
+            any_state = { afc_antarctica_my_reservation = yes }
+            any_owned_state = { has_state_flag = afc_antarctica_state }
+        }
+    }
+}
+afc_antarctica_rapid_category = {
+    icon = GFX_decision_category_generic
+    visible = { afc_antarctica_coastal_country = yes }
+}

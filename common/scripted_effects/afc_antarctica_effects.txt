@@ -1,0 +1,188 @@
+# Decision entry effects use ROOT=acting country and FROM=state.
+# Explicit PP debit is inside the final eligibility guard; engine cost is zero.
+afc_antarctica_start = {
+    if = {
+        limit = { afc_antarctica_coastal_country = yes has_political_power > 199 FROM = { afc_antarctica_open = yes } }
+        add_political_power = -200
+        FROM = {
+            set_variable = { afc_antarctica_claimant = ROOT }
+            set_state_flag = afc_antarctica_reserved
+            set_state_flag = { flag = afc_antarctica_travel value = 1 days = 120 }
+        }
+    }
+}
+afc_antarctica_instant = {
+    if = {
+        limit = { afc_antarctica_coastal_country = yes has_political_power > 299 FROM = { afc_antarctica_open = yes } }
+        add_political_power = -300
+        FROM = {
+            set_variable = { afc_antarctica_claimant = ROOT }
+            afc_antarctica_settle = yes
+        }
+    }
+}
+afc_antarctica_cancel = {
+    if = {
+        limit = { FROM = { afc_antarctica_my_reservation = yes } }
+        FROM = { afc_antarctica_refund = yes }
+    }
+}
+# State scope; saved country still exists as an engine scope even after annexation.
+afc_antarctica_refund = {
+    var:afc_antarctica_claimant = { add_political_power = 200 }
+    afc_antarctica_clear_reservation = yes
+}
+afc_antarctica_clear_reservation = {
+    clr_state_flag = afc_antarctica_reserved
+    clr_state_flag = afc_antarctica_travel
+    clear_variable = afc_antarctica_claimant
+}
+afc_antarctica_settle = {
+    if = {
+        limit = {
+            afc_antarctica_uncolonized = yes
+            var:afc_antarctica_claimant = { afc_antarctica_coastal_country = yes }
+        }
+        # ANT supplies a valid previous controller. Mark only after the transfer
+        # returns, so on_state_control_changed cannot re-enter initialization.
+        var:afc_antarctica_claimant = { transfer_state = PREV }
+        if = {
+            limit = {
+                is_owned_by = var:afc_antarctica_claimant
+                is_controlled_by = var:afc_antarctica_claimant
+            }
+            set_state_flag = afc_antarctica_colonized
+            afc_antarctica_sync_owner = yes
+            var:afc_antarctica_claimant = {
+                random = { chance = 5 country_event = { id = afc_antarctica.1 } }
+                afc_antarctica_check_unification = yes
+            }
+            afc_antarctica_clear_reservation = yes
+        }
+    }
+}
+afc_antarctica_core = {
+    if = {
+        limit = { has_political_power > 49 FROM = { afc_antarctica_can_core = yes } }
+        add_political_power = -50
+        FROM = {
+            add_core_of = ROOT
+            set_state_category = afc_antarctic_core
+            clr_state_flag = afc_antarctica_colony
+        }
+    }
+}
+# State scope: capacity reflects the current owner's core status, not an old owner's.
+# Historical cores remain valid if their country later retakes the territory.
+afc_antarctica_sync_owner = {
+    afc_antarctica_sync_population = yes
+    if = {
+        limit = { is_core_of = OWNER }
+        set_state_category = afc_antarctic_core
+        clr_state_flag = afc_antarctica_colony
+    }
+    if = {
+        limit = { NOT = { is_core_of = OWNER } }
+        set_state_category = afc_antarctic_colony
+        set_state_flag = afc_antarctica_colony
+    }
+    force_disable_resistance = { clear = no }
+    if = {
+        limit = { has_resistance = yes }
+        cancel_resistance = yes
+    }
+}
+# on_daily runs in country scope. Native timed flags avoid per-country timer acceleration.
+afc_antarctica_daily = {
+    every_owned_state = {
+        limit = { has_state_flag = afc_antarctica_colonized }
+        afc_antarctica_sync_owner = yes
+    }
+    every_state = {
+        limit = {
+            has_state_flag = afc_antarctica_reserved
+            OR = {
+                var:afc_antarctica_claimant = { tag = ROOT }
+                NOT = { var:afc_antarctica_claimant = { exists = yes } }
+            }
+        }
+        if = {
+            limit = {
+                OR = {
+                    NOT = { afc_antarctica_uncolonized = yes }
+                    NOT = { var:afc_antarctica_claimant = { afc_antarctica_coastal_country = yes } }
+                }
+            }
+            afc_antarctica_refund = yes
+        }
+        if = {
+            limit = { has_state_flag = afc_antarctica_reserved NOT = { has_state_flag = afc_antarctica_travel } }
+            afc_antarctica_settle = yes
+        }
+    }
+    afc_antarctica_check_unification = yes
+}
+
+# Source selection and both population changes are one guarded transaction.
+# No Antarctic state can serve as a donor, even before it is cored.
+afc_antarctica_migrate = {
+    if = {
+        limit = {
+            has_political_power > 29.999
+            FROM = { afc_antarctica_migration_target = yes }
+            any_owned_state = { afc_antarctica_migration_source = yes }
+        }
+        if = {
+            limit = {
+                any_owned_state = { afc_antarctica_migration_source = yes is_on_continent = africa }
+            }
+            random_owned_state = {
+                limit = { afc_antarctica_migration_source = yes is_on_continent = africa }
+                afc_antarctica_move_population = yes
+            }
+        }
+        else = {
+            random_owned_state = {
+                limit = { afc_antarctica_migration_source = yes }
+                afc_antarctica_move_population = yes
+            }
+        }
+    }
+}
+# Donor state scope, FROM remains the decision's destination state.
+afc_antarctica_move_population = {
+    add_manpower = -100000
+    ROOT = { add_political_power = -30 }
+    FROM = {
+        add_manpower = 100000
+        afc_antarctica_sync_population = yes
+    }
+}
+# State scope. Use thousands to avoid fixed-point overflow on large populations.
+# The local construction factor is separate from country construction bonuses.
+afc_antarctica_sync_population = {
+    if = {
+        limit = { state_population > 0 }
+        set_variable = { afc_antarctica_construction_bonus = state_population_k }
+        divide_variable = { afc_antarctica_construction_bonus = 1000 }
+        multiply_variable = { afc_antarctica_construction_bonus = 0.30 }
+        clamp_variable = { var = afc_antarctica_construction_bonus min = 0 max = 0.30 }
+    }
+    else = {
+        set_variable = { afc_antarctica_construction_bonus = -1 }
+    }
+    if = {
+        limit = { NOT = { has_dynamic_modifier = { modifier = afc_antarctica_population_modifier } } }
+        add_dynamic_modifier = { modifier = afc_antarctica_population_modifier }
+    }
+}
+afc_antarctica_check_unification = {
+    if = {
+        limit = {
+            NOT = { has_country_flag = afc_antarctica_unifier_notified }
+            afc_antarctica_unified = yes
+        }
+        set_country_flag = afc_antarctica_unifier_notified
+        country_event = { id = afc_antarctica.2 }
+    }
+}

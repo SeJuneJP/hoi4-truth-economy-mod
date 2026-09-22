@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>加拿大国策草图</title>
+<style>
+:root{color-scheme:dark;--bg:#20261f;--panel:#2d352a;--input:#1f261e;--text:#ecebdc;--muted:#b9c3ae;--line:#58644f;--gold:#e3c27c;--blue:#90bddd;--green:#94cea5;--red:#e6a397;font:14px/1.5 system-ui,'Microsoft YaHei',sans-serif}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--bg);height:100dvh;display:flex;flex-direction:column}h1,h2,h3{font-weight:500;margin:0}h1{font-size:21px}h2{font-size:17px}h3{font-size:15px}button,input,textarea{font:inherit;color:var(--text)}button{cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:8px 12px}button:hover{border-color:var(--gold)}button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.primary{border-color:var(--gold);color:var(--gold)}header{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;background:var(--panel);padding:15px 22px;border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--gold)}.muted{font-size:12px;color:var(--muted)}.header-actions{display:flex;align-items:center;gap:12px}.workspace{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 355px}.map-pane{min-width:0;overflow:auto;padding:16px 18px 24px}.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--muted);font-size:12px;margin-bottom:12px}.legend span{display:flex;align-items:center;gap:5px}.dot{width:8px;height:8px;border-radius:50%;display:inline-block}.gold{background:var(--gold)}.blue{background:var(--blue)}.green{background:var(--green)}.red{background:var(--red)}.branch-labels{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);margin-bottom:12px}.map{position:relative;isolation:isolate}.grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 18px;padding:0 8px 10px;align-items:stretch}.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}.wires path{fill:none;stroke:var(--line);stroke-width:1.3;stroke-linejoin:round;stroke-linecap:round}.wires .before{stroke:var(--blue);stroke-width:2}.wires .after{stroke:var(--green);stroke-width:2}.node{min-width:0;min-height:145px;display:flex;flex-direction:column;align-items:center;gap:7px;padding:12px 9px;text-align:center;background:var(--panel);box-shadow:0 2px 0 #131911}.node-id{font-size:11px;letter-spacing:1px;color:var(--muted)}.node-name{font-size:14px;font-weight:500;overflow-wrap:anywhere}.node-days{color:var(--gold);font-size:12px}.node-effect{color:var(--muted);font-size:12px;overflow-wrap:anywhere}.node-rule{color:var(--gold);font-size:11px}.node.selected{border:2px solid var(--gold);padding:11px 8px;background:#39402f}.node.before{border-color:var(--blue)}.node.after{border-color:var(--green)}.node.excluded{border-color:var(--red);border-style:dashed}.inspector{min-width:0;padding:17px;background:var(--panel);border-left:1px solid var(--line);overflow:auto}.inspector-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.selected-id{color:var(--gold);font-size:12px}.field-pair{display:grid;grid-template-columns:1fr 85px;gap:10px}label{display:flex;flex-direction:column;gap:4px;margin-top:11px;font-size:12px;color:var(--muted)}input,textarea{width:100%;min-width:0;padding:8px;border:1px solid var(--line);border-radius:3px;background:var(--input)}textarea{resize:vertical;line-height:1.6}.navigation{margin-top:13px;padding-top:11px;border-top:1px solid var(--line)}.related{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}.related button{font-size:12px;text-align:left;padding:6px 8px}.related.next button{border-left:3px solid var(--green)}.related.prev button{border-left:3px solid var(--blue)}.section-title{margin-top:18px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}details{margin-top:16px;border-top:1px solid var(--line);padding-top:11px}summary{font-size:13px;color:var(--gold);cursor:pointer}.error{font-size:12px;color:var(--red);margin-top:8px}.notice{font-size:12px;color:var(--muted);margin-top:14px}.save-status{font-size:12px;color:var(--muted);max-width:370px}dialog{width:min(500px,calc(100% - 28px));max-height:85dvh;overflow:auto;background:#ede8d4;color:#2e3327;border:3px double #917d44;border-radius:5px;padding:25px}dialog::backdrop{background:#090e0bb3}dialog .event-kicker{color:#7a6532;font-size:11px;letter-spacing:2px;margin-bottom:12px}dialog h2{font-size:22px;text-align:center}dialog .event-body{white-space:pre-wrap;overflow-wrap:anywhere;margin:20px 0;font-size:15px;line-height:1.9}dialog .event-actions{display:flex;flex-direction:column;gap:8px}dialog .event-actions button{background:#46503b;color:#f3efdb;border-color:#7e855d}dialog .event-close{margin-top:17px;text-align:center}dialog .event-close button{background:transparent;color:#555e48;border:0;font-size:12px}[hidden]{display:none!important}
+select{font:inherit;color:var(--text);width:100%;padding:8px;border:1px solid var(--line);border-radius:3px;background:var(--input)}.focus-description{font-style:italic;white-space:pre-wrap;line-height:1.9;margin:18px 0;color:#514e40}.preview-section{margin-top:18px;padding-top:12px;border-top:1px solid #bdb292}.preview-section h3{color:#635225;margin-bottom:8px}.preview-copy{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;font-size:14px}.focus-time{text-align:center;margin-top:8px;color:#776339;font-size:13px}.rule-note{font-size:11px;color:var(--muted);margin-top:5px}#focus-dialog{width:min(620px,calc(100% - 28px))}.preview-disclaimer{font-size:12px;color:#6b6655;margin-top:15px}
+@media(max-width:1000px){.workspace{grid-template-columns:minmax(0,1fr) 310px}.map-pane{padding:12px 10px}.grid{gap:27px 14px}.node{padding:10px 7px}.node.selected{padding:9px 6px}.node-name{font-size:13px}}
+@media(max-width:700px){body{height:auto;min-height:100dvh}.workspace{display:flex;flex-direction:column}.map-pane{max-height:65dvh;min-height:380px}.inspector{overflow:visible;border-left:0;border-top:1px solid var(--line)}header{padding:12px 15px}.header-actions{flex-wrap:wrap}.save-status{max-width:220px}input,textarea{font-size:16px}}
+</style></head>
+<body>
+<header><div><div class="eyebrow">NATIONAL FOCUS · DESIGN DRAFT</div><h1 id="page-title">加拿大国策草图</h1><div class="muted">点击国策，修改标题、内容和完成事件</div></div><div class="header-actions"><span id="save-status" class="save-status" role="status">修改后点击保存页面</span><button id="save-page" class="primary">保存页面</button></div></header>
+<main class="workspace"><section class="map-pane" aria-label="国策分支图"><div class="legend"><span><i class="dot gold"></i>选中</span><span><i class="dot blue"></i>前置</span><span><i class="dot green"></i>后续</span><span><i class="dot red"></i>互斥</span></div><div id="branches" class="branch-labels"></div><div id="map" class="map"><svg id="wires" class="wires" aria-hidden="true"></svg><div id="grid" class="grid"></div></div></section>
+<aside class="inspector" aria-label="内容编辑区"><div class="inspector-heading"><div><div id="selected-id" class="selected-id"></div><h2>国策内容</h2></div><button id="preview-focus" class="primary">预览国策</button></div><button id="locate-node" style="margin-top:8px">定位图中国策</button>
+<div class="field-pair"><label>国策标题<input data-field="name" maxlength="100"></label><label>天数<input data-field="days" type="number" min="1" max="3650" step="1" required></label></div>
+<label>国策描述（游戏内点击国策时显示）<textarea data-field="description" rows="6"></textarea></label>
+<label>图上显示的效果摘要<input data-field="summary" maxlength="160"></label>
+<label>完成效果（数值与实际变化）<textarea data-field="effects" rows="5"></textarea></label>
+<div class="section-title"><h3>要求与执行规则</h3></div>
+<label>开启要求（前置连线另行显示）<textarea data-field="condition" rows="4"></textarea></label>
+<div class="field-pair" style="grid-template-columns:1fr 1fr"><label>手动暂停国策<select data-field="canPause"><option value="true">允许暂停</option><option value="false">无法暂停</option></select></label><label>手动取消国策<select data-field="canCancel"><option value="true">允许取消</option><option value="false">无法取消</option></select></label></div>
+<div class="rule-note">暂停指国策研究，非暂停游戏时间。这些是待实装的规则草稿。</div>
+<label>条件失效时如何处理<textarea data-field="invalidation" rows="3"></textarea></label>
+<label>跳过条件与奖励处理<textarea data-field="bypass" rows="3"></textarea></label>
+<label>开始／研究期间的额外花费<textarea data-field="startCost" rows="2"></textarea></label>
+<div id="error" class="error" role="alert"></div>
+<div class="section-title"><h3>完成时弹出事件</h3><button id="preview-event">预览事件</button></div>
+<label>事件标题<input data-field="eventTitle" maxlength="160"></label><label>事件正文<textarea data-field="eventBody" rows="4"></textarea></label><label>事件按钮（每行一个，可写选项效果）<textarea data-field="eventOptions" rows="2"></textarea></label>
+<div class="navigation"><div class="muted" id="parents-label"></div><div id="parents" class="related prev"></div><div class="muted" style="margin-top:10px">接下来的国策</div><div id="children" class="related next"></div><div id="exclusive" class="error"></div></div>
+<details><summary>历史背景与设计备注</summary><label>历史背景与来源<textarea data-field="history" rows="4"></textarea></label><label>模组改编说明<textarea data-field="adaptation" rows="3"></textarea></label><label>我的修改备注<textarea data-field="notes" rows="3"></textarea></label></details>
+<p class="notice">保存会下载一份包含修改的HTML网页。下次打开保存后的文件继续改；把它交给Codex即可读取。当前只编辑设计内容，事件预览不会执行游戏效果。</p>
+</aside></main>
+<dialog id="event-dialog" aria-labelledby="event-preview-title"><div class="event-kicker">EVENT PREVIEW · 事件草稿</div><h2 id="event-preview-title"></h2><div id="event-preview-body" class="event-body"></div><div id="event-preview-actions" class="event-actions"></div><div class="event-close"><button id="close-event">关闭预览</button></div></dialog>
+<dialog id="focus-dialog" aria-labelledby="focus-preview-title"><div class="event-kicker">NATIONAL FOCUS · 国策详情草稿</div><h2 id="focus-preview-title"></h2><div id="focus-preview-days" class="focus-time"></div><div id="focus-preview-description" class="focus-description"></div><section class="preview-section"><h3>要求</h3><div id="focus-preview-requirements" class="preview-copy"></div></section><section class="preview-section"><h3>执行规则</h3><div id="focus-preview-rules" class="preview-copy"></div></section><section class="preview-section"><h3>完成效果</h3><div id="focus-preview-effects" class="preview-copy"></div></section><p class="preview-disclaimer">设计预览：未连接游戏，未判断当前存档是否满足条件。</p><div class="event-close"><button id="close-focus">返回编辑</button></div></dialog>
+<script id="focus-data" type="application/json">{
+  "branches": {
+    "A": "主权外交",
+    "B": "议会参战",
+    "C": "援助协商",
+    "D": "战时工业",
+    "E": "对美合作",
+    "F": "独立建设"
+  },
+  "nodes": [
+    {
+      "id": "A01",
+      "name": "落实《威斯敏斯特法令》精神",
+      "days": 35,
+      "parents": [],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 政治点＋25",
+      "condition": "无；加拿大存在且直属英国。",
+      "history": "【史实背景 H03】1931年法令已经存在。国策表示落实既有自主权，不重新通过法令，也不抹去更早的自治发展。",
+      "effects": "P＋1；政治点＋25；开启主权协商状态。",
+      "adaptation": "35天、P和政治点奖励都是模组设计。",
+      "notes": "",
+      "eventTitle": "渥太华要求落实自主权",
+      "eventBody": "加拿大开始重新梳理与英国之间的权责，未来的过渡条件将按主权进度调整。",
+      "eventOptions": "确认",
+      "description": "《威斯敏斯特法令》已经为加拿大的立法自主奠定了重要基础，但纸面上的地位仍需要落实到日常治理之中。我们应当梳理与伦敦之间的权责，让加拿大的政府和议会承担起属于自己的责任。英联邦的纽带可以保留，本国事务的决定权则必须得到尊重。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "如果加拿大不再直属英国：取消本国策并清除研究进度；不发放完成奖励，不向新的宗主国转交工厂或人力。",
+      "bypass": "如果加拿大已通过其他方式独立，可跳过本国策并满足其后置国策的前置要求；不增加谈判进度，不补发政治点或其他完成奖励。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "A02",
+      "name": "由渥太华制定国家政策",
+      "days": 35,
+      "parents": [
+        "A01"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 稳定度＋3%",
+      "condition": "A01。",
+      "history": "【历史概括 H02/H03】自治领平等地位与立法自主的长期落实，不对应一项名为“渥太华政策法”的法律。",
+      "effects": "P＋1；稳定度＋3个百分点；开启B/C/D分支。",
+      "adaptation": "此国策不让加拿大退出阵营，也不改变意识形态。",
+      "notes": "",
+      "eventTitle": "加拿大的事务由加拿大决定",
+      "eventBody": "加拿大要求减少日常政策上的依赖，同时保留英联邦合作。",
+      "eventOptions": "确认",
+      "description": "加拿大的国家政策，应从加拿大人民的需要出发。无论是经济复苏、国防建设还是对外合作，渥太华都不能只做远方决定的执行者。我们将明确各部门的职责，协调议会与政府的行动，使自主决策成为国家运转的常态。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "研究期间若提前独立，继续研究；完成时不再增加谈判进度，只保留稳定度等仍适用的效果。若成为第三国附属，则取消且不发奖励。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "A03",
+      "name": "建设独立外交机构",
+      "days": 70,
+      "parents": [
+        "A02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 政治点＋50",
+      "condition": "A02。",
+      "history": "【历史概括 H01】加拿大的独立对外关系早于1936年已有基础，1923年《大比目鱼条约》可作背景例子；不能写成此时首次拥有外交机构。",
+      "effects": "P＋1；政治点＋50；开启E分支。",
+      "adaptation": "政治点体现外交行政能力，暂不额外虚构通用外交修正。",
+      "notes": "",
+      "eventTitle": "加拿大扩大自主外交能力",
+      "eventBody": "渥太华将以本国利益组织更多外交事务。",
+      "eventOptions": "确认",
+      "description": "独立表达立场，需要能够收集信息、开展谈判并维护国家利益的外交机构。加拿大早已有自己的对外实践，现在应进一步充实这套能力。通过培养人员和加强驻外工作，我们将让本国的声音更加清晰，也让每一次合作建立在充分判断之上。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "研究期间若提前独立，继续研究；完成时不再增加谈判进度。若成为第三国附属，则取消且不发奖励。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "A04",
+      "name": "加拿大的国际声音",
+      "days": 35,
+      "parents": [
+        "A03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 政治点＋25",
+      "condition": "A03。",
+      "history": "【历史概括】以独立国家身份表达对外政策；不是1936年才加入国际联盟，也不是提前加入1945年成立的联合国。",
+      "effects": "P＋1；政治点＋25；成为两种独立终点的共同前置。",
+      "adaptation": "这一步仍不立即解除附属关系。",
+      "notes": "",
+      "eventTitle": "英联邦中的加拿大声音",
+      "eventBody": "加拿大希望合作建立在本国自主决策之上。",
+      "eventOptions": "确认",
+      "description": "世界正在变得动荡，沉默并不能使加拿大置身事外。我们的代表应当能够阐明本国的立场，并以自己的名义参与国际事务。与英国和其他伙伴保持合作，并不妨碍加拿大拥有独立的判断；恰恰相反，明确的立场才能带来可靠的合作。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "研究期间若提前独立，继续研究；完成时不再增加谈判进度。若成为第三国附属，则取消且不发奖励。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "B01",
+      "name": "出席1937年帝国会议",
+      "days": 35,
+      "parents": [
+        "A02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "1937会议 · 谈判进度＋1",
+      "condition": "完成A02；日期不早于1937年5月；英国存在，加拿大与英国未交战。",
+      "history": "【史实节点 H04】1937年帝国会议。会议具体加拿大立场需补正式报告，不写成会议首次赐予加拿大独立。",
+      "effects": "P＋1；政治点＋25。",
+      "adaptation": "开始时间是游戏门槛，不要求研究进度精确复制会议日程。",
+      "notes": "",
+      "eventTitle": "加拿大代表团抵达伦敦",
+      "eventBody": "讨论共同事务，但加拿大仍保留本国政策判断。",
+      "eventOptions": "确认",
+      "description": "帝国会议为各自治领与英国讨论共同事务提供了机会。加拿大代表团将前往伦敦，陈述我们的关切，听取伙伴的意见，并在合作中维护自主空间。会议不是重新领取权利的场合，而是让各方适应已经发生的政治变化。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "英国不存在或英加交战时取消，不发完成奖励。加拿大提前独立时允许继续，但不再增加谈判进度。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "B02",
+      "name": "明确自主外交原则",
+      "days": 35,
+      "parents": [
+        "B01"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 稳定度＋3%",
+      "condition": "B01。",
+      "history": "【历史概括】加拿大政府在帝国合作与本国外交决策之间确立自主空间；不伪造一份特定日期的“独立宣言”。",
+      "effects": "P＋1；稳定度＋3个百分点。",
+      "adaptation": "此处先用谈判与稳定度效果，是否真的限制自动参战需在实装时结合附属规则设计。",
+      "notes": "",
+      "eventTitle": "合作不等于自动追随",
+      "eventBody": "加拿大强调，重大外交行动应经过自己的政治程序。",
+      "eventOptions": "确认",
+      "description": "共同的传统并不意味着每一次危机都必须得到相同的回答。加拿大可以与英国交换意见、协调行动，但重大外交决定仍应经过本国的政治程序。我们需要把这一原则说清楚，让今后的合作建立在知情、自愿与相互尊重之上。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "加拿大提前独立时允许继续，但不再增加谈判进度；英加交战或加拿大成为第三国附属时取消且不发奖励。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "B03",
+      "name": "召集特别议会",
+      "days": 7,
+      "parents": [
+        "B02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "1939议会 · 谈判进度＋1",
+      "condition": "B02；英国与德国交战，加拿大尚未参加该场对德战争；不设置固定1939年门槛，允许战争提前发生。",
+      "history": "【史实节点 H05】1939年9月7日加拿大议会特别会期是叙事锚点。议会讨论、内阁建议和正式宣战是不同程序。",
+      "effects": "P＋1；政治点＋20；解锁B04。",
+      "adaptation": "游戏7天不代表历史会期必定持续7天。若加拿大已因其他机制参战，可旁路此节点但不领取P与政治点；其后置视为满足。",
+      "notes": "",
+      "eventTitle": "加拿大议会将决定参战问题",
+      "eventBody": "伦敦收到加拿大启动本国议会程序的消息。",
+      "eventOptions": "确认",
+      "description": "欧洲战争的阴影已经笼罩大西洋。加拿大是否参战，不能只由海外传来的消息决定。我们应召集议会，让政府说明局势，让代表们讨论国家将承担的责任，以本国的政治程序面对这场危机。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "英德战争结束时取消；若加拿大已参加对德战争，按跳过规则处理。加拿大不再直属英国时按已独立或换宗主国的不同情况处理，不能从第三国强行释放。",
+      "bypass": "加拿大已参加对德战争，或已独立时，可以跳过并满足B04的前置；不领取谈判进度与政治点。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "B04",
+      "name": "为战争决策争取共识",
+      "days": 14,
+      "parents": [
+        "B03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 稳定度＋3%",
+      "condition": "B03已完成或按上述条件旁路；英国仍与德国交战。",
+      "history": "【历史概括 H05】将议会、政府和国内政治讨论概括成一项国策，不声称各群体完全没有分歧。",
+      "effects": "P＋1；稳定度＋3个百分点；解锁F01所需的议会条件。",
+      "adaptation": "不强制实行征兵，不删除历史上存在的国内争议；征兵危机可留给以后的扩展。",
+      "notes": "",
+      "eventTitle": "渥太华完成战争政策讨论",
+      "eventBody": "加拿大准备以自主决定的形式处理战争与和平。",
+      "eventOptions": "确认",
+      "description": "战争将影响每一个家庭，也将考验加拿大内部不同地区与群体之间的信任。政府必须说明目标、资源与可能的牺牲，争取足以支撑国家行动的共识。我们不能假装分歧不存在，但可以让最终决定建立在公开讨论和明确责任之上。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "英德战争结束时取消；加拿大提前独立时可按跳过规则处理；成为第三国附属时取消。",
+      "bypass": "如果加拿大已通过其他方式独立，可跳过本国策并满足其后置国策的前置要求；不增加谈判进度，不补发政治点或其他完成奖励。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "C01",
+      "name": "重议英加经济关系",
+      "days": 35,
+      "parents": [
+        "A02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "谈判进度＋1 · 开启援助",
+      "condition": "A02；加拿大仍直属英国。",
+      "history": "【历史背景 H07＋架空机制】1932年渥太华会议与帝国特惠可作为经济联系的背景，不是购买独立的证明。",
+      "effects": "P＋1；开启C02/C03互斥选择。选择前提示贡献的实际工厂数和持续时间。",
+      "adaptation": "以工业援助直接换P的交易由模组虚构。",
+      "notes": "",
+      "eventTitle": "加拿大提出经济合作方案",
+      "eventBody": "加拿大愿意讨论有限工业援助，以换取更宽松的独立过渡。",
+      "eventOptions": "确认",
+      "description": "英加之间的经济联系深厚，但合作的形式并非不能改变。我们可以重新讨论工业贡献的规模、持续时间与政治安排，使义务和自主权更加相称。与其让过渡始终停留在模糊的承诺中，不如把双方愿意承担的责任写进清楚的方案。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "如果加拿大不再直属英国：取消本国策并清除研究进度；不发放完成奖励，不向新的宗主国转交工厂或人力。",
+      "bypass": "如果加拿大已通过其他方式独立，可跳过本国策并满足其后置国策的前置要求；不增加谈判进度，不补发政治点或其他完成奖励。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "C02",
+      "name": "民用工业援助",
+      "days": 35,
+      "parents": [
+        "C01"
+      ],
+      "mode": "all",
+      "exclusive": "C03",
+      "summary": "进度＋2 · 额外10%民工180天",
+      "condition": "C01；至少有1座可用于额外贡献的民工；与C03互斥；没有正在执行的过渡协议。",
+      "history": "【架空机制】不挂靠一份并不存在的历史独立条约。",
+      "effects": "P＋2；英国额外获得加拿大10%民工使用权，180天，按共同规则处理上限和协议接替。",
+      "adaptation": "这是选择付出短期产能的快速谈判路线，不永久转移工厂。",
+      "notes": "",
+      "eventTitle": "加拿大提供民用工业援助",
+      "eventBody": "显示实际获得的工厂数、期限以及给予加拿大的过渡优惠。",
+      "eventOptions": "确认",
+      "description": "有限的民用工业援助，可以成为推动谈判的筹码。加拿大愿意暂时让出一部分生产能力，支持双方认可的合作项目；作为交换，英国应接受更宽松、更明确的过渡条件。这项安排必须设有期限，不能成为无限延长依赖的理由。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "如果不再直属英国、已开始过渡协议，或没有可贡献的民工，则取消且不发奖励。无法手动暂停不妨碍这些条件触发自动取消。",
+      "bypass": "若已经独立，按政治路线跳过处理且不发援助奖励。除此之外不自动跳过；不能因选择C03而领取本项奖励。",
+      "startCost": "开始时不预扣工厂。完成后才提供180天额外10%民工使用权；与既有同类贡献合计上限60%。正式过渡签署后改用协议总比例，不重复叠加。"
+    },
+    {
+      "id": "C03",
+      "name": "军需生产援助",
+      "days": 35,
+      "parents": [
+        "C01"
+      ],
+      "mode": "all",
+      "exclusive": "C02",
+      "summary": "进度＋2 · 额外10%军工180天",
+      "condition": "C01；至少有1座可用于额外贡献的军工；与C02互斥；没有正在执行的过渡协议。",
+      "history": "【架空机制】加拿大真实战时生产可提供氛围，但不能证明存在“军工换独立”协议。",
+      "effects": "P＋2；英国额外获得加拿大10%军工使用权，180天，按共同规则处理。",
+      "adaptation": "不能通过再完成C02重复累计援助或奖励。",
+      "notes": "",
+      "eventTitle": "加拿大以军需生产支持英国",
+      "eventBody": "显示援助规模及调整后的独立过渡条件。",
+      "eventOptions": "确认",
+      "description": "军需供应关系着英国的防务，也关系着加拿大在协商中的分量。我们可以提出一项有期限的军工援助，以实际贡献换取更有利的主权安排。产能的让渡应当有限且清楚，国家的未来则不应被一项临时合作永久束缚。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "如果不再直属英国、已开始过渡协议，或没有可贡献的军工，则取消且不发奖励。无法手动暂停不妨碍这些条件触发自动取消。",
+      "bypass": "若已经独立，按政治路线跳过处理且不发援助奖励。除此之外不自动跳过；不能因选择C02而领取本项奖励。",
+      "startCost": "开始时不预扣工厂。完成后才提供180天额外10%军工使用权；与既有同类贡献合计上限60%。正式过渡签署后改用协议总比例，不重复叠加。"
+    },
+    {
+      "id": "C04",
+      "name": "以合作换取过渡保障",
+      "days": 35,
+      "parents": [
+        "C02",
+        "C03"
+      ],
+      "mode": "any",
+      "exclusive": "",
+      "summary": "进度＋1 · 保障过渡时间表",
+      "condition": "C02或C03；加拿大仍直属英国。已有过渡协议也可完成，用于减轻剩余负担。",
+      "history": "【架空机制】本模组提出的协商成果，不命名为虚构的历史条约。",
+      "effects": "P＋1；稳定度＋2个百分点；满足F02的协商前置。",
+      "adaptation": "此项不自行扣英国政治点，不自动签署协议。",
+      "notes": "",
+      "eventTitle": "加拿大要求明确独立时间表",
+      "eventBody": "双方可按最新进度安排过渡，并明确工厂援助的结束方式。",
+      "eventOptions": "确认",
+      "description": "善意只有落实为可以执行的承诺，才足以支撑一次真正的过渡。我们应把援助的终点、行政责任的调整和独立的时间表一并摆上谈判桌。加拿大需要知道自己还将承担多少义务，也需要知道这些义务何时结束。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "如果加拿大不再直属英国：取消本国策并清除研究进度；不发放完成奖励，不向新的宗主国转交工厂或人力。",
+      "bypass": "如果加拿大已通过其他方式独立，可跳过本国策并满足其后置国策的前置要求；不增加谈判进度，不补发政治点或其他完成奖励。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "D01",
+      "name": "扩建本土军需生产",
+      "days": 70,
+      "parents": [
+        "A02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "军工＋1 · 建筑槽＋1",
+      "condition": "完成A02；加拿大控制至少一个可以接收新增建筑槽与军工的本土核心地区。",
+      "history": "【历史概括】加拿大在战争中扩大工业生产；这一扩建国策不绑定某个未经核实的工厂开工日期。",
+      "effects": "在一个加拿大控制的本土核心地区增加1个建筑槽和1座军工；P不变。",
+      "adaptation": "具体地区与工厂数量是平衡设计，不能宣传成某一家工厂的准确还原。",
+      "notes": "",
+      "eventTitle": "加拿大扩大本土生产",
+      "eventBody": "仍直属英国时通知宗主国；已独立不发宗主通知。",
+      "eventOptions": "确认",
+      "description": "一个能够自主作出决定的国家，也需要有能力支撑这些决定。加拿大应扩充本土军需生产，培养熟练工人，完善供应环节，减少对海外交付的被动依赖。新增的生产能力将首先服务于我们自己的防务需要。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "暂时没有符合条件的建设地区时自动暂停并保留进度；恢复控制后继续。加拿大独立不影响研究。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "D02",
+      "name": "英联邦空军训练计划",
+      "days": 70,
+      "parents": [
+        "D01"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "空军经验＋25 · 空军基地＋2",
+      "condition": "完成D01；日期不早于1939年12月；加拿大和英国存在且非敌对，处于同一阵营或共同战争；加拿大控制至少一个机场尚可扩建的本土核心地区。",
+      "history": "【史实节点 H08】1939年12月签署的英联邦空军训练计划，以加拿大为重要训练基地；准确条款与日期需补证。",
+      "effects": "空军经验＋25；一个本土核心地区空军基地＋2级，不超过引擎上限；P不变。",
+      "adaptation": "不将训练计划写成英国批准加拿大独立的法律条件。",
+      "notes": "",
+      "eventTitle": "加拿大承办英联邦空军训练",
+      "eventBody": "合作通知。加拿大已独立时仍可开展。",
+      "eventOptions": "确认",
+      "description": "现代空战需要大量训练有素的飞行员和地勤人员。加拿大拥有开展训练的空间，也有条件为英联邦的共同防务作出重要贡献。通过扩建训练设施和组织教学，我们可以帮助伙伴，同时积累属于加拿大自己的航空经验。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "合作关系中断或没有可扩建机场的本土核心地区时自动暂停并保留进度；英加交战时取消。加拿大独立本身不影响合作。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "D03",
+      "name": "扩大大西洋护航能力",
+      "days": 70,
+      "parents": [
+        "D01"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "船坞＋1 · 海军经验＋15",
+      "condition": "完成D01；加拿大处于战争中，控制至少一个可以接收新增建筑槽与船坞的本土沿海核心地区。",
+      "history": "【历史概括 H09】加拿大在大西洋战役中的护航、海军扩张与商船保护。",
+      "effects": "沿海本土核心地区增加1个建筑槽和1座海军船坞；海军经验＋15；P不变。",
+      "adaptation": "一座船坞只是规模抽象，不等于真实舰船产量。",
+      "notes": "",
+      "eventTitle": "加拿大增加护航投入",
+      "eventBody": "存在共同敌人时通知英国，反映合作贡献。",
+      "eventOptions": "确认",
+      "description": "横跨大西洋的航线维系着物资运输与共同作战。面对潜艇和其他海上威胁，加拿大必须扩大护航能力，改善舰艇保障，并让海军在实战中成长。保护商船不仅是援助伙伴，也是保护我们自身的经济与安全。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "战争结束或失去所有合适的沿海建设地区时自动暂停并保留进度；条件恢复后继续。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "D04",
+      "name": "自主统筹战时生产",
+      "days": 70,
+      "parents": [
+        "D02",
+        "D03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "军工＋1 · 陆军经验＋15",
+      "condition": "完成D02与D03；日期不早于1940年4月；加拿大处于战争中，控制至少一个可以接收新增建筑槽与军工的本土核心地区。",
+      "history": "【史实背景 H10】1940年加拿大军需与供应部门的建立，可作为集中协调生产的背景；机构正式名称与职责需核对。",
+      "effects": "在本土核心地区增加1个建筑槽和1座军工；陆军经验＋15；P不变。",
+      "adaptation": "独立后仍可研究；不是必须完成工业分支才能独立。",
+      "notes": "",
+      "eventTitle": "加拿大统筹本国战争生产",
+      "eventBody": "有共同战争时给英国合作通知。",
+      "eventOptions": "确认",
+      "description": "战争生产不能依靠彼此孤立的工厂和临时拼凑的订单。我们应协调原料、劳动力与军需需求，让本国能够统筹生产方向。集中管理并不是放弃自主，而是让加拿大有能力决定如何最有效地使用自己的资源。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "战争结束或暂时没有合适的建设地区时自动暂停并保留进度；加拿大独立不影响研究。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "E01",
+      "name": "接近华盛顿",
+      "days": 35,
+      "parents": [
+        "A03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "政治点＋25 · 接触美国",
+      "condition": "A03；美国存在，加美未交战，美国与英国未交战。",
+      "history": "【历史概括】加美外交与经济联系逐步加深，并非加拿大首次与美国建立关系。",
+      "effects": "政治点＋25；解锁E02；P不变。",
+      "adaptation": "不自动加入美国阵营，不让美国变成新宗主国。",
+      "notes": "",
+      "eventTitle": "加拿大加强与美国的接触",
+      "eventBody": "仍直属英国时通知英国；向美国发不带强制资源义务的合作通知。",
+      "eventOptions": "确认",
+      "description": "美国是加拿大无法忽视的邻国，也是重要的经济与安全伙伴。加强与华盛顿的接触，可以让我们更直接地讨论共同关切，减少误判，并寻找新的合作机会。这样的接近应服务于加拿大的利益，而不是以一种依赖取代另一种依赖。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "美国不存在、加美交战或美英交战时取消；加拿大独立不影响研究。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "E02",
+      "name": "奥格登斯堡协定",
+      "days": 35,
+      "parents": [
+        "E01"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "稳定度＋2% · 北美防务",
+      "condition": "E01；不早于1940年8月；加拿大、美国非敌对；加拿大处于对德战争中；美国不与英国交战。",
+      "history": "【史实节点 H11】1940年8月加美防务合作的奥格登斯堡协定，涉及常设联合防御委员会安排。",
+      "effects": "稳定度＋2个百分点；解锁E03；P不变。",
+      "adaptation": "此草稿不强制签署游戏中的军事同盟，数值效果只落在加拿大。若以后加入美国实质义务，应增加美国接受/拒绝的谈判分支。",
+      "notes": "",
+      "eventTitle": "加美就北美防务达成合作",
+      "eventBody": "英国收到合作通知；美国收到对应事件。",
+      "eventOptions": "确认",
+      "description": "欧洲战局提醒我们，北美的安全也需要提前筹划。加拿大与美国可以就共同防御交换意见，建立持续协商的基础。通过奥格登斯堡的合作安排，我们将把两国的安全联系放到更明确的框架之中，同时保留各自的决定权。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "美国不存在、加美交战或美英交战时取消；加拿大与德国结束战争时自动暂停，保留进度。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "E03",
+      "name": "常设联合防御委员会",
+      "days": 35,
+      "parents": [
+        "E02"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "陆军／空军经验各＋15",
+      "condition": "E02；加美仍非敌对，美国仍不与英国交战。",
+      "history": "【史实节点 H11】委员会是奥格登斯堡安排的重要组成，不是几年后才另签的新独立协议；拆成第二个国策表现落实工作。",
+      "effects": "陆军经验＋15、空军经验＋15；P不变。",
+      "adaptation": "不把北美防务合作说成取得加拿大法律独立的步骤。",
+      "notes": "",
+      "eventTitle": "北美防务协调进入常态",
+      "eventBody": "向英国和美国发送合作通知。",
+      "eventOptions": "确认",
+      "description": "一次会谈不足以应对不断变化的防务问题。我们需要让加美双方的人员持续交换信息，研究防御需求，并向各自政府提出建议。常设联合防御委员会将把合作从临时接触推进为有组织的日常工作。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "美国不存在、加美交战或美英交战时取消且不发奖励。加拿大独立不影响研究。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "E04",
+      "name": "海德公园宣言",
+      "days": 35,
+      "parents": [
+        "E03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "民工＋1 · 政治点＋25",
+      "condition": "完成E03；日期不早于1941年4月；加拿大处于对德战争中；加美非敌对且美国不与英国交战；加拿大控制至少一个可接收新增民工的本土核心地区。",
+      "history": "【史实节点 H12】1941年4月加美协调战时生产与物资供应的海德公园宣言。具体采购、支付及援助安排待原文核实。",
+      "effects": "一个本土核心地区增加1个建筑槽和1座民工；政治点＋25；P不变。",
+      "adaptation": "新增民工是经济合作的玩法表达，不声称美国历史上直接赠送这座工厂。",
+      "notes": "",
+      "eventTitle": "加美协调战时供应",
+      "eventBody": "向英美发合作通知，说明加拿大的建设收益。",
+      "eventOptions": "确认",
+      "description": "战争对物资与生产的需求，使加美经济之间的协调变得更加重要。海德公园的安排为双方讨论供应与生产合作提供了契机。加拿大应利用这一机会改善资源配置，使本国工业更有效地参与共同努力，而不是被无序的需求牵着走。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "加美交战、美国不存在或美英交战时取消；战争或建设条件暂时不满足时自动暂停并保留进度。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "F01",
+      "name": "自主决定战争与和平",
+      "days": 7,
+      "parents": [
+        "A04",
+        "B04"
+      ],
+      "mode": "all",
+      "exclusive": "F02",
+      "summary": "立即独立 · 英国收到事件",
+      "condition": "A04＋B04；加拿大仍直属英国；英国与德国交战；与F02互斥。",
+      "history": "【史实节点 H06】1939年9月10日加拿大自主对德宣战是历史锚点，体现主权的行使，不是首次拥有法律独立的日子。",
+      "effects": "立即解除附属关系；停止工厂贡献及对应英国行政消耗；沿用通用重建奖励；现有阵营与战争状态保留。若尚未参战，给加拿大事件选择“自主加入对德战争”或“暂缓参战”，后者标为非历史选择。宣战选择须遵守当时外交有效性。",
+      "adaptation": "解除附属是游戏映射，宣战是加拿大另行作出的决定，不让两个效果在和平世界线失控。",
+      "notes": "",
+      "eventTitle": "加拿大以自己的名义作出决定",
+      "eventBody": "通知正式独立及贡献结束。英国只有确认按钮，不可扣住结果。",
+      "eventOptions": "确认",
+      "description": "战争与和平是国家必须自己承担后果的决定。加拿大已经具备自己的政治程序、外交判断与公共责任，现在应以自己的名义作出选择。我们可以与英国并肩行动，但这样的行动应来自加拿大的决定，而非附属地位下的自动追随。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "研究期间已经独立，则跳过且不重复触发独立奖励；若成为第三国附属或英德战争结束，则取消。不能因“无法取消”而绕过外交关系检查。",
+      "bypass": "加拿大已独立时跳过；不重复改变外交关系、不刷新重建效果，F03可在其余条件满足时研究。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "F02",
+      "name": "签署提前独立安排",
+      "days": 35,
+      "parents": [
+        "A04",
+        "C04"
+      ],
+      "mode": "all",
+      "exclusive": "F01",
+      "summary": "提出协议 · 按谈判进度定价",
+      "condition": "A04＋C04、P≥4；加拿大仍直属英国；未在过渡中；未使用过独立过渡协议；无未结束的附属国剥削惩罚；与F01互斥。",
+      "history": "【架空机制】保留英联邦关系的提前协商路线，不伪造历史协定名称或签署日期。",
+      "effects": "向英国发起正式请求，按当时P档列出完整条款。英国选择“签署”才扣英国政治点、转交加拿大人力并开始过渡；签署需英国政治点足够且关系仍有效。选择“暂缓”或政治点不足时不扣任何资源。",
+      "adaptation": "英国拒绝不会卡死加拿大：解锁加拿大“重提过渡请求”决议，30天冷却、双方无费用；自首次请求起等待90天且仍直属英国后，可通过“结束无期限协商”决议和平独立。该保障是明确架空机制，完成时也通知原宗主国。英国已签署则按协议计时，不同时执行90天保障。",
+      "notes": "",
+      "eventTitle": "加拿大请求签署独立过渡安排",
+      "eventBody": "显示英国签署成本、每日行政消耗、所得工厂，以及加拿大预计独立时间。",
+      "eventOptions": "确认",
+      "description": "继续合作并不要求无限期地维持附属关系。经过一系列协商，我们已经能够提出一份有期限、有明确责任的独立安排。现在应把方案正式交给伦敦，让双方决定如何结束旧有关系，并为今后的合作留下稳定的基础。",
+      "canPause": false,
+      "canCancel": false,
+      "invalidation": "研究期间英国主动签署过渡协议，则跳过并沿用正在执行的协议；已独立则跳过；换成第三国宗主或出现未结束的剥削惩罚时取消。",
+      "bypass": "已经进入本模组对英过渡协议，或已经独立时跳过；不重复签署、扣费、转交人力或发放重建奖励。F03仍要求实际独立。",
+      "startCost": "本国策开始时不扣英国政治点，不预转加拿大人力。只有完成后的英国事件选择签署且满足条件，才按届时谈判进度结算双方费用。"
+    },
+    {
+      "id": "F03",
+      "name": "平等的英联邦伙伴",
+      "days": 35,
+      "parents": [
+        "F01",
+        "F02"
+      ],
+      "mode": "any",
+      "exclusive": "",
+      "summary": "政治点＋50 · 稳定度＋3%",
+      "condition": "加拿大已经独立，且F01或F02已完成；如经本模组英国主动过渡协议独立，则允许直接研究本项。独立前不得研究。",
+      "history": "【历史概括 H02/H03】主权自主与保留英联邦合作可以并存，不等于继续附属。",
+      "effects": "政治点＋50；稳定度＋3个百分点；不自动更换阵营。",
+      "adaptation": "“英联邦伙伴”是本分支的政治叙事，不等于引擎自动建立一个新阵营。",
+      "notes": "",
+      "eventTitle": "从附属关系走向平等合作",
+      "eventBody": "英国存在且英加未交战时发送外交事件。",
+      "eventOptions": "确认",
+      "description": "自主并不意味着遗忘共同的历史，也不意味着所有合作都必须终止。加拿大可以作为平等的伙伴继续参与英联邦事务，在符合本国利益的地方与英国并肩前行。关系的基础将是相互尊重，而不是一方对另一方的支配。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "如果重新成为附属国，取消国策且不发奖励；保持独立即可继续，不因阵营变化自动取消。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    },
+    {
+      "id": "F04",
+      "name": "独立后的国家建设",
+      "days": 70,
+      "parents": [
+        "F03"
+      ],
+      "mode": "all",
+      "exclusive": "",
+      "summary": "民工＋1 · 政治点＋25",
+      "condition": "完成F03；加拿大保持独立，控制至少一个可以接收新增建筑槽与民工的本土核心地区。",
+      "history": "【历史概括】加拿大自主发展能力的收尾表达，没有虚构一项同名的历史重建计划。",
+      "effects": "本土核心地区增加1个建筑槽和1座民工；政治点＋25。不刷新独立时已有的180天建造速度奖励。",
+      "adaptation": "避免把和平独立写成国家刚遭战争毁灭，宣传可用“建设”而非“战后重建”。",
+      "notes": "",
+      "eventTitle": "",
+      "eventBody": "无宗主国事件；加拿大收到《自主发展的加拿大》完成提示。",
+      "eventOptions": "确认",
+      "description": "政治自主的意义，最终要体现在国家能够为自己的人民作出什么样的选择。我们应把新的决策空间用于建设工业、改善行政和支持长期发展。加拿大的未来不应只由摆脱了什么来定义，更应由我们接下来能够建设什么来定义。",
+      "canPause": true,
+      "canCancel": true,
+      "invalidation": "重新成为附属国时取消；暂时没有合适的建设地区时自动暂停并保留进度。",
+      "bypass": "不自动跳过。手动取消或条件失效而取消时，不发放完成奖励；只有完整完成才给予效果。",
+      "startCost": "开始时不额外扣除政治点、工厂或人力；研究期间沿用原版国策政治点消耗。"
+    }
+  ],
+  "title": "加拿大国策草图",
+  "selected": "C01",
+  "version": 2
+}</script>
+<script>
+(()=>{
+'use strict';
+const q=s=>document.querySelector(s);
+const originalDocument=document.documentElement.outerHTML;
+const data=JSON.parse(q('#focus-data').textContent),nodes=data.nodes,byId=new Map(nodes.map(n=>[n.id,n])),cards=new Map();
+let selected=nodes.some(n=>n.id===data.selected)?data.selected:nodes[0].id;
+let dirty=false;
+const positions={A01:[2,0],A02:[2,1],A03:[2,2],A04:[2,3],B01:[0,2],B02:[0,3],B03:[0,4],B04:[0,5],C01:[1,2],C02:[1,3],C03:[1,4],C04:[1,5],D01:[3,2],D02:[3,3],D03:[3,4],D04:[3,5],E01:[4,3],E02:[4,4],E03:[4,5],E04:[4,6],F01:[1,7],F02:[3,7],F03:[2,8],F04:[2,9]};
+q('#page-title').textContent=data.title;document.title=data.title;
+Object.entries(data.branches).forEach(([key,title])=>{const span=document.createElement('span');span.textContent=key+' '+title;q('#branches').appendChild(span);});
+function children(id){return nodes.filter(n=>n.parents.includes(id)).map(n=>n.id);}
+function walk(id,up){const seen=new Set();function visit(k){for(const v of up?byId.get(k).parents:children(k)){if(!seen.has(v)){seen.add(v);visit(v);}}}visit(id);return seen;}
+nodes.forEach(n=>{const b=document.createElement('button');b.type='button';b.className='node';b.dataset.node=n.id;b.innerHTML='<span class="node-id"></span><span class="node-name"></span><span class="node-days"></span><span class="node-effect"></span><span class="node-rule"></span>';b.addEventListener('click',()=>select(n.id));cards.set(n.id,b);q('#grid').appendChild(b);});
+function nav(target,ids){target.replaceChildren();for(const id of ids){const b=document.createElement('button');b.type='button';b.textContent=id+' · '+byId.get(id).name;b.addEventListener('click',()=>{select(id);cards.get(id).scrollIntoView({block:'nearest'});});target.appendChild(b);}if(!ids.length){const span=document.createElement('span');span.className='muted';span.textContent='无';target.appendChild(span);}}
+function select(id){selected=id;const n=byId.get(id);document.querySelectorAll('[data-field]').forEach(f=>f.value=typeof n[f.dataset.field]==='boolean'?String(n[f.dataset.field]):n[f.dataset.field]??'');q('#selected-id').textContent=n.id+' · '+(data.branches[n.id[0]]||'国策');q('#error').textContent='';update();}
+function update(){const before=walk(selected,true),after=walk(selected,false),n=byId.get(selected);nodes.forEach(item=>{const b=cards.get(item.id);b.className='node'+(item.id===selected?' selected':before.has(item.id)?' before':after.has(item.id)?' after':'')+(n.exclusive===item.id?' excluded':'');b.setAttribute('aria-pressed',String(item.id===selected));b.querySelector('.node-id').textContent=item.id;b.querySelector('.node-name').textContent=item.name||'未命名国策';b.querySelector('.node-days').textContent=item.days+' 天';b.querySelector('.node-effect').textContent=item.summary;b.querySelector('.node-rule').textContent=[item.exclusive?'与'+item.exclusive+'互斥':'',item.parents.length>1?(item.mode==='any'?'前置任选其一':'需全部前置'):''].filter(Boolean).join(' · ');});q('#parents-label').textContent='前置国策 · '+(n.mode==='any'?'任选其一':'全部完成');nav(q('#parents'),n.parents);nav(q('#children'),children(selected));q('#exclusive').textContent=n.exclusive?'互斥：'+n.exclusive+' '+byId.get(n.exclusive).name:'';layout();}
+function layout(){const w=q('#map').clientWidth,cols=w>=600?5:w>=430?3:2;q('#grid').style.gridTemplateColumns='repeat('+cols+',minmax(0,1fr))';if(cols===5&&nodes.every(n=>positions[n.id])){nodes.forEach(n=>{cards.get(n.id).style.gridColumn=positions[n.id][0]+1;cards.get(n.id).style.gridRow=positions[n.id][1]+1;});}else{const ranks=new Map();function rank(id){if(ranks.has(id))return ranks.get(id);const p=byId.get(id).parents;const r=p.length?1+Math.max(...p.map(rank)):0;ranks.set(id,r);return r;}const groups=new Map();nodes.forEach(n=>{const r=rank(n.id);if(!groups.has(r))groups.set(r,[]);groups.get(r).push(n);});let row=1;[...groups].sort((a,b)=>a[0]-b[0]).forEach(([,group])=>{group.forEach((n,i)=>{cards.get(n.id).style.gridColumn=i%cols+1;cards.get(n.id).style.gridRow=row+Math.floor(i/cols);});row+=Math.ceil(group.length/cols);});}requestAnimationFrame(draw);}
+function draw(){const svg=q('#wires'),base=q('#map').getBoundingClientRect(),before=walk(selected,true),after=walk(selected,false);svg.setAttribute('viewBox','0 0 '+base.width+' '+base.height);svg.replaceChildren();const ns='http://www.w3.org/2000/svg';nodes.forEach(n=>n.parents.forEach(id=>{const a=cards.get(id).getBoundingClientRect(),b=cards.get(n.id).getBoundingClientRect(),x1=a.left-base.left+a.width/2,y1=a.bottom-base.top+2,x2=b.left-base.left+b.width/2,y2=b.top-base.top-3,gutter=Math.min(base.width-2,a.right-base.left+8);const d=Math.abs(x1-x2)<2&&y2-y1<60?`M${x1},${y1} V${y2}`:`M${x1},${y1} V${y1+8} H${gutter} V${y2-10} H${x2} V${y2}`;const kind=before.has(id)&&(n.id===selected||before.has(n.id))?'before':(id===selected||after.has(id))&&after.has(n.id)?'after':'';for(const line of [d,`M${x2-3},${y2-4} L${x2},${y2} L${x2+3},${y2-4}`]){const p=document.createElementNS(ns,'path');p.setAttribute('d',line);p.setAttribute('class',kind);svg.appendChild(p);}}));}
+document.querySelectorAll('[data-field]').forEach(f=>f.addEventListener('input',()=>{if(f.type==='number'&&(!f.checkValidity()||f.value==='')){q('#error').textContent='天数请输入1—3650之间的整数。';return;}byId.get(selected)[f.dataset.field]=f.tagName==='SELECT'?f.value==='true':f.type==='number'?Number(f.value):f.value;q('#error').textContent='';dirty=true;q('#save-status').textContent='有修改尚未保存到文件';update();}));
+q('#locate-node').addEventListener('click',()=>cards.get(selected).scrollIntoView({block:'center'}));
+q('#preview-focus').addEventListener('click',()=>{const n=byId.get(selected);q('#focus-preview-title').textContent=n.name||'未填写国策标题';q('#focus-preview-days').textContent='完成时间：'+n.days+'天';q('#focus-preview-description').textContent=n.description||'尚未填写游戏内国策描述。';const parents=n.parents.length?'前置国策（'+(n.mode==='any'?'任选其一':'全部完成')+'）：\n'+n.parents.map(id=>'• '+id+' '+byId.get(id).name).join('\n'):'前置国策：无';q('#focus-preview-requirements').textContent=parents+(n.exclusive?'\n互斥：'+n.exclusive+' '+byId.get(n.exclusive).name:'')+'\n\n开启条件：\n'+n.condition;q('#focus-preview-rules').textContent=(n.canPause?'允许手动暂停国策研究':'无法手动暂停国策研究')+'\n'+(n.canCancel?'允许手动取消国策':'无法手动取消国策')+'\n\n条件失效：\n'+n.invalidation+'\n\n跳过：\n'+n.bypass+'\n\n花费：\n'+n.startCost;q('#focus-preview-effects').textContent=n.effects;q('#focus-dialog').showModal();q('#focus-dialog').scrollTop=0;});
+q('#close-focus').addEventListener('click',()=>q('#focus-dialog').close());
+q('#preview-event').addEventListener('click',()=>{const n=byId.get(selected);q('#event-preview-title').textContent=n.eventTitle||'未填写事件标题';q('#event-preview-body').textContent=n.eventBody||'在这里预览你填写的事件正文。';q('#event-preview-actions').replaceChildren();const options=(n.eventOptions||'确认').split('\n').map(s=>s.trim()).filter(Boolean);options.forEach(label=>{const b=document.createElement('button');b.textContent=label;b.addEventListener('click',()=>q('#event-dialog').close());q('#event-preview-actions').appendChild(b);});q('#event-dialog').showModal();q('#event-dialog').scrollTop=0;});
+q('#close-event').addEventListener('click',()=>q('#event-dialog').close());
+q('#save-page').addEventListener('click',()=>{data.selected=selected;data.updatedAt=new Date().toISOString();const json=JSON.stringify(data,null,2).replace(/</g,'\\u003c');const pattern=/(<script id="focus-data" type="application\/json">)[\s\S]*?(<\/script>)/;const html='<!doctype html>\n'+originalDocument.replace(pattern,(_,start,end)=>start+'\n'+json+'\n'+end);const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=(data.title||'国策草图').replace(/[<>:"/\\|?*]/g,'-')+'.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);dirty=false;q('#save-status').textContent='已生成下载文件；下次打开保存后的页面';});
+window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue='';}});
+select(selected);new ResizeObserver(()=>requestAnimationFrame(layout)).observe(q('#map'));
+})();
+</script></body></html>

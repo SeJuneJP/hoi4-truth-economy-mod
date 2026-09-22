@@ -1,0 +1,265 @@
+afc_can_set_terms = {
+	clamp_variable = { var = afc_can_p min = 0 max = 6 }
+	if = {
+		limit = { check_variable = { afc_can_p = 0 } }
+		set_variable = { afc_can_days = 360 }
+		set_variable = { afc_can_manpower_rate = 150 }
+		set_variable = { afc_can_admin = 1 }
+		set_variable = { afc_can_share_adjustment = 0 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 1 } }
+		set_variable = { afc_can_days = 300 }
+		set_variable = { afc_can_manpower_rate = 120 }
+		set_variable = { afc_can_admin = 0.85 }
+		set_variable = { afc_can_share_adjustment = -0.1 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 2 } }
+		set_variable = { afc_can_days = 240 }
+		set_variable = { afc_can_manpower_rate = 90 }
+		set_variable = { afc_can_admin = 0.7 }
+		set_variable = { afc_can_share_adjustment = -0.2 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 3 } }
+		set_variable = { afc_can_days = 180 }
+		set_variable = { afc_can_manpower_rate = 60 }
+		set_variable = { afc_can_admin = 0.55 }
+		set_variable = { afc_can_share_adjustment = -0.3 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 4 } }
+		set_variable = { afc_can_days = 120 }
+		set_variable = { afc_can_manpower_rate = 30 }
+		set_variable = { afc_can_admin = 0.4 }
+		set_variable = { afc_can_share_adjustment = -0.4 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 5 } }
+		set_variable = { afc_can_days = 90 }
+		set_variable = { afc_can_manpower_rate = 0 }
+		set_variable = { afc_can_admin = 0.25 }
+		set_variable = { afc_can_share_adjustment = -0.45 }
+	}
+	if = {
+		limit = { check_variable = { afc_can_p = 6 } }
+		set_variable = { afc_can_days = 60 }
+		set_variable = { afc_can_manpower_rate = 0 }
+		set_variable = { afc_can_admin = 0.1 }
+		set_variable = { afc_can_share_adjustment = -0.5 }
+	}
+}
+
+# CAN scope. P gains during a running protocol only reduce future obligations.
+afc_can_progress_changed = {
+ afc_can_set_terms = yes
+ if = {
+  limit = { has_country_flag = afc_can_transition is_subject_of = ENG has_autonomy_state = afc_autonomy_transition }
+  if = {
+   limit = { check_variable = { afc_can_remaining > afc_can_days } }
+   set_variable = { afc_can_remaining = afc_can_days }
+  }
+  add_dynamic_modifier = { modifier = afc_can_transition_adjustment }
+  force_update_dynamic_modifier = yes
+  ENG = { afc_refresh_administration_cost = yes }
+ }
+}
+
+# ENG decision scope, FROM = CAN. Costs are paid by the decision, once.
+afc_can_begin_transition = {
+ FROM = {
+  afc_can_set_terms = yes
+  set_country_flag = afc_transition_active
+  set_country_flag = afc_transition_used
+  set_country_flag = afc_can_transition
+  clr_country_flag = afc_can_treaty_pending
+  set_variable = { afc_transition_overlord = ROOT }
+  set_variable = { afc_can_remaining = afc_can_days }
+ }
+ set_autonomy = { target = FROM autonomy_state = afc_autonomy_transition freedom_level = 0.5 end_wars = no end_civil_wars = no }
+ FROM = {
+  add_dynamic_modifier = { modifier = afc_can_transition_adjustment }
+  set_variable = { afc_transition_manpower = manpower_k }
+  multiply_variable = { afc_transition_manpower = afc_can_manpower_rate }
+  round_variable = afc_transition_manpower
+  ROOT = { add_manpower = FROM.afc_transition_manpower }
+  multiply_variable = { afc_transition_manpower = -1 }
+  add_manpower = afc_transition_manpower
+ }
+ afc_refresh_administration_cost = yes
+}
+
+# CAN scope. Never release Canada from a third-party overlord.
+afc_can_become_independent = {
+ if = {
+  limit = { is_subject_of = ENG }
+  ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_free end_wars = no end_civil_wars = no } }
+  afc_grant_independence_reconstruction = yes
+  afc_can_on_free = yes
+ }
+}
+
+afc_can_cleanup = {
+ clr_country_flag = afc_can_transition
+ clr_country_flag = afc_transition_active
+ clr_country_flag = afc_can_daily_autonomy
+ clr_country_flag = afc_can_treaty_pending
+ set_variable = { afc_can_remaining = 0 }
+ remove_dynamic_modifier = { modifier = afc_can_transition_adjustment }
+ ENG = { afc_refresh_administration_cost = yes }
+}
+
+# CAN scope, invoked from on_subject_free. Hostile rejection resolves only now.
+afc_can_on_free = {
+ if = {
+  limit = { has_country_flag = afc_can_rejected }
+  clr_country_flag = afc_can_rejected
+  if = {
+   limit = { ENG = { exists = yes } }
+   if = { limit = { is_in_faction_with = ENG } faction_leader = { remove_from_faction = CAN } }
+   ENG = { country_event = { id = afc_can.203 days = 1 } }
+  }
+ }
+ else_if = {
+  limit = { OR = { has_country_flag = afc_can_transition has_country_flag = afc_can_daily_autonomy } }
+  if = { limit = { ENG = { exists = yes } } ENG = { country_event = { id = afc_can.204 days = 1 } } }
+ }
+ afc_can_cleanup = yes
+}
+
+afc_can_reject_treaty = {
+ clr_country_flag = afc_can_treaty_pending
+ set_country_flag = afc_can_rejected
+ set_country_flag = afc_can_daily_autonomy
+ add_autonomy_score = { value = 500 localization = afc_can_rejection_autonomy }
+}
+
+afc_can_daily_growth = {
+ add_autonomy_score = { value = 5 localization = afc_can_daily_autonomy_tt }
+ if = {
+  limit = { compare_autonomy_progress_ratio > 0.999 }
+  afc_can_advance_autonomy = yes
+ }
+}
+
+afc_can_daily = {
+ if = {
+  limit = { tag = CAN }
+  if = {
+   limit = { NOT = { is_subject_of = ENG } }
+   if = {
+    limit = { is_subject = no }
+    if = {
+     limit = { OR = { has_country_flag = afc_can_rejected has_country_flag = afc_can_transition has_country_flag = afc_can_daily_autonomy } }
+     afc_can_on_free = yes
+    }
+   }
+   else = {
+    if = {
+     limit = { OR = { has_country_flag = afc_can_rejected has_country_flag = afc_can_transition has_country_flag = afc_can_daily_autonomy } }
+     afc_can_on_free = yes
+    }
+   }
+  }
+  else = {
+   if = {
+    limit = { has_country_flag = afc_can_transition }
+    if = {
+     limit = { has_autonomy_state = afc_autonomy_transition is_subject_of = var:afc_transition_overlord }
+     subtract_from_variable = { afc_can_remaining = 1 }
+     if = { limit = { check_variable = { afc_can_remaining < 1 } } afc_can_become_independent = yes }
+    }
+    else = { afc_can_cleanup = yes }
+   }
+   if = { limit = { is_subject_of = ENG has_country_flag = afc_can_daily_autonomy } afc_can_daily_growth = yes }
+  }
+ }
+}
+
+afc_can_join_britain = {
+ if = {
+  limit = { NOT = { is_in_faction_with = ENG } }
+  if = { limit = { is_in_faction = yes } faction_leader = { remove_from_faction = CAN } }
+  ENG = {
+   if = { limit = { is_in_faction = no } create_faction = afc_can_commonwealth_allies }
+   faction_leader = { add_to_faction = CAN }
+  }
+ }
+}
+
+afc_can_north_america = {
+ afc_can_become_independent = yes
+ afc_can_cleanup = yes
+ set_country_flag = afc_can_north_american_path
+ if = {
+  limit = { NOT = { is_in_faction_with = USA } }
+  if = { limit = { is_in_faction = yes } faction_leader = { remove_from_faction = CAN } }
+ }
+ USA = {
+  if = { limit = { is_in_faction = no } create_faction = afc_can_north_american_federation }
+  else_if = {
+   limit = { has_faction_template = faction_template_usa_commonwealth }
+   faction_leader = { set_faction_name = afc_can_north_american_federation }
+  }
+  faction_leader = { add_to_faction = CAN }
+ }
+}
+afc_can_advance_autonomy = {
+	if = {
+		limit = { has_autonomy_state = autonomy_collaboration_government }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_integrated_puppet freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_integrated_puppet }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_puppet freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_puppet }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_colony freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_colony }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_dominion freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_dominion }
+		afc_can_become_independent = yes
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_associated_dominion }
+		afc_can_become_independent = yes
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_reichskommissariat }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_reichsprotectorate freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_reichsprotectorate }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_satellite freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_satellite }
+		afc_can_become_independent = yes
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_wtt_imperial_protectorate }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_wtt_imperial_associate freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_wtt_imperial_associate }
+		ENG = { set_autonomy = { target = CAN autonomy_state = autonomy_wtt_imperial_subject freedom_level = 0 end_wars = no end_civil_wars = no } }
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_wtt_imperial_subject }
+		afc_can_become_independent = yes
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_supervised_state }
+		afc_can_become_independent = yes
+	}
+	else_if = {
+		limit = { has_autonomy_state = autonomy_personal_union }
+		afc_can_become_independent = yes
+	}
+}

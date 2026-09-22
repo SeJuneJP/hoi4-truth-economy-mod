@@ -1,0 +1,16 @@
+add_namespace = afc_transition
+
+country_event = {
+	id = afc_transition.1
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { afc_complete_transition_effect = yes }
+}
+
+country_event = {
+	id = afc_transition.2
+	title = afc_transition.2.t
+	desc = afc_transition.2.d
+	is_triggered_only = yes
+	option = { name = afc_transition.2.a }
+}

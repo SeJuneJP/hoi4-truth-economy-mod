@@ -1,0 +1,6 @@
+focus_tree = {
+    id = afc_antarctica_shell_tree
+    country = { factor = 0 modifier = { add = 1000 tag = ANT } }
+    default = no
+    # No focuses, shared focuses or continuous focuses: no free factories/units.
+}

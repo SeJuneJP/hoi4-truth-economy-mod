@@ -1,0 +1,4 @@
+afc_economy_dashboard = {
+    icon = GFX_decision_category_generic
+    visible = { afc_econ_country = yes }
+}

@@ -1,0 +1,18 @@
+on_actions = {
+	# Vanilla documents ROOT as the freed subject and FROM as its former master.
+	on_subject_free = {
+		effect = {
+			afc_grant_independence_reconstruction = yes
+			if = { limit = { tag = CAN } afc_can_on_free = yes }
+		}
+	}
+	on_daily = {
+		effect = {
+			afc_can_daily = yes
+			if = { limit = { check_variable = { afc_exploitation_days > 0 } } afc_tick_exploitation_bonus = yes }
+			if = { limit = { check_variable = { afc_subject_days > 0 } } afc_tick_subject_exploitation = yes }
+			if = { limit = { has_country_flag = afc_transition_active } afc_refresh_administration_cost = yes }
+			if = { limit = { has_country_flag = afc_has_exploited_colony } afc_check_colonial_uprisings = yes }
+		}
+	}
+}

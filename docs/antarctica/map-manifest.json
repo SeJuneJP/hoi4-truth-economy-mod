@@ -1,0 +1,4680 @@
+{
+  "source": "D:\\SteamLibrary\\steamapps\\common\\Hearts of Iron IV",
+  "original_size": [
+    5632,
+    2048
+  ],
+  "size": [
+    5632,
+    2304
+  ],
+  "coordinate_shift": 256,
+  "first_province": 13414,
+  "first_state": 1082,
+  "first_region": 305,
+  "coastline_source": "Natural Earth ne_110m_admin_0_countries, public domain",
+  "baseline_sha256": {
+    "provinces.bmp": "e131d30e5dcb13d9c2a8598f820a2de0ae9828f3a24f2bddc1bcfff40f71660a",
+    "definition.csv": "86846be71198d6772c651638aa22e3656133198de9b7c49c6234ed48cf33d87b",
+    "heightmap.bmp": "615300ea13a136ed99d3cba1a8f0b71bb9677d60b27cf474f8abe028f3db4aa4"
+  },
+  "states": [
+    {
+      "id": 1082,
+      "key": "afc_state_ross_west",
+      "name_zh": "罗斯海西岸",
+      "provinces": [
+        13423,
+        13430,
+        13435,
+        13436
+      ],
+      "ports": [
+        13423,
+        13430,
+        13435
+      ]
+    },
+    {
+      "id": 1083,
+      "key": "afc_state_marie_byrd",
+      "name_zh": "玛丽·伯德地",
+      "provinces": [
+        13441,
+        13442,
+        13443,
+        13448,
+        13449,
+        13450,
+        13455,
+        13456,
+        13457,
+        13458,
+        13462,
+        13463,
+        13466,
+        13467
+      ],
+      "ports": [
+        13441,
+        13442,
+        13448,
+        13449,
+        13455,
+        13456,
+        13457,
+        13462,
+        13463,
+        13466
+      ]
+    },
+    {
+      "id": 1084,
+      "key": "afc_state_ellsworth",
+      "name_zh": "埃尔斯沃思地与南极半岛",
+      "provinces": [
+        13472,
+        13473,
+        13477,
+        13478,
+        13479,
+        13483,
+        13487,
+        13490,
+        13493,
+        13499,
+        13501
+      ],
+      "ports": [
+        13472,
+        13477,
+        13478,
+        13479,
+        13483,
+        13487,
+        13490,
+        13493,
+        13499,
+        13501
+      ]
+    },
+    {
+      "id": 1085,
+      "key": "afc_state_weddell",
+      "name_zh": "威德尔海岸",
+      "provinces": [
+        13507,
+        13508,
+        13513,
+        13514,
+        13519,
+        13520,
+        13524,
+        13525,
+        13526
+      ],
+      "ports": [
+        13507,
+        13508,
+        13513,
+        13519,
+        13520,
+        13524
+      ]
+    },
+    {
+      "id": 1086,
+      "key": "afc_state_queen_maud",
+      "name_zh": "毛德皇后地",
+      "provinces": [
+        13530,
+        13532,
+        13533,
+        13537,
+        13538,
+        13539,
+        13543,
+        13544,
+        13545,
+        13548,
+        13550,
+        13551,
+        13552
+      ],
+      "ports": [
+        13530,
+        13532,
+        13537,
+        13543,
+        13548,
+        13550
+      ]
+    },
+    {
+      "id": 1087,
+      "key": "afc_state_enderby",
+      "name_zh": "恩德比地与麦克罗伯逊地",
+      "provinces": [
+        13555,
+        13557,
+        13558,
+        13559,
+        13562,
+        13563,
+        13564,
+        13565,
+        13569,
+        13570,
+        13572,
+        13573,
+        13576,
+        13577,
+        13578,
+        13579
+      ],
+      "ports": [
+        13555,
+        13557,
+        13562,
+        13569,
+        13570,
+        13572,
+        13576,
+        13577
+      ]
+    },
+    {
+      "id": 1088,
+      "key": "afc_state_wilkes",
+      "name_zh": "威尔克斯地",
+      "provinces": [
+        13583,
+        13584,
+        13585,
+        13588,
+        13589,
+        13590,
+        13591,
+        13595,
+        13596,
+        13597,
+        13600,
+        13601,
+        13602,
+        13603
+      ],
+      "ports": [
+        13583,
+        13588,
+        13595,
+        13600
+      ]
+    },
+    {
+      "id": 1089,
+      "key": "afc_state_victoria",
+      "name_zh": "维多利亚地",
+      "provinces": [
+        13606,
+        13608,
+        13609,
+        13610,
+        13613,
+        13615,
+        13616,
+        13617,
+        13621,
+        13623,
+        13625,
+        13629,
+        13631
+      ],
+      "ports": [
+        13606,
+        13608,
+        13613,
+        13615,
+        13621,
+        13623,
+        13625,
+        13629,
+        13631
+      ]
+    }
+  ],
+  "provinces": [
+    {
+      "id": 13414,
+      "rgb": [
+        29,
+        190,
+        147
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        23,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 313
+    },
+    {
+      "id": 13415,
+      "rgb": [
+        72,
+        94,
+        124
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        29,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13416,
+      "rgb": [
+        61,
+        86,
+        204
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        29,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13417,
+      "rgb": [
+        144,
+        112,
+        237
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        29,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13418,
+      "rgb": [
+        39,
+        223,
+        113
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        13,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 313
+    },
+    {
+      "id": 13419,
+      "rgb": [
+        118,
+        169,
+        134
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        213,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 313
+    },
+    {
+      "id": 13420,
+      "rgb": [
+        220,
+        62,
+        68
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        205,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13421,
+      "rgb": [
+        98,
+        148,
+        165
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        205,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13422,
+      "rgb": [
+        53,
+        98,
+        129
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        205,
+        2272
+      ],
+      "pixels": 10399,
+      "region": 313
+    },
+    {
+      "id": 13423,
+      "rgb": [
+        48,
+        166,
+        157
+      ],
+      "land": true,
+      "sector": 0,
+      "coastal": true,
+      "center": [
+        346,
+        2293
+      ],
+      "pixels": 162,
+      "port": {
+        "land": [
+          341,
+          2293
+        ],
+        "sea": [
+          340,
+          2293
+        ],
+        "sea_province": 13422
+      },
+      "region": 305,
+      "state": 1082
+    },
+    {
+      "id": 13424,
+      "rgb": [
+        85,
+        72,
+        237
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        176,
+        2303
+      ],
+      "pixels": 176,
+      "region": 313
+    },
+    {
+      "id": 13425,
+      "rgb": [
+        181,
+        140,
+        217
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        375,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 313
+    },
+    {
+      "id": 13426,
+      "rgb": [
+        56,
+        114,
+        82
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        381,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13427,
+      "rgb": [
+        215,
+        20,
+        141
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        381,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13428,
+      "rgb": [
+        155,
+        216,
+        238
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        381,
+        2245
+      ],
+      "pixels": 10544,
+      "region": 313
+    },
+    {
+      "id": 13429,
+      "rgb": [
+        204,
+        215,
+        100
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        425,
+        2284
+      ],
+      "pixels": 2299,
+      "region": 313
+    },
+    {
+      "id": 13430,
+      "rgb": [
+        64,
+        233,
+        18
+      ],
+      "land": true,
+      "sector": 0,
+      "coastal": true,
+      "center": [
+        510,
+        2292
+      ],
+      "pixels": 2636,
+      "port": {
+        "land": [
+          510,
+          2282
+        ],
+        "sea": [
+          510,
+          2281
+        ],
+        "sea_province": 13429
+      },
+      "region": 305,
+      "state": 1082
+    },
+    {
+      "id": 13431,
+      "rgb": [
+        183,
+        43,
+        56
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        565,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 313
+    },
+    {
+      "id": 13432,
+      "rgb": [
+        58,
+        117,
+        207
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        557,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13433,
+      "rgb": [
+        116,
+        69,
+        38
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        557,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 313
+    },
+    {
+      "id": 13434,
+      "rgb": [
+        105,
+        17,
+        76
+      ],
+      "land": false,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        561,
+        2256
+      ],
+      "pixels": 3662,
+      "region": 313
+    },
+    {
+      "id": 13435,
+      "rgb": [
+        213,
+        195,
+        125
+      ],
+      "land": true,
+      "sector": 0,
+      "coastal": true,
+      "center": [
+        681,
+        2280
+      ],
+      "pixels": 6907,
+      "port": {
+        "land": [
+          680,
+          2258
+        ],
+        "sea": [
+          680,
+          2257
+        ],
+        "sea_province": 13434
+      },
+      "region": 305,
+      "state": 1082
+    },
+    {
+      "id": 13436,
+      "rgb": [
+        121,
+        186,
+        82
+      ],
+      "land": true,
+      "sector": 0,
+      "coastal": false,
+      "center": [
+        528,
+        2303
+      ],
+      "pixels": 176,
+      "region": 305,
+      "state": 1082
+    },
+    {
+      "id": 13437,
+      "rgb": [
+        211,
+        98,
+        60
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        727,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 314
+    },
+    {
+      "id": 13438,
+      "rgb": [
+        147,
+        113,
+        60
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        733,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13439,
+      "rgb": [
+        26,
+        137,
+        137
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        733,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13440,
+      "rgb": [
+        122,
+        184,
+        234
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        724,
+        2236
+      ],
+      "pixels": 7024,
+      "region": 314
+    },
+    {
+      "id": 13441,
+      "rgb": [
+        67,
+        112,
+        221
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        840,
+        2245
+      ],
+      "pixels": 127,
+      "port": {
+        "land": [
+          840,
+          2243
+        ],
+        "sea": [
+          840,
+          2242
+        ],
+        "sea_province": 13440
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13442,
+      "rgb": [
+        21,
+        98,
+        74
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        746,
+        2265
+      ],
+      "pixels": 3409,
+      "port": {
+        "land": [
+          745,
+          2256
+        ],
+        "sea": [
+          745,
+          2255
+        ],
+        "sea_province": 13440
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13443,
+      "rgb": [
+        56,
+        214,
+        162
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        717,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13444,
+      "rgb": [
+        213,
+        184,
+        39
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        917,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 314
+    },
+    {
+      "id": 13445,
+      "rgb": [
+        155,
+        224,
+        105
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        909,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13446,
+      "rgb": [
+        143,
+        157,
+        164
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        909,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13447,
+      "rgb": [
+        209,
+        158,
+        66
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        886,
+        2249
+      ],
+      "pixels": 1747,
+      "region": 314
+    },
+    {
+      "id": 13448,
+      "rgb": [
+        119,
+        211,
+        93
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        915,
+        2248
+      ],
+      "pixels": 291,
+      "port": {
+        "land": [
+          915,
+          2245
+        ],
+        "sea": [
+          915,
+          2244
+        ],
+        "sea_province": 13447
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13449,
+      "rgb": [
+        30,
+        183,
+        134
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1029,
+        2276
+      ],
+      "pixels": 8522,
+      "port": {
+        "land": [
+          1024,
+          2251
+        ],
+        "sea": [
+          1024,
+          2250
+        ],
+        "sea_province": 13447
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13450,
+      "rgb": [
+        28,
+        18,
+        177
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        880,
+        2303
+      ],
+      "pixels": 176,
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13451,
+      "rgb": [
+        73,
+        126,
+        101
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1079,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 314
+    },
+    {
+      "id": 13452,
+      "rgb": [
+        208,
+        154,
+        111
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1085,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13453,
+      "rgb": [
+        177,
+        64,
+        58
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1085,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13454,
+      "rgb": [
+        126,
+        27,
+        163
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1134,
+        2240
+      ],
+      "pixels": 7636,
+      "region": 314
+    },
+    {
+      "id": 13455,
+      "rgb": [
+        207,
+        153,
+        162
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1225,
+        2228
+      ],
+      "pixels": 93,
+      "port": {
+        "land": [
+          1225,
+          2225
+        ],
+        "sea": [
+          1225,
+          2224
+        ],
+        "sea_province": 13454
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13456,
+      "rgb": [
+        112,
+        216,
+        21
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1212,
+        2244
+      ],
+      "pixels": 518,
+      "port": {
+        "land": [
+          1212,
+          2237
+        ],
+        "sea": [
+          1212,
+          2236
+        ],
+        "sea_province": 13454
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13457,
+      "rgb": [
+        66,
+        66,
+        152
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1075,
+        2266
+      ],
+      "pixels": 2317,
+      "port": {
+        "land": [
+          1074,
+          2257
+        ],
+        "sea": [
+          1074,
+          2256
+        ],
+        "sea_province": 13454
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13458,
+      "rgb": [
+        60,
+        231,
+        209
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1069,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13459,
+      "rgb": [
+        158,
+        203,
+        232
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1269,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 314
+    },
+    {
+      "id": 13460,
+      "rgb": [
+        50,
+        72,
+        166
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1261,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 314
+    },
+    {
+      "id": 13461,
+      "rgb": [
+        190,
+        111,
+        120
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1332,
+        2212
+      ],
+      "pixels": 9854,
+      "region": 314
+    },
+    {
+      "id": 13462,
+      "rgb": [
+        114,
+        69,
+        160
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1239,
+        2229
+      ],
+      "pixels": 481,
+      "port": {
+        "land": [
+          1238,
+          2232
+        ],
+        "sea": [
+          1238,
+          2233
+        ],
+        "sea_province": 13461
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13463,
+      "rgb": [
+        49,
+        33,
+        65
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1246,
+        2239
+      ],
+      "pixels": 231,
+      "port": {
+        "land": [
+          1245,
+          2237
+        ],
+        "sea": [
+          1245,
+          2236
+        ],
+        "sea_province": 13461
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13464,
+      "rgb": [
+        219,
+        180,
+        66
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1287,
+        2244
+      ],
+      "pixels": 197,
+      "region": 314
+    },
+    {
+      "id": 13465,
+      "rgb": [
+        113,
+        76,
+        174
+      ],
+      "land": false,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1236,
+        2262
+      ],
+      "pixels": 124,
+      "region": 314
+    },
+    {
+      "id": 13466,
+      "rgb": [
+        90,
+        231,
+        180
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": true,
+      "center": [
+        1367,
+        2272
+      ],
+      "pixels": 10228,
+      "port": {
+        "land": [
+          1367,
+          2242
+        ],
+        "sea": [
+          1367,
+          2241
+        ],
+        "sea_province": 13461
+      },
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13467,
+      "rgb": [
+        46,
+        91,
+        201
+      ],
+      "land": true,
+      "sector": 1,
+      "coastal": false,
+      "center": [
+        1232,
+        2303
+      ],
+      "pixels": 176,
+      "region": 306,
+      "state": 1083
+    },
+    {
+      "id": 13468,
+      "rgb": [
+        91,
+        62,
+        147
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1431,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 315
+    },
+    {
+      "id": 13469,
+      "rgb": [
+        22,
+        49,
+        180
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1437,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 315
+    },
+    {
+      "id": 13470,
+      "rgb": [
+        29,
+        87,
+        97
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1437,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 315
+    },
+    {
+      "id": 13471,
+      "rgb": [
+        154,
+        25,
+        126
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1537,
+        2232
+      ],
+      "pixels": 4815,
+      "region": 315
+    },
+    {
+      "id": 13472,
+      "rgb": [
+        96,
+        19,
+        47
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1426,
+        2257
+      ],
+      "pixels": 5746,
+      "port": {
+        "land": [
+          1433,
+          2240
+        ],
+        "sea": [
+          1433,
+          2239
+        ],
+        "sea_province": 13471
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13473,
+      "rgb": [
+        100,
+        113,
+        95
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1421,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13474,
+      "rgb": [
+        199,
+        191,
+        104
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1621,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 315
+    },
+    {
+      "id": 13475,
+      "rgb": [
+        136,
+        235,
+        98
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1613,
+        2152
+      ],
+      "pixels": 10541,
+      "region": 315
+    },
+    {
+      "id": 13476,
+      "rgb": [
+        101,
+        90,
+        118
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1613,
+        2212
+      ],
+      "pixels": 7527,
+      "region": 315
+    },
+    {
+      "id": 13477,
+      "rgb": [
+        74,
+        137,
+        40
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1751,
+        2200
+      ],
+      "pixels": 362,
+      "port": {
+        "land": [
+          1747,
+          2194
+        ],
+        "sea": [
+          1747,
+          2193
+        ],
+        "sea_province": 13476
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13478,
+      "rgb": [
+        80,
+        142,
+        20
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1713,
+        2211
+      ],
+      "pixels": 2476,
+      "port": {
+        "land": [
+          1727,
+          2197
+        ],
+        "sea": [
+          1727,
+          2196
+        ],
+        "sea_province": 13476
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13479,
+      "rgb": [
+        209,
+        51,
+        47
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1756,
+        2239
+      ],
+      "pixels": 195,
+      "port": {
+        "land": [
+          1754,
+          2237
+        ],
+        "sea": [
+          1754,
+          2236
+        ],
+        "sea_province": 13476
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13480,
+      "rgb": [
+        219,
+        224,
+        41
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1620,
+        2246
+      ],
+      "pixels": 459,
+      "region": 315
+    },
+    {
+      "id": 13481,
+      "rgb": [
+        169,
+        221,
+        166
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1744,
+        2289
+      ],
+      "pixels": 2609,
+      "region": 315
+    },
+    {
+      "id": 13482,
+      "rgb": [
+        220,
+        165,
+        151
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1612,
+        2302
+      ],
+      "pixels": 34,
+      "region": 315
+    },
+    {
+      "id": 13483,
+      "rgb": [
+        198,
+        181,
+        96
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1692,
+        2263
+      ],
+      "pixels": 7479,
+      "port": {
+        "land": [
+          1692,
+          2243
+        ],
+        "sea": [
+          1692,
+          2242
+        ],
+        "sea_province": 13476
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13484,
+      "rgb": [
+        167,
+        105,
+        129
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1605,
+        2303
+      ],
+      "pixels": 155,
+      "region": 315
+    },
+    {
+      "id": 13485,
+      "rgb": [
+        130,
+        101,
+        195
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1783,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 315
+    },
+    {
+      "id": 13486,
+      "rgb": [
+        65,
+        120,
+        189
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1788,
+        2124
+      ],
+      "pixels": 9613,
+      "region": 315
+    },
+    {
+      "id": 13487,
+      "rgb": [
+        89,
+        75,
+        178
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1827,
+        2147
+      ],
+      "pixels": 947,
+      "port": {
+        "land": [
+          1826,
+          2140
+        ],
+        "sea": [
+          1826,
+          2139
+        ],
+        "sea_province": 13486
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13488,
+      "rgb": [
+        34,
+        212,
+        106
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1764,
+        2160
+      ],
+      "pixels": 148,
+      "region": 315
+    },
+    {
+      "id": 13489,
+      "rgb": [
+        140,
+        173,
+        46
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1863,
+        2185
+      ],
+      "pixels": 6982,
+      "region": 315
+    },
+    {
+      "id": 13490,
+      "rgb": [
+        130,
+        54,
+        138
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1779,
+        2196
+      ],
+      "pixels": 3449,
+      "port": {
+        "land": [
+          1791,
+          2181
+        ],
+        "sea": [
+          1791,
+          2180
+        ],
+        "sea_province": 13489
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13491,
+      "rgb": [
+        238,
+        190,
+        126
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1896,
+        2245
+      ],
+      "pixels": 5679,
+      "region": 315
+    },
+    {
+      "id": 13492,
+      "rgb": [
+        214,
+        31,
+        22
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1762,
+        2227
+      ],
+      "pixels": 43,
+      "region": 315
+    },
+    {
+      "id": 13493,
+      "rgb": [
+        165,
+        207,
+        102
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        1787,
+        2243
+      ],
+      "pixels": 4837,
+      "port": {
+        "land": [
+          1791,
+          2269
+        ],
+        "sea": [
+          1791,
+          2270
+        ],
+        "sea_province": 13491
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13494,
+      "rgb": [
+        189,
+        173,
+        163
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1773,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 315
+    },
+    {
+      "id": 13495,
+      "rgb": [
+        114,
+        112,
+        192
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1973,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 315
+    },
+    {
+      "id": 13496,
+      "rgb": [
+        29,
+        116,
+        107
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1965,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 315
+    },
+    {
+      "id": 13497,
+      "rgb": [
+        222,
+        214,
+        203
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1965,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 315
+    },
+    {
+      "id": 13498,
+      "rgb": [
+        150,
+        127,
+        48
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1965,
+        2272
+      ],
+      "pixels": 10332,
+      "region": 315
+    },
+    {
+      "id": 13499,
+      "rgb": [
+        47,
+        67,
+        206
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        2079,
+        2300
+      ],
+      "pixels": 229,
+      "port": {
+        "land": [
+          2079,
+          2298
+        ],
+        "sea": [
+          2079,
+          2297
+        ],
+        "sea_province": 13498
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13500,
+      "rgb": [
+        124,
+        91,
+        236
+      ],
+      "land": false,
+      "sector": 2,
+      "coastal": false,
+      "center": [
+        1936,
+        2303
+      ],
+      "pixels": 112,
+      "region": 315
+    },
+    {
+      "id": 13501,
+      "rgb": [
+        47,
+        235,
+        17
+      ],
+      "land": true,
+      "sector": 2,
+      "coastal": true,
+      "center": [
+        2048,
+        2303
+      ],
+      "pixels": 64,
+      "port": {
+        "land": [
+          2048,
+          2303
+        ],
+        "sea": [
+          2048,
+          2302
+        ],
+        "sea_province": 13498
+      },
+      "region": 307,
+      "state": 1084
+    },
+    {
+      "id": 13502,
+      "rgb": [
+        131,
+        210,
+        143
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2135,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 316
+    },
+    {
+      "id": 13503,
+      "rgb": [
+        49,
+        107,
+        203
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2141,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13504,
+      "rgb": [
+        122,
+        120,
+        130
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2141,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13505,
+      "rgb": [
+        123,
+        70,
+        133
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2141,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13506,
+      "rgb": [
+        114,
+        37,
+        177
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2125,
+        2289
+      ],
+      "pixels": 4798,
+      "region": 316
+    },
+    {
+      "id": 13507,
+      "rgb": [
+        125,
+        22,
+        216
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2280,
+        2301
+      ],
+      "pixels": 114,
+      "port": {
+        "land": [
+          2280,
+          2299
+        ],
+        "sea": [
+          2280,
+          2298
+        ],
+        "sea_province": 13506
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13508,
+      "rgb": [
+        129,
+        49,
+        163
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2113,
+        2302
+      ],
+      "pixels": 16,
+      "port": {
+        "land": [
+          2113,
+          2301
+        ],
+        "sea": [
+          2113,
+          2300
+        ],
+        "sea_province": 13506
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13509,
+      "rgb": [
+        52,
+        68,
+        121
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2325,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 316
+    },
+    {
+      "id": 13510,
+      "rgb": [
+        23,
+        200,
+        207
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2317,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13511,
+      "rgb": [
+        186,
+        34,
+        190
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2317,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13512,
+      "rgb": [
+        31,
+        129,
+        115
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2313,
+        2268
+      ],
+      "pixels": 7471,
+      "region": 316
+    },
+    {
+      "id": 13513,
+      "rgb": [
+        97,
+        136,
+        44
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2445,
+        2290
+      ],
+      "pixels": 3088,
+      "port": {
+        "land": [
+          2445,
+          2278
+        ],
+        "sea": [
+          2445,
+          2277
+        ],
+        "sea_province": 13512
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13514,
+      "rgb": [
+        69,
+        147,
+        180
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2288,
+        2303
+      ],
+      "pixels": 176,
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13515,
+      "rgb": [
+        201,
+        232,
+        197
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2487,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 316
+    },
+    {
+      "id": 13516,
+      "rgb": [
+        73,
+        96,
+        25
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2493,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13517,
+      "rgb": [
+        78,
+        188,
+        237
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2493,
+        2185
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13518,
+      "rgb": [
+        229,
+        149,
+        61
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2492,
+        2244
+      ],
+      "pixels": 6936,
+      "region": 316
+    },
+    {
+      "id": 13519,
+      "rgb": [
+        211,
+        226,
+        159
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2617,
+        2255
+      ],
+      "pixels": 3630,
+      "port": {
+        "land": [
+          2614,
+          2235
+        ],
+        "sea": [
+          2614,
+          2234
+        ],
+        "sea_province": 13518
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13520,
+      "rgb": [
+        27,
+        115,
+        62
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2477,
+        2289
+      ],
+      "pixels": 4922,
+      "port": {
+        "land": [
+          2476,
+          2276
+        ],
+        "sea": [
+          2476,
+          2275
+        ],
+        "sea_province": 13518
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13521,
+      "rgb": [
+        228,
+        49,
+        177
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2677,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 316
+    },
+    {
+      "id": 13522,
+      "rgb": [
+        196,
+        134,
+        194
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2669,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 316
+    },
+    {
+      "id": 13523,
+      "rgb": [
+        102,
+        96,
+        64
+      ],
+      "land": false,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2684,
+        2202
+      ],
+      "pixels": 6406,
+      "region": 316
+    },
+    {
+      "id": 13524,
+      "rgb": [
+        194,
+        87,
+        21
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": true,
+      "center": [
+        2712,
+        2228
+      ],
+      "pixels": 4154,
+      "port": {
+        "land": [
+          2712,
+          2215
+        ],
+        "sea": [
+          2712,
+          2214
+        ],
+        "sea_province": 13523
+      },
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13525,
+      "rgb": [
+        127,
+        121,
+        24
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2669,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13526,
+      "rgb": [
+        34,
+        127,
+        101
+      ],
+      "land": true,
+      "sector": 3,
+      "coastal": false,
+      "center": [
+        2640,
+        2303
+      ],
+      "pixels": 176,
+      "region": 308,
+      "state": 1085
+    },
+    {
+      "id": 13527,
+      "rgb": [
+        66,
+        112,
+        223
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2839,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 317
+    },
+    {
+      "id": 13528,
+      "rgb": [
+        75,
+        54,
+        56
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2845,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 317
+    },
+    {
+      "id": 13529,
+      "rgb": [
+        164,
+        70,
+        69
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2845,
+        2185
+      ],
+      "pixels": 9640,
+      "region": 317
+    },
+    {
+      "id": 13530,
+      "rgb": [
+        220,
+        160,
+        77
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        2938,
+        2209
+      ],
+      "pixels": 921,
+      "port": {
+        "land": [
+          2938,
+          2203
+        ],
+        "sea": [
+          2938,
+          2202
+        ],
+        "sea_province": 13529
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13531,
+      "rgb": [
+        58,
+        187,
+        127
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2818,
+        2218
+      ],
+      "pixels": 115,
+      "region": 317
+    },
+    {
+      "id": 13532,
+      "rgb": [
+        65,
+        134,
+        214
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        2861,
+        2245
+      ],
+      "pixels": 10445,
+      "port": {
+        "land": [
+          2861,
+          2216
+        ],
+        "sea": [
+          2861,
+          2215
+        ],
+        "sea_province": 13529
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13533,
+      "rgb": [
+        114,
+        98,
+        218
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2829,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13534,
+      "rgb": [
+        133,
+        162,
+        120
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3029,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 317
+    },
+    {
+      "id": 13535,
+      "rgb": [
+        174,
+        50,
+        86
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3021,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 317
+    },
+    {
+      "id": 13536,
+      "rgb": [
+        65,
+        214,
+        28
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3004,
+        2195
+      ],
+      "pixels": 3811,
+      "region": 317
+    },
+    {
+      "id": 13537,
+      "rgb": [
+        105,
+        190,
+        187
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        3088,
+        2222
+      ],
+      "pixels": 6749,
+      "port": {
+        "land": [
+          3088,
+          2202
+        ],
+        "sea": [
+          3088,
+          2201
+        ],
+        "sea_province": 13536
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13538,
+      "rgb": [
+        156,
+        108,
+        29
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3021,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13539,
+      "rgb": [
+        26,
+        53,
+        64
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        2992,
+        2303
+      ],
+      "pixels": 176,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13540,
+      "rgb": [
+        116,
+        65,
+        168
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3191,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 317
+    },
+    {
+      "id": 13541,
+      "rgb": [
+        70,
+        75,
+        62
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3197,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 317
+    },
+    {
+      "id": 13542,
+      "rgb": [
+        231,
+        228,
+        53
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3194,
+        2182
+      ],
+      "pixels": 8545,
+      "region": 317
+    },
+    {
+      "id": 13543,
+      "rgb": [
+        139,
+        27,
+        204
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        3332,
+        2205
+      ],
+      "pixels": 2015,
+      "port": {
+        "land": [
+          3327,
+          2196
+        ],
+        "sea": [
+          3327,
+          2195
+        ],
+        "sea_province": 13542
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13544,
+      "rgb": [
+        127,
+        183,
+        192
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3197,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13545,
+      "rgb": [
+        149,
+        70,
+        33
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3181,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13546,
+      "rgb": [
+        156,
+        174,
+        148
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3381,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 317
+    },
+    {
+      "id": 13547,
+      "rgb": [
+        192,
+        74,
+        90
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3373,
+        2152
+      ],
+      "pixels": 10528,
+      "region": 317
+    },
+    {
+      "id": 13548,
+      "rgb": [
+        65,
+        39,
+        74
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        3515,
+        2181
+      ],
+      "pixels": 33,
+      "port": {
+        "land": [
+          3515,
+          2180
+        ],
+        "sea": [
+          3515,
+          2179
+        ],
+        "sea_province": 13547
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13549,
+      "rgb": [
+        101,
+        139,
+        196
+      ],
+      "land": false,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3420,
+        2191
+      ],
+      "pixels": 1302,
+      "region": 317
+    },
+    {
+      "id": 13550,
+      "rgb": [
+        165,
+        49,
+        161
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": true,
+      "center": [
+        3490,
+        2213
+      ],
+      "pixels": 9257,
+      "port": {
+        "land": [
+          3486,
+          2185
+        ],
+        "sea": [
+          3486,
+          2184
+        ],
+        "sea_province": 13549
+      },
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13551,
+      "rgb": [
+        211,
+        121,
+        57
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3373,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13552,
+      "rgb": [
+        126,
+        103,
+        35
+      ],
+      "land": true,
+      "sector": 4,
+      "coastal": false,
+      "center": [
+        3344,
+        2303
+      ],
+      "pixels": 176,
+      "region": 309,
+      "state": 1086
+    },
+    {
+      "id": 13553,
+      "rgb": [
+        98,
+        25,
+        61
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3543,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 318
+    },
+    {
+      "id": 13554,
+      "rgb": [
+        125,
+        132,
+        232
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3549,
+        2125
+      ],
+      "pixels": 10424,
+      "region": 318
+    },
+    {
+      "id": 13555,
+      "rgb": [
+        81,
+        157,
+        112
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        3655,
+        2154
+      ],
+      "pixels": 137,
+      "port": {
+        "land": [
+          3655,
+          2153
+        ],
+        "sea": [
+          3655,
+          2152
+        ],
+        "sea_province": 13554
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13556,
+      "rgb": [
+        209,
+        68,
+        214
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3530,
+        2166
+      ],
+      "pixels": 1568,
+      "region": 318
+    },
+    {
+      "id": 13557,
+      "rgb": [
+        143,
+        226,
+        23
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        3642,
+        2185
+      ],
+      "pixels": 8991,
+      "port": {
+        "land": [
+          3634,
+          2157
+        ],
+        "sea": [
+          3634,
+          2156
+        ],
+        "sea_province": 13556
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13558,
+      "rgb": [
+        74,
+        86,
+        172
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3549,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13559,
+      "rgb": [
+        180,
+        89,
+        93
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3533,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13560,
+      "rgb": [
+        68,
+        113,
+        191
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3733,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 318
+    },
+    {
+      "id": 13561,
+      "rgb": [
+        137,
+        59,
+        178
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3781,
+        2150
+      ],
+      "pixels": 8753,
+      "region": 318
+    },
+    {
+      "id": 13562,
+      "rgb": [
+        114,
+        173,
+        80
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        3706,
+        2172
+      ],
+      "pixels": 1807,
+      "port": {
+        "land": [
+          3712,
+          2164
+        ],
+        "sea": [
+          3712,
+          2163
+        ],
+        "sea_province": 13561
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13563,
+      "rgb": [
+        223,
+        167,
+        212
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3725,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13564,
+      "rgb": [
+        71,
+        194,
+        130
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3725,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13565,
+      "rgb": [
+        17,
+        179,
+        192
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3696,
+        2303
+      ],
+      "pixels": 176,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13566,
+      "rgb": [
+        60,
+        155,
+        202
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3895,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 318
+    },
+    {
+      "id": 13567,
+      "rgb": [
+        168,
+        72,
+        124
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3901,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 318
+    },
+    {
+      "id": 13568,
+      "rgb": [
+        31,
+        111,
+        55
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3936,
+        2185
+      ],
+      "pixels": 8058,
+      "region": 318
+    },
+    {
+      "id": 13569,
+      "rgb": [
+        122,
+        138,
+        58
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        3884,
+        2190
+      ],
+      "pixels": 932,
+      "port": {
+        "land": [
+          3884,
+          2178
+        ],
+        "sea": [
+          3884,
+          2177
+        ],
+        "sea_province": 13568
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13570,
+      "rgb": [
+        230,
+        47,
+        129
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        4036,
+        2205
+      ],
+      "pixels": 1570,
+      "port": {
+        "land": [
+          4031,
+          2196
+        ],
+        "sea": [
+          4031,
+          2195
+        ],
+        "sea_province": 13568
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13571,
+      "rgb": [
+        151,
+        54,
+        59
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3899,
+        2222
+      ],
+      "pixels": 674,
+      "region": 318
+    },
+    {
+      "id": 13572,
+      "rgb": [
+        229,
+        96,
+        36
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        3955,
+        2245
+      ],
+      "pixels": 9885,
+      "port": {
+        "land": [
+          3944,
+          2218
+        ],
+        "sea": [
+          3944,
+          2217
+        ],
+        "sea_province": 13571
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13573,
+      "rgb": [
+        160,
+        63,
+        72
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        3885,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13574,
+      "rgb": [
+        144,
+        201,
+        197
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        4085,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 318
+    },
+    {
+      "id": 13575,
+      "rgb": [
+        82,
+        199,
+        190
+      ],
+      "land": false,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        4075,
+        2150
+      ],
+      "pixels": 8441,
+      "region": 318
+    },
+    {
+      "id": 13576,
+      "rgb": [
+        56,
+        175,
+        138
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        4193,
+        2171
+      ],
+      "pixels": 2127,
+      "port": {
+        "land": [
+          4186,
+          2163
+        ],
+        "sea": [
+          4186,
+          2162
+        ],
+        "sea_province": 13575
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13577,
+      "rgb": [
+        223,
+        91,
+        145
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": true,
+      "center": [
+        4077,
+        2212
+      ],
+      "pixels": 10553,
+      "port": {
+        "land": [
+          4057,
+          2183
+        ],
+        "sea": [
+          4057,
+          2182
+        ],
+        "sea_province": 13575
+      },
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13578,
+      "rgb": [
+        224,
+        129,
+        24
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        4077,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13579,
+      "rgb": [
+        51,
+        63,
+        151
+      ],
+      "land": true,
+      "sector": 5,
+      "coastal": false,
+      "center": [
+        4048,
+        2303
+      ],
+      "pixels": 176,
+      "region": 310,
+      "state": 1087
+    },
+    {
+      "id": 13580,
+      "rgb": [
+        108,
+        189,
+        137
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4247,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 319
+    },
+    {
+      "id": 13581,
+      "rgb": [
+        177,
+        237,
+        78
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4253,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 319
+    },
+    {
+      "id": 13582,
+      "rgb": [
+        87,
+        188,
+        154
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4312,
+        2163
+      ],
+      "pixels": 2276,
+      "region": 319
+    },
+    {
+      "id": 13583,
+      "rgb": [
+        213,
+        149,
+        182
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": true,
+      "center": [
+        4247,
+        2192
+      ],
+      "pixels": 8283,
+      "port": {
+        "land": [
+          4247,
+          2169
+        ],
+        "sea": [
+          4247,
+          2168
+        ],
+        "sea_province": 13582
+      },
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13584,
+      "rgb": [
+        63,
+        185,
+        27
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4253,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13585,
+      "rgb": [
+        71,
+        72,
+        122
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4237,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13586,
+      "rgb": [
+        211,
+        213,
+        184
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4437,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 319
+    },
+    {
+      "id": 13587,
+      "rgb": [
+        107,
+        95,
+        178
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4481,
+        2144
+      ],
+      "pixels": 6541,
+      "region": 319
+    },
+    {
+      "id": 13588,
+      "rgb": [
+        184,
+        94,
+        47
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": true,
+      "center": [
+        4426,
+        2166
+      ],
+      "pixels": 4020,
+      "port": {
+        "land": [
+          4430,
+          2151
+        ],
+        "sea": [
+          4430,
+          2150
+        ],
+        "sea_province": 13587
+      },
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13589,
+      "rgb": [
+        228,
+        134,
+        154
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4429,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13590,
+      "rgb": [
+        27,
+        120,
+        116
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4429,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13591,
+      "rgb": [
+        47,
+        237,
+        117
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4400,
+        2303
+      ],
+      "pixels": 176,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13592,
+      "rgb": [
+        44,
+        83,
+        22
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4599,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 319
+    },
+    {
+      "id": 13593,
+      "rgb": [
+        128,
+        23,
+        45
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4605,
+        2125
+      ],
+      "pixels": 10533,
+      "region": 319
+    },
+    {
+      "id": 13594,
+      "rgb": [
+        154,
+        35,
+        173
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4669,
+        2162
+      ],
+      "pixels": 1340,
+      "region": 319
+    },
+    {
+      "id": 13595,
+      "rgb": [
+        125,
+        165,
+        60
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": true,
+      "center": [
+        4604,
+        2187
+      ],
+      "pixels": 9247,
+      "port": {
+        "land": [
+          4614,
+          2160
+        ],
+        "sea": [
+          4614,
+          2159
+        ],
+        "sea_province": 13594
+      },
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13596,
+      "rgb": [
+        200,
+        160,
+        193
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4605,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13597,
+      "rgb": [
+        126,
+        179,
+        75
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4589,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13598,
+      "rgb": [
+        88,
+        140,
+        195
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4789,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 319
+    },
+    {
+      "id": 13599,
+      "rgb": [
+        83,
+        38,
+        144
+      ],
+      "land": false,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4823,
+        2143
+      ],
+      "pixels": 6705,
+      "region": 319
+    },
+    {
+      "id": 13600,
+      "rgb": [
+        31,
+        175,
+        206
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": true,
+      "center": [
+        4914,
+        2170
+      ],
+      "pixels": 3854,
+      "port": {
+        "land": [
+          4914,
+          2158
+        ],
+        "sea": [
+          4914,
+          2157
+        ],
+        "sea_province": 13599
+      },
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13601,
+      "rgb": [
+        118,
+        193,
+        108
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4781,
+        2212
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13602,
+      "rgb": [
+        140,
+        114,
+        236
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4781,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13603,
+      "rgb": [
+        72,
+        40,
+        112
+      ],
+      "land": true,
+      "sector": 6,
+      "coastal": false,
+      "center": [
+        4752,
+        2303
+      ],
+      "pixels": 176,
+      "region": 311,
+      "state": 1088
+    },
+    {
+      "id": 13604,
+      "rgb": [
+        33,
+        192,
+        210
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        4951,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 320
+    },
+    {
+      "id": 13605,
+      "rgb": [
+        218,
+        169,
+        209
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        4957,
+        2125
+      ],
+      "pixels": 10467,
+      "region": 320
+    },
+    {
+      "id": 13606,
+      "rgb": [
+        207,
+        29,
+        176
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        4931,
+        2151
+      ],
+      "pixels": 93,
+      "port": {
+        "land": [
+          4928,
+          2151
+        ],
+        "sea": [
+          4927,
+          2151
+        ],
+        "sea_province": 13599
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13607,
+      "rgb": [
+        192,
+        153,
+        44
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5096,
+        2161
+      ],
+      "pixels": 1480,
+      "region": 320
+    },
+    {
+      "id": 13608,
+      "rgb": [
+        35,
+        166,
+        36
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        4991,
+        2190
+      ],
+      "pixels": 9070,
+      "port": {
+        "land": [
+          4991,
+          2165
+        ],
+        "sea": [
+          4991,
+          2164
+        ],
+        "sea_province": 13607
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13609,
+      "rgb": [
+        32,
+        138,
+        84
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        4957,
+        2245
+      ],
+      "pixels": 10560,
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13610,
+      "rgb": [
+        96,
+        121,
+        25
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        4941,
+        2289
+      ],
+      "pixels": 4928,
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13611,
+      "rgb": [
+        194,
+        135,
+        80
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5141,
+        2085
+      ],
+      "pixels": 13200,
+      "region": 320
+    },
+    {
+      "id": 13612,
+      "rgb": [
+        92,
+        141,
+        190
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5141,
+        2152
+      ],
+      "pixels": 10453,
+      "region": 320
+    },
+    {
+      "id": 13613,
+      "rgb": [
+        65,
+        223,
+        107
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5106,
+        2180
+      ],
+      "pixels": 117,
+      "port": {
+        "land": [
+          5108,
+          2178
+        ],
+        "sea": [
+          5108,
+          2177
+        ],
+        "sea_province": 13612
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13614,
+      "rgb": [
+        55,
+        17,
+        162
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5273,
+        2189
+      ],
+      "pixels": 854,
+      "region": 320
+    },
+    {
+      "id": 13615,
+      "rgb": [
+        144,
+        132,
+        144
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5133,
+        2212
+      ],
+      "pixels": 9707,
+      "port": {
+        "land": [
+          5139,
+          2183
+        ],
+        "sea": [
+          5139,
+          2182
+        ],
+        "sea_province": 13612
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13616,
+      "rgb": [
+        215,
+        159,
+        197
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5133,
+        2272
+      ],
+      "pixels": 10560,
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13617,
+      "rgb": [
+        46,
+        109,
+        166
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5104,
+        2303
+      ],
+      "pixels": 176,
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13618,
+      "rgb": [
+        193,
+        95,
+        103
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5303,
+        2071
+      ],
+      "pixels": 8448,
+      "region": 320
+    },
+    {
+      "id": 13619,
+      "rgb": [
+        212,
+        18,
+        43
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5309,
+        2125
+      ],
+      "pixels": 10560,
+      "region": 320
+    },
+    {
+      "id": 13620,
+      "rgb": [
+        201,
+        121,
+        19
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5422,
+        2184
+      ],
+      "pixels": 9297,
+      "region": 320
+    },
+    {
+      "id": 13621,
+      "rgb": [
+        16,
+        100,
+        88
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5288,
+        2206
+      ],
+      "pixels": 1262,
+      "port": {
+        "land": [
+          5289,
+          2198
+        ],
+        "sea": [
+          5289,
+          2197
+        ],
+        "sea_province": 13620
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13622,
+      "rgb": [
+        190,
+        90,
+        30
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5443,
+        2263
+      ],
+      "pixels": 1348,
+      "region": 320
+    },
+    {
+      "id": 13623,
+      "rgb": [
+        20,
+        44,
+        142
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5309,
+        2245
+      ],
+      "pixels": 9214,
+      "port": {
+        "land": [
+          5377,
+          2275
+        ],
+        "sea": [
+          5378,
+          2275
+        ],
+        "sea_province": 13622
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13624,
+      "rgb": [
+        208,
+        26,
+        107
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5399,
+        2289
+      ],
+      "pixels": 2085,
+      "region": 320
+    },
+    {
+      "id": 13625,
+      "rgb": [
+        224,
+        32,
+        153
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5293,
+        2289
+      ],
+      "pixels": 2843,
+      "port": {
+        "land": [
+          5373,
+          2288
+        ],
+        "sea": [
+          5374,
+          2288
+        ],
+        "sea_province": 13624
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13626,
+      "rgb": [
+        100,
+        237,
+        189
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5493,
+        2085
+      ],
+      "pixels": 13199,
+      "region": 320
+    },
+    {
+      "id": 13627,
+      "rgb": [
+        61,
+        231,
+        85
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5485,
+        2152
+      ],
+      "pixels": 10560,
+      "region": 320
+    },
+    {
+      "id": 13628,
+      "rgb": [
+        231,
+        213,
+        38
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5522,
+        2212
+      ],
+      "pixels": 9833,
+      "region": 320
+    },
+    {
+      "id": 13629,
+      "rgb": [
+        175,
+        233,
+        163
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5468,
+        2230
+      ],
+      "pixels": 726,
+      "port": {
+        "land": [
+          5473,
+          2240
+        ],
+        "sea": [
+          5473,
+          2241
+        ],
+        "sea_province": 13628
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13630,
+      "rgb": [
+        45,
+        91,
+        207
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5485,
+        2272
+      ],
+      "pixels": 10500,
+      "region": 320
+    },
+    {
+      "id": 13631,
+      "rgb": [
+        215,
+        189,
+        19
+      ],
+      "land": true,
+      "sector": 7,
+      "coastal": true,
+      "center": [
+        5458,
+        2245
+      ],
+      "pixels": 59,
+      "port": {
+        "land": [
+          5458,
+          2247
+        ],
+        "sea": [
+          5458,
+          2248
+        ],
+        "sea_province": 13630
+      },
+      "region": 312,
+      "state": 1089
+    },
+    {
+      "id": 13632,
+      "rgb": [
+        76,
+        64,
+        44
+      ],
+      "land": false,
+      "sector": 7,
+      "coastal": false,
+      "center": [
+        5456,
+        2303
+      ],
+      "pixels": 176,
+      "region": 320
+    }
+  ]
+}

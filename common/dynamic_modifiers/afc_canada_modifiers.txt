@@ -1,0 +1,11 @@
+afc_can_transition_adjustment = {
+ icon = GFX_idea_unknown
+ enable = { tag = CAN has_country_flag = afc_can_transition is_subject_of = ENG has_autonomy_state = afc_autonomy_transition }
+ cic_to_overlord_factor = afc_can_share_adjustment
+ mic_to_overlord_factor = afc_can_share_adjustment
+}
+afc_can_trade_settlement = {
+ icon = GFX_idea_unknown
+ enable = { always = yes }
+ consumer_goods_factor = -0.20
+}

@@ -1,0 +1,79 @@
+afc_subject_administration = {
+	afc_can_transition_p0 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 0 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 0 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 200
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p0_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p1 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 1 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 1 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 175
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p1_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p2 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 2 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 2 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 150
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p2_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p3 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 3 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 3 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 120
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p3_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p4 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 4 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 4 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 90
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p4_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p5 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 5 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 5 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 60
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p5_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+	afc_can_transition_p6 = {
+		icon = generic_construction
+		target_array = subjects
+		visible = { tag = ENG }
+		target_trigger = { FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 6 } NOT = { has_country_flag = afc_transition_used } } }
+		available = { tag = ENG FROM = { tag = CAN is_subject_of = ROOT check_variable = { afc_can_p = 6 } NOT = { has_country_flag = afc_transition_used } NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } } } }
+		cost = 30
+		fire_only_once = no
+		complete_effect = { custom_effect_tooltip = afc_can_transition_p6_tt hidden_effect = { afc_can_begin_transition = yes } }
+		ai_will_do = { factor = 0 }
+	}
+}

@@ -1,0 +1,25 @@
+autonomy_state = {
+	id = afc_autonomy_transition
+	is_puppet = yes
+	min_freedom_level = 0.5
+	manpower_influence = 0
+	rule = {
+		desc = afc_transition_rule_desc
+		can_not_declare_war = yes
+		can_decline_call_to_war = yes
+	}
+	modifier = {
+		cic_to_overlord_factor = 0.60
+		mic_to_overlord_factor = 0.60
+		autonomy_gain_global_factor = -1
+	}
+	allowed = {
+		has_country_flag = afc_transition_active
+		OVERLORD = { original_tag = ENG }
+	}
+	can_take_level = { always = no }
+	can_lose_level = { always = no }
+	ai_subject_wants_higher = { factor = 0 }
+	ai_overlord_wants_lower = { factor = 0 }
+	ai_overlord_wants_garrison = { always = no }
+}

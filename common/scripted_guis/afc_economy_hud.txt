@@ -1,0 +1,18 @@
+scripted_gui = {
+    afc_economy_hud = {
+        context_type = player_context
+        parent_window_token = top_bar
+        window_name = afc_economy_hud
+        visible = { afc_econ_country = yes }
+        ai_enabled = { always = no }
+        effects = { afc_economy_toggle_rankings = yes }
+    }
+    afc_economy_rankings = {
+        context_type = player_context
+        parent_window_token = top_bar
+        window_name = afc_economy_rankings
+        visible = { afc_econ_country = yes has_country_flag = afc_econ_rankings_open }
+        ai_enabled = { always = no }
+        effects = { afc_economy_close_rankings = yes }
+    }
+}

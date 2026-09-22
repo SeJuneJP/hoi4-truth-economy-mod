@@ -1,0 +1,6 @@
+afc_economy_output = {
+    icon = GFX_idea_unknown
+    enable = { afc_econ_country = yes }
+    industrial_capacity_factory = afc_econ_military_modifier
+    production_speed_buildings_factor = afc_econ_construction_modifier
+}

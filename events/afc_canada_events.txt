@@ -1,0 +1,359 @@
+add_namespace = afc_can
+
+country_event = {
+	id = afc_can.1
+	title = afc_can.1.t
+	desc = afc_can.1.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.1.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.3
+	title = afc_can.3.t
+	desc = afc_can.3.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.3.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.4
+	title = afc_can.4.t
+	desc = afc_can.4.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.4.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.5
+	title = afc_can.5.t
+	desc = afc_can.5.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.5.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.7
+	title = afc_can.7.t
+	desc = afc_can.7.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = afc_can.7.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.9
+	title = afc_can.9.t
+	desc = afc_can.9.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.9.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.10
+	title = afc_can.10.t
+	desc = afc_can.10.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.10.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.11
+	title = afc_can.11.t
+	desc = afc_can.11.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.11.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.12
+	title = afc_can.12.t
+	desc = afc_can.12.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.12.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.14
+	title = afc_can.14.t
+	desc = afc_can.14.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.14.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.15
+	title = afc_can.15.t
+	desc = afc_can.15.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.15.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.16
+	title = afc_can.16.t
+	desc = afc_can.16.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.16.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.17
+	title = afc_can.17.t
+	desc = afc_can.17.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.17.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.18
+	title = afc_can.18.t
+	desc = afc_can.18.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.18.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.19
+	title = afc_can.19.t
+	desc = afc_can.19.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.19.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.20
+	title = afc_can.20.t
+	desc = afc_can.20.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.20.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.23
+	title = afc_can.23.t
+	desc = afc_can.23.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.23.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.100
+	title = afc_can.100.t
+	desc = afc_can.100.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = afc_can.100.a
+		ai_chance = { factor = 90 }
+		trigger = { is_subject_of = ENG ENG = { has_war_with = GER } NOT = { is_in_faction_with = GER } }
+		if = {
+		 limit = { is_subject_of = ENG ENG = { has_war_with = GER } NOT = { is_in_faction_with = GER } }
+		afc_can_become_independent = yes
+		if = { limit = { NOT = { has_war_with = GER } } add_to_war = { targeted_alliance = ENG enemy = GER hostility_reason = asked_to_join single_target_only = yes } }
+		ENG = { country_event = { id = afc_can.101 days = 1 } }
+		}
+	}
+	option = {
+		name = afc_can.100.b
+		ai_chance = { factor = 10 }
+		trigger = { is_subject_of = ENG ENG = { has_war_with = GER } NOT = { is_in_faction_with = GER } NOT = { has_war_with = GER } }
+		if = {
+		 limit = { is_subject_of = ENG ENG = { has_war_with = GER } NOT = { is_in_faction_with = GER } NOT = { has_war_with = GER } }
+		set_country_flag = afc_can_daily_autonomy
+		custom_effect_tooltip = afc_can_daily_autonomy_tt
+		ENG = { country_event = { id = afc_can.102 days = 1 } }
+		}
+	}
+	option = {
+		name = afc_can.100.c
+		trigger = { OR = { NOT = { is_subject_of = ENG } ENG = { NOT = { has_war_with = GER } } is_in_faction_with = GER } }
+	}
+}
+
+
+country_event = {
+	id = afc_can.101
+	title = afc_can.101.t
+	desc = afc_can.101.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.101.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.102
+	title = afc_can.102.t
+	desc = afc_can.102.d
+	picture = GFX_report_event_generic_parliament
+	is_triggered_only = yes
+	option = {
+		name = afc_can.102.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.200
+	title = afc_can.200.t
+	desc = afc_can.200.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.200.a
+		ai_chance = { factor = 75 modifier = { factor = 2 CAN = { check_variable = { afc_can_p > 4 } } } modifier = { factor = 2 CAN = { check_variable = { afc_can_p > 5 } } } }
+		trigger = { CAN = { has_country_flag = afc_can_treaty_pending
+		is_subject_of = ENG
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_completed_focus = afc_can_e01 }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		ENG = { exists = yes NOT = { has_war_with = CAN } }
+		NOT = { any_country = { is_in_faction_with = ENG has_war_with = CAN } } } }
+		if = {
+		 limit = { CAN = { has_country_flag = afc_can_treaty_pending
+		is_subject_of = ENG
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_completed_focus = afc_can_e01 }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		ENG = { exists = yes NOT = { has_war_with = CAN } }
+		NOT = { any_country = { is_in_faction_with = ENG has_war_with = CAN } } } }
+		CAN = { clr_country_flag = afc_can_treaty_pending afc_can_become_independent = yes afc_can_join_britain = yes }
+		add_dynamic_modifier = { modifier = afc_can_trade_settlement days = 180 }
+		}
+	}
+	option = {
+		name = afc_can.200.b
+		ai_chance = { factor = 25 }
+		trigger = { CAN = { has_country_flag = afc_can_treaty_pending
+		is_subject_of = ENG
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_completed_focus = afc_can_e01 }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		 } }
+		if = {
+		 limit = { CAN = { has_country_flag = afc_can_treaty_pending
+		is_subject_of = ENG
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_completed_focus = afc_can_e01 }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		 } }
+		CAN = { afc_can_reject_treaty = yes }
+		custom_effect_tooltip = afc_can_rejected_tt
+		}
+	}
+	option = {
+		name = afc_can.200.c
+		trigger = { NOT = { CAN = { has_country_flag = afc_can_treaty_pending
+		is_subject_of = ENG
+		NOT = { has_country_flag = afc_transition_active }
+		NOT = { has_country_flag = afc_transition_used }
+		NOT = { has_completed_focus = afc_can_e01 }
+		NOT = { has_dynamic_modifier = { modifier = afc_subject_exploitation_penalty } }
+		 } } }
+		CAN = { clr_country_flag = afc_can_treaty_pending }
+	}
+}
+
+
+country_event = {
+	id = afc_can.203
+	title = afc_can.203.t
+	desc = afc_can.203.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	immediate = {
+	 if = {
+	  limit = { CAN = { exists = yes is_subject = no } NOT = { has_war_with = CAN } }
+	  create_wargoal = { type = annex_everything target = CAN }
+	 }
+	}
+	option = {
+		name = afc_can.203.a
+	}
+}
+
+
+country_event = {
+	id = afc_can.204
+	title = afc_can.204.t
+	desc = afc_can.204.d
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	option = {
+		name = afc_can.204.a
+	}
+}
