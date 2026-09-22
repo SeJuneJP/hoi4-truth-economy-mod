@@ -1,22 +1,22 @@
 param(
-    [string]$UserDir = "$env:USERPROFILE/Documents/Paradox Interactive/Hearts of Iron IV"
+    [string]$UserDir = "$env:USERPROFILE/Documents/Paradox Interactive/Hearts of Iron IV",
+    [switch]$Portable
 )
 
 $ErrorActionPreference = 'Stop'
 $source = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
-$target = Join-Path $UserDir 'mod/Africa colonize'
 $launcherMod = Join-Path $UserDir 'mod/Africa colonize.mod'
-$directories = @('common', 'events', 'history', 'localisation', 'map', 'interface', 'gfx')
-
-New-Item -ItemType Directory -Force -Path $target | Out-Null
-foreach ($directory in $directories) {
-    Copy-Item -Path (Join-Path $source $directory) -Destination $target -Recurse -Force
-}
-Copy-Item -LiteralPath (Join-Path $source 'descriptor.mod') -Destination (Join-Path $target 'descriptor.mod') -Force
+New-Item -ItemType Directory -Force -Path (Split-Path $launcherMod) | Out-Null
 
 $descriptor = [IO.File]::ReadAllText((Join-Path $source 'descriptor.mod'), [Text.Encoding]::UTF8)
-$descriptor = ($descriptor -replace '(?m)^\s*path\s*=.*\r?\n?', '').TrimEnd() + "`r`npath=`"mod/Africa colonize`"`r`n"
+$path = if ($Portable) { 'mod/Africa colonize' } else { $source.Replace('\', '/') }
+$descriptor = ($descriptor -replace '(?m)^\s*path\s*=.*\r?\n?', '').TrimEnd() + "`r`npath=`"$path`"`r`n"
 [IO.File]::WriteAllText($launcherMod, $descriptor, [Text.UTF8Encoding]::new($false))
 
-Write-Host "Synced launcher mod: $target"
+if ($Portable) {
+    Write-Host "Launcher descriptor points to portable runtime: $path"
+    Write-Host "Use tools/runtime_package.py --sync-userdir to install that runtime."
+} else {
+    Write-Host "Launcher descriptor points to development source: $path"
+}
 Write-Host "Launcher descriptor: $launcherMod"

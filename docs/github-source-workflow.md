@@ -29,17 +29,16 @@ git push
 
 ## 同步启动器
 
-源码修改完成并人工检查后，在 VS Code 的任务面板运行“同步模组到 HOI4 启动器”，或执行：
+源码修改完成后，在 VS Code 的任务面板运行“同步模组到 HOI4 启动器”，或执行：
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\sync_launcher.ps1
 ```
 
-脚本只复制 HOI4 运行需要的目录，并生成相对路径的启动器描述文件：
+脚本默认生成指向当前源码目录的绝对路径 descriptor。这样修改 `D:\Africa colonize` 后，重启游戏即可读取最新文件，不需要再复制一份运行包：
 
 ```text
-Documents/Paradox Interactive/Hearts of Iron IV/mod/Africa colonize
 Documents/Paradox Interactive/Hearts of Iron IV/mod/Africa colonize.mod
 ```
 
-它不会自动提交、推送 GitHub，也不会删除启动器中的其他模组。
+如果需要安装便携运行包，使用 `tools/runtime_package.py --sync-userdir`；它会复制精简运行目录，并使用相对路径 descriptor。同步脚本不会自动提交、推送 GitHub，也不会删除启动器中的其他模组。
