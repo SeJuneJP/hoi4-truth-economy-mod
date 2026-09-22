@@ -5,6 +5,7 @@ build/
 tools/.debug-deps/
 tools/.map-deps/
 tools/__pycache__/
+tools/.hoi4-validation/
 **/__pycache__/
 **/.pytest_cache/
 
