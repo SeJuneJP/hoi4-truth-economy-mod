@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import sqlite3
 from pathlib import Path
 import sys
 import tempfile
@@ -12,6 +13,15 @@ from map_cache import build_cached
 
 
 class RuntimeTools(unittest.TestCase):
+    def test_runtime_includes_random_portrait_pools(self):
+        portraits=self.source/'portraits'
+        portraits.mkdir()
+        (portraits/'test.txt').write_text('continent = { name = antarctica }')
+        out=self.root/'out'
+        package(self.source,out)
+        self.assertEqual((out/'Africa colonize/portraits/test.txt').read_text(),
+                         'continent = { name = antarctica }')
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
@@ -65,6 +75,21 @@ class RuntimeTools(unittest.TestCase):
         self.assertFalse((installed / 'africa_colonize.mod').exists())
         self.assertTrue((runtime / 'map/provinces.bmp').is_file())
         self.assertTrue(inspect_paths(userdir, runtime)[0]['matches_runtime'])
+
+    def test_sync_userdir_updates_launcher_cached_path(self):
+        userdir = self.root / 'hoi4'
+        (userdir / 'mod').mkdir(parents=True)
+        db = sqlite3.connect(userdir / 'launcher-v2.sqlite')
+        db.execute('create table mods (id text primary key, dirPath text)')
+        db.execute('insert into mods values (?, ?)', ('mod-id', r'D:\Africa colonize'))
+        db.commit()
+        db.close()
+        report = sync_userdir(self.source, userdir)
+        db = sqlite3.connect(userdir / 'launcher-v2.sqlite')
+        path = db.execute('select dirPath from mods where id=?', ('mod-id',)).fetchone()[0]
+        db.close()
+        self.assertEqual(path, str((userdir / 'mod/Africa colonize').resolve()))
+        self.assertIn('launcher_cache_path', report)
 
     def test_map_cache_tracks_inputs_outputs_but_not_gameplay(self):
         game = self.root / 'game'

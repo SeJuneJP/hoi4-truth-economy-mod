@@ -1,0 +1,19 @@
+defined_text = {
+    name = AfcGDP
+    text = { trigger = { NOT = { check_variable = { afc_econ_captured_gdp_usd_m < 1000 } } } localization_key = afc_econ_gdp_b }
+    text = { localization_key = afc_econ_gdp_m }
+}
+defined_text = {
+    name = AfcLocalGDP
+    text = { trigger = { NOT = { check_variable = { afc_econ_local_gdp_usd_m < 1000 } } } localization_key = afc_econ_local_b }
+    text = { localization_key = afc_econ_local_m }
+}
+defined_text = {
+    name = AfcTrend
+    text = { trigger = { check_variable = { afc_econ_bubble > 0 } } localization_key = afc_econ_bubble_name }
+    text = { trigger = { check_variable = { afc_econ_expansion_days > 0 } check_variable = { afc_econ_expansion_level > 1 } } localization_key = afc_econ_takeoff_name }
+    text = { trigger = { check_variable = { afc_econ_expansion_days > 0 } } localization_key = afc_econ_growth_name }
+    text = { trigger = { check_variable = { afc_econ_gdp_trend > 0 } } localization_key = afc_econ_rising }
+    text = { trigger = { check_variable = { afc_econ_gdp_trend < 0 } } localization_key = afc_econ_falling }
+    text = { localization_key = afc_econ_stable }
+}

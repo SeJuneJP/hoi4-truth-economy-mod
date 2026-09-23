@@ -11,7 +11,7 @@ import time
 from runtime_package import ROOT, launcher_text, inventory
 
 ERRORS = re.compile(
-    r'afc_antarctica|afc_economy|afc_econ|Invalid trigger|Unknown trigger|'
+    r'afc_|unknown rule|mapbuildings\.cpp|character_manager\.cpp|Invalid trigger|Unknown trigger|'
     r'Invalid effect|Unknown effect|unexpected token|MAP_ERROR|Missing State ID|'
     r'Map invalid|TOO LARGE BOX|One-pixel province|likely crash', re.I)
 
@@ -27,10 +27,22 @@ def collect(userdir):
     game = read(userdir / 'logs/game.log')
     error = read(userdir / 'logs/error.log')
     setup = read(userdir / 'logs/setup.log')
+    error_lines = []
+    include = False
+    for line in error.splitlines():
+        if line.startswith('['): include = bool(ERRORS.search(line))
+        elif ERRORS.search(line): include = True
+        if include: error_lines.append(line)
     return {'province_lines': [s for s in game.splitlines() if 'Loaded ' in s and 'provinces' in s],
-            'script_evidence': [s for s in setup.splitlines() if 'afc_antarctica' in s],
-            'error_lines': [s for s in error.splitlines() if ERRORS.search(s)],
+            'script_evidence': [s for s in setup.splitlines() if 'afc_' in s],
+            'error_lines': error_lines,
             'error_log_bytes': len(error.encode('utf-8'))}
+
+def validation_passed(report):
+    return (report.get('isolation_verified') is True and bool(report.get('province_lines'))
+            and report.get('error_lines') == [] and report.get('termination_reason') == 'exited'
+            and report.get('exit_code') == 0 and report.get('main_menu') == 'verified'
+            and report.get('script_parsing_complete') == 'verified' and 'failure' not in report)
 
 
 def run(game, runtime, userdir, seconds):
@@ -64,7 +76,8 @@ def run(game, runtime, userdir, seconds):
     report = {'started_utc': datetime.now(timezone.utc).isoformat(), 'userdir': str(userdir),
               'runtime': str(runtime), 'runtime_files': inventory(runtime),
               'main_menu': 'not_verified', 'script_parsing_complete': 'not_verified',
-              'map_seen_seconds': None, 'isolation_verified': False}
+              'map_seen_seconds': None, 'isolation_verified': False,
+              'termination_reason': 'interrupted', 'exit_code': None}
     started = time.perf_counter()
     # HOI4 1.19 gives launcher-settings.json gameDataPath precedence over userdir.
     # Preserve the exact bytes and restore them even on startup failure.
@@ -92,11 +105,14 @@ def run(game, runtime, userdir, seconds):
                 print('Map milestone:', evidence['province_lines'], flush=True)
             if proc.poll() is not None:
                 report['exit_code'] = proc.returncode
+                report['termination_reason'] = 'exited' if proc.returncode == 0 else 'crashed'
                 break
             if elapsed > 30 and not report['isolation_verified']:
                 report['failure'] = 'No isolated system.log within 30 seconds'
                 break
             time.sleep(1)
+        else:
+            report['termination_reason'] = 'timeout'
     finally:
         if proc is not None and proc.poll() is None:
             proc.terminate()
@@ -113,7 +129,7 @@ def run(game, runtime, userdir, seconds):
         (archive / 'report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
         print('Report:', archive / 'report.json', flush=True)
         print(json.dumps({k: v for k, v in report.items() if k != 'runtime_files'}, ensure_ascii=False, indent=2), flush=True)
-    return 0 if report['isolation_verified'] and report['province_lines'] and not report['error_lines'] and 'failure' not in report and report.get('exit_code', 0) == 0 else 1
+    return 0 if validation_passed(report) else 1
 
 
 if __name__ == '__main__':

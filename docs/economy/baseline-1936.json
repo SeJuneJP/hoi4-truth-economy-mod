@@ -708,8 +708,8 @@
       "civilians": 2,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1033,
@@ -722,8 +722,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1034,
@@ -736,8 +736,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1035,
@@ -750,8 +750,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1036,
@@ -764,8 +764,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1037,
@@ -778,8 +778,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1038,
@@ -792,8 +792,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1039,
@@ -806,8 +806,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 104,
@@ -834,8 +834,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1041,
@@ -848,8 +848,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1042,
@@ -862,8 +862,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1043,
@@ -890,8 +890,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1045,
@@ -904,8 +904,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1046,
@@ -918,8 +918,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 1047,
@@ -1912,8 +1912,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 1,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 138,
@@ -2766,8 +2766,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 193,
@@ -2780,8 +2780,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 194,
@@ -2794,8 +2794,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 195,
@@ -2808,8 +2808,8 @@
       "civilians": 1,
       "military": 6,
       "dockyards": 3,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 196,
@@ -2822,8 +2822,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 197,
@@ -2836,8 +2836,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 1,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 198,
@@ -2850,8 +2850,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 199,
@@ -2864,8 +2864,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 2,
@@ -2906,8 +2906,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 201,
@@ -2920,8 +2920,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 202,
@@ -2934,8 +2934,8 @@
       "civilians": 3,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 203,
@@ -2948,8 +2948,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 204,
@@ -2962,8 +2962,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 205,
@@ -2976,8 +2976,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 206,
@@ -2990,8 +2990,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 207,
@@ -3004,8 +3004,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 208,
@@ -3018,8 +3018,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 209,
@@ -3032,8 +3032,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 21,
@@ -3060,8 +3060,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 211,
@@ -3102,8 +3102,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 214,
@@ -3116,8 +3116,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 215,
@@ -3130,8 +3130,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 216,
@@ -3144,8 +3144,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 217,
@@ -3158,8 +3158,8 @@
       "civilians": 1,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 218,
@@ -3172,8 +3172,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 219,
@@ -3186,8 +3186,8 @@
       "civilians": 3,
       "military": 7,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 22,
@@ -3214,8 +3214,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 221,
@@ -3228,8 +3228,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 222,
@@ -3242,8 +3242,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 223,
@@ -3256,8 +3256,8 @@
       "civilians": 0,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 224,
@@ -3270,8 +3270,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 225,
@@ -3284,8 +3284,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 226,
@@ -3298,8 +3298,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 227,
@@ -3312,8 +3312,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 228,
@@ -3326,8 +3326,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 229,
@@ -3340,8 +3340,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 23,
@@ -3368,8 +3368,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 231,
@@ -3382,8 +3382,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 232,
@@ -3396,8 +3396,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 233,
@@ -3410,8 +3410,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 234,
@@ -3424,8 +3424,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 235,
@@ -3438,8 +3438,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 236,
@@ -3452,8 +3452,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 237,
@@ -3466,8 +3466,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 238,
@@ -3480,8 +3480,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 239,
@@ -3494,8 +3494,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 24,
@@ -3522,8 +3522,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 241,
@@ -3536,8 +3536,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 242,
@@ -3550,8 +3550,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 243,
@@ -3564,8 +3564,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 244,
@@ -3578,8 +3578,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 245,
@@ -3592,8 +3592,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 246,
@@ -3606,8 +3606,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 247,
@@ -3620,8 +3620,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 248,
@@ -3634,8 +3634,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 249,
@@ -3648,8 +3648,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 25,
@@ -3676,8 +3676,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 251,
@@ -3690,8 +3690,8 @@
       "civilians": 0,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 252,
@@ -3704,8 +3704,8 @@
       "civilians": 0,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 253,
@@ -3718,8 +3718,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 254,
@@ -3732,8 +3732,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 255,
@@ -3746,8 +3746,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 256,
@@ -3760,8 +3760,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 257,
@@ -3774,8 +3774,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 258,
@@ -3788,8 +3788,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 259,
@@ -3802,8 +3802,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 26,
@@ -3830,8 +3830,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 261,
@@ -3858,8 +3858,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 263,
@@ -3872,8 +3872,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 264,
@@ -3886,8 +3886,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 265,
@@ -3900,8 +3900,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 266,
@@ -4180,8 +4180,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 284,
@@ -4236,8 +4236,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 288,
@@ -4838,8 +4838,8 @@
       "civilians": 3,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 326,
@@ -4894,8 +4894,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 33,
@@ -4922,8 +4922,8 @@
       "civilians": 3,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 331,
@@ -5244,8 +5244,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 352,
@@ -5944,8 +5944,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 398,
@@ -5958,8 +5958,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 399,
@@ -5972,8 +5972,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 4,
@@ -6000,8 +6000,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 400,
@@ -6014,8 +6014,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 401,
@@ -6028,8 +6028,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 402,
@@ -6042,8 +6042,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 403,
@@ -6056,8 +6056,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 404,
@@ -6070,8 +6070,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 405,
@@ -6084,8 +6084,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 406,
@@ -6098,8 +6098,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 407,
@@ -6112,8 +6112,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 408,
@@ -6126,8 +6126,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 1,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 409,
@@ -6140,8 +6140,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 41,
@@ -7806,8 +7806,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 517,
@@ -8492,8 +8492,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 561,
@@ -8506,8 +8506,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 562,
@@ -8520,8 +8520,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 563,
@@ -8534,8 +8534,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 564,
@@ -8548,8 +8548,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 565,
@@ -8562,8 +8562,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 566,
@@ -8576,8 +8576,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 567,
@@ -8590,8 +8590,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 568,
@@ -8604,8 +8604,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 569,
@@ -8618,8 +8618,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 57,
@@ -8646,8 +8646,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 571,
@@ -8660,8 +8660,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 572,
@@ -8674,8 +8674,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 573,
@@ -8688,8 +8688,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 574,
@@ -8702,8 +8702,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 575,
@@ -8716,8 +8716,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 576,
@@ -8730,8 +8730,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 577,
@@ -8744,8 +8744,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 578,
@@ -8758,8 +8758,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 579,
@@ -8772,8 +8772,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 58,
@@ -8800,8 +8800,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 581,
@@ -8814,8 +8814,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 582,
@@ -8828,8 +8828,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 583,
@@ -8842,8 +8842,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 584,
@@ -8856,8 +8856,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 585,
@@ -8870,8 +8870,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 586,
@@ -8884,8 +8884,8 @@
       "civilians": 3,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 587,
@@ -8898,8 +8898,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 588,
@@ -8912,8 +8912,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 589,
@@ -8926,8 +8926,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 59,
@@ -8954,8 +8954,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 591,
@@ -8968,8 +8968,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 592,
@@ -8982,8 +8982,8 @@
       "civilians": 2,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 593,
@@ -8996,8 +8996,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 594,
@@ -9010,8 +9010,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 595,
@@ -9024,8 +9024,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 596,
@@ -9038,8 +9038,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 597,
@@ -9052,8 +9052,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 598,
@@ -9066,8 +9066,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 1,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 599,
@@ -9080,8 +9080,8 @@
       "civilians": 2,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 6,
@@ -9122,8 +9122,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 601,
@@ -9150,8 +9150,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 603,
@@ -9164,8 +9164,8 @@
       "civilians": 1,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 604,
@@ -9178,8 +9178,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 605,
@@ -9192,8 +9192,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 606,
@@ -9206,8 +9206,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 607,
@@ -9220,8 +9220,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 608,
@@ -9234,8 +9234,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 609,
@@ -9318,8 +9318,8 @@
       "civilians": 0,
       "military": 2,
       "dockyards": 1,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 614,
@@ -9332,8 +9332,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 615,
@@ -9346,8 +9346,8 @@
       "civilians": 2,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 616,
@@ -9360,8 +9360,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 617,
@@ -9374,8 +9374,8 @@
       "civilians": 2,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 618,
@@ -9388,8 +9388,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 619,
@@ -9402,8 +9402,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 62,
@@ -9430,8 +9430,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 621,
@@ -9444,8 +9444,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 622,
@@ -9458,8 +9458,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 623,
@@ -9682,8 +9682,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 638,
@@ -9794,8 +9794,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 645,
@@ -9906,8 +9906,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 652,
@@ -9920,8 +9920,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 653,
@@ -9934,8 +9934,8 @@
       "civilians": 1,
       "military": 2,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 654,
@@ -9948,8 +9948,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 655,
@@ -9962,8 +9962,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 656,
@@ -9990,8 +9990,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 658,
@@ -11166,8 +11166,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 733,
@@ -11320,8 +11320,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 743,
@@ -11334,8 +11334,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 744,
@@ -11348,8 +11348,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 745,
@@ -11376,8 +11376,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 747,
@@ -11390,8 +11390,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 748,
@@ -11404,8 +11404,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 749,
@@ -11418,8 +11418,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 75,
@@ -11446,8 +11446,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 751,
@@ -11460,8 +11460,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 752,
@@ -11474,8 +11474,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 753,
@@ -11488,8 +11488,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 754,
@@ -11502,8 +11502,8 @@
       "civilians": 1,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 755,
@@ -11516,8 +11516,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 756,
@@ -11530,8 +11530,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 757,
@@ -11572,8 +11572,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 76,
@@ -11600,8 +11600,8 @@
       "civilians": 0,
       "military": 1,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.35
     },
     {
       "id": 761,
@@ -12482,8 +12482,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 818,
@@ -12496,8 +12496,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 819,
@@ -12510,8 +12510,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 82,
@@ -12538,8 +12538,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 20,
+      "productivity": 0.12
     },
     {
       "id": 821,
@@ -12552,8 +12552,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 822,
@@ -12566,8 +12566,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 823,
@@ -12580,8 +12580,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 824,
@@ -12594,8 +12594,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 825,
@@ -12608,8 +12608,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 826,
@@ -12622,8 +12622,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 827,
@@ -12636,8 +12636,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 828,
@@ -12650,8 +12650,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 829,
@@ -12664,8 +12664,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 83,
@@ -12692,8 +12692,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 831,
@@ -12706,8 +12706,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 832,
@@ -12720,8 +12720,8 @@
       "civilians": 1,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 833,
@@ -12734,8 +12734,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 834,
@@ -12748,8 +12748,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 835,
@@ -13364,8 +13364,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 875,
@@ -13378,8 +13378,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 876,
@@ -13392,8 +13392,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 877,
@@ -13406,8 +13406,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 878,
@@ -13420,8 +13420,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 879,
@@ -13434,8 +13434,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 88,
@@ -13462,8 +13462,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 881,
@@ -13476,8 +13476,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 882,
@@ -13490,8 +13490,8 @@
       "civilians": 0,
       "military": 0,
       "dockyards": 0,
-      "person_value": 68,
-      "productivity": 1
+      "person_value": 45,
+      "productivity": 0.8
     },
     {
       "id": 883,

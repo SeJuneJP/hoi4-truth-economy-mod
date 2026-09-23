@@ -1,6 +1,11 @@
 afc_economy_output = {
     icon = GFX_idea_unknown
+    custom_modifier_tooltip = afc_economy_conditions_tt
+    production_factory_efficiency_gain_factor = afc_econ_efficiency_gain
+    production_factory_max_efficiency_factor = afc_econ_efficiency_cap
     enable = { afc_econ_country = yes }
+    stability_factor = afc_econ_stability_modifier
+    war_support_factor = afc_econ_war_support_modifier
     industrial_capacity_factory = afc_econ_military_modifier
     production_speed_buildings_factor = afc_econ_construction_modifier
 }

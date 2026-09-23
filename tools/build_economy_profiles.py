@@ -12,8 +12,17 @@ import re
 from afc_economy_model import StateEconomy, labor_factor
 
 ROOT = Path(__file__).resolve().parents[1]
+# Verified nominal-dollar anchors; never use a gameplay screenshot as history.
 TARGETS = {'USA': 84830, 'ENG': 24257.684, 'GER': 29190,
            'FRA': 15060, 'ITA': 8860, 'JAP': 5770}
+# Gameplay estimates for uncalibrated regions, not claimed historical GDP.
+# Rural economies must not inherit the generic industrial profile.
+REGIONAL_PROFILES = {
+    'CHI': (20, .35), 'PRC': (20, .35), 'GXC': (20, .35),
+    'YUN': (20, .35), 'SHX': (20, .35), 'XSM': (20, .35),
+    'SIK': (20, .35), 'MON': (20, .12), 'TAN': (20, .12),
+    'SOV': (45, .8),
+}
 
 
 def parse_history(path):
@@ -74,6 +83,7 @@ def read_states(game, mod=ROOT):
         person, productivity = (22, .35) if coastal else (15, .25)
         if not africa: person, productivity = 68, 1
         if africa and owner == 'SAF': person, productivity = 50, .6
+        if owner in REGIONAL_PROFILES: person, productivity = REGIONAL_PROFILES[owner]
         if owner == 'ANT': person, productivity = 15, .25
         rows.append(dict(id=sid, source=path.name, owner=owner, core=owner in cores,
                          africa=africa, coastal=coastal, population=int(s.get('manpower',0)),

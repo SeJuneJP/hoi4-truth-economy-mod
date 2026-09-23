@@ -1,0 +1,10 @@
+ANT = {
+	 male = {
+		 names = { "James" "Alexander" "Edward" "Henry" "Thomas" "Robert" "William" "George" }
+	 }
+	 female = {
+		 names = { "Alice" "Eleanor" "Margaret" "Victoria" "Helen" "Anna" "Catherine" "Elizabeth" }
+	 }
+	 surnames = { "Avery" "Bennett" "Cole" "Foster" "Grant" "Hayes" "Morgan" "Parker" "Reed" "Taylor" }
+	 callsigns = { "Aurora" "Icewind" "Southern Star" "White Horizon" }
+}

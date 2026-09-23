@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 from scipy import ndimage
 
 ROOT = Path(__file__).resolve().parents[1]
-WIDTH, OLD_HEIGHT, HEIGHT = 5632, 2048, 2304
+WIDTH, VANILLA_HEIGHT, OLD_HEIGHT, HEIGHT = 5632, 2048, 2048, 2304
 TEXTURE_BUFFER_BYTES = 50 * 1024 * 1024
 NAMES = [
     ('ross_west', '罗斯海西岸', 'Western Ross Coast'),
@@ -135,7 +135,7 @@ def antarctic_mask(path, width, old_height, height):
     draw = ImageDraw.Draw(im)
     for polygon in feature['geometry']['coordinates']:
         for i, ring in enumerate(polygon):
-            pts = [((lon+180)/360*width, ((535+(-lat-60)*9)*width/1400-old_height)*(height-old_height)/768)
+            pts = [((lon+180)/360*width, ((535+(-lat-60)*9)*width/1400-1856)*(height-old_height)/768)
                    for lon, lat in ring]
             draw.polygon(pts, fill=255 if i == 0 else 0)
     mask = np.asarray(im) > 0
@@ -162,7 +162,12 @@ def province_partition(mask):
                 for part in range(1,count+1):
                     serial += 1
                     labels[y0:y1,x0:x1][parts == part] = serial
-                    meta[serial] = {'land':is_land, 'sector':col//4}
+                    # The clipped Natural Earth polygon begins after the
+                    # western wrap seam. Spread the 31 populated columns
+                    # across all eight generated states so the first state
+                    # still receives a land province at the 2048-height cut.
+                    sector=min(7, max(0, (col-6)*8//26))
+                    meta[serial] = {'land':is_land, 'sector':sector}
     # Merge very small boundary fragments only with a touching same-type neighbor
     # in the same state/sea sector. Detached real islands retain their own ID.
     for ident in list(meta):
@@ -171,7 +176,7 @@ def province_partition(mask):
             continue
         neighbors, counts = np.unique(labels[ndimage.binary_dilation(area) & ~area],return_counts=True)
         choices = [(int(count),int(n)) for n,count in zip(neighbors,counts)
-                   if n in meta and meta[n] == meta[ident]]
+                   if n in meta and meta[n]['land'] == meta[ident]['land']]
         if choices:
             labels[area] = max(choices)[1]
             del meta[ident]
@@ -202,6 +207,30 @@ def province_partition(mask):
                         break
             if not fixed:
                 raise ValueError(f'Unresolvable four-way corner at {(int(x),int(y))}')
+    # Coastal inlets can leave a naval sector in disconnected pieces. Keep
+    # province geometry and IDs, but assign each detached piece to a touching
+    # naval sector. All its provinces remain sea provinces.
+    for _ in range(8):
+        changed=False
+        for sector in range(8):
+            ids=[ident for ident,m in meta.items() if not m['land'] and m['sector']==sector]
+            pieces,count=ndimage.label(np.isin(labels,ids))
+            if count<=1:continue
+            sizes=np.bincount(pieces.ravel());sizes[0]=0
+            main=int(sizes.argmax())
+            for part in range(1,count+1):
+                if part==main:continue
+                area=pieces==part
+                neighbors,contacts=np.unique(labels[ndimage.binary_dilation(area)&~area],return_counts=True)
+                choices=[(int(n),int(i)) for i,n in zip(neighbors,contacts)
+                         if not meta[int(i)]['land'] and meta[int(i)]['sector']!=sector]
+                if not choices:raise ValueError(f'Isolated sea basin in sector {sector}')
+                target=meta[max(choices)[1]]['sector']
+                for ident in np.unique(labels[area]):meta[int(ident)]['sector']=target
+                changed=True
+        if not changed:break
+    else:
+        raise ValueError('Could not make naval sectors connected')
     return labels,meta
 
 
@@ -234,13 +263,15 @@ def region_text(ident,key,provinces,sea=False):
 
 
 def build(game, output=ROOT):
+    if WIDTH % 256 or HEIGHT % 256:
+        raise ValueError('Map dimensions must align to the native 256px border grid')
     if WIDTH * HEIGHT * 4 > TEXTURE_BUFFER_BYTES:
         raise ValueError('Map exceeds HOI4 1.19.3 50 MiB terrain staging buffer')
     src=game/'map'
     dest=output/'map'
     dest.mkdir(parents=True,exist_ok=True)
     original=Image.open(src/'provinces.bmp')
-    if original.size != (WIDTH,OLD_HEIGHT):
+    if original.size != (WIDTH,VANILLA_HEIGHT):
         raise ValueError(f'Expected vanilla 5632x2048, found {original.size}; refusing incompatible baseline')
     shift=HEIGHT-OLD_HEIGHT
     definitions=(src/'definition.csv').read_text(encoding='utf-8-sig')
@@ -284,17 +315,17 @@ def build(game, output=ROOT):
             if 'port' not in record:
                 raise ValueError(f'No four-connected sea neighbor for {record["id"]}')
         records.append(record)
-    old_edge=np.asarray(original)[-1]
-    for x in range(WIDTH):
-        nx=(x+1)%WIDTH
-        if np.any(old_edge[x]!=old_edge[nx]) and labels[0,x]!=labels[0,nx]:
-            # Extend the existing ocean by one pixel at the seam instead of
-            # putting a new province on both map edges (a huge bounding box).
-            band[0,x]=old_edge[x]
-            ident=mapping[int(labels[0,x])]
-            next(p for p in records if p['id']==ident)['pixels']-=1
     output_provinces=extend_image(original,HEIGHT,(0,0,0))
     output_provinces.paste(Image.fromarray(band),(0,OLD_HEIGHT))
+    # Resolve seam X crossings in newly added pixels only. Never overwrite
+    # original world pixels or span the globe with a single sea province.
+    raster=np.asarray(output_provinces).copy()
+    for x in range(WIDTH):
+        right=(x+1)%WIDTH
+        square=[tuple(raster[y,xx]) for y in (OLD_HEIGHT-1,OLD_HEIGHT) for xx in (x,right)]
+        if len(set(square))==4:
+            raster[OLD_HEIGHT,x]=raster[OLD_HEIGHT-1,x]
+    output_provinces=Image.fromarray(raster)
     output_provinces.save(dest/'provinces.bmp')
     extra=[]
     for p in records:
@@ -318,7 +349,7 @@ def build(game, output=ROOT):
             extended.paste(patch,(0,OLD_HEIGHT))
         save_bmp(extended, src/filename, dest/filename)
     original=Image.open(src/'trees.bmp')
-    save_bmp(extend_image(original,round(original.height*HEIGHT/OLD_HEIGHT),0), src/'trees.bmp', dest/'trees.bmp')
+    save_bmp(extend_image(original,round(original.height*HEIGHT/VANILLA_HEIGHT),0), src/'trees.bmp', dest/'trees.bmp')
     original=Image.open(src/'world_normal.bmp')
     # Match the engine's encoded up-vector used by its existing flat ocean.
     extend_image(original,HEIGHT//2,(179,179,222)).save(dest/'world_normal.bmp')
@@ -328,7 +359,7 @@ def build(game, output=ROOT):
         scale=original.width/WIDTH
         hh=round(HEIGHT*scale)
         extended=extend_image(original,hh,original.getpixel((0,original.height-1)))
-        if filename=='colormap_rgb_cityemissivemask_a.dds':
+        if filename=='colormap_rgb_cityemissivemask_a.dds' and hh > original.height:
             ice_mask=Image.fromarray(mask.astype('uint8')*255).resize((original.width,hh-original.height),Image.Resampling.LANCZOS)
             extended.paste((205,217,221,0),(0,original.height,original.width,hh),ice_mask)
         (dest/'terrain').mkdir(exist_ok=True)
@@ -406,7 +437,9 @@ state = {{
             for i in range(count):
                 buildings.append(f'{sid};{typ};{x:.2f};{altitude:.2f};{HEIGHT-y:.2f};{i*0.7:.2f};0')
     for filename,lines in (('buildings.txt',buildings),('unitstacks.txt',stacks),('weatherpositions.txt',weather)):
-        with (dest/filename).open('a',encoding='utf8') as f:f.write('\n'.join(lines)+'\n')
+        # Native buildings reader treats a trailing newline as an empty record.
+        with (dest/filename).open('a',encoding='utf8') as f:
+            f.write('\n'.join(lines) + ('' if filename=='buildings.txt' else '\n'))
     for lang,entries in (('simp_chinese',zh),('english',en)):
         write(output/f'localisation/{lang}/afc_antarctica_map_l_{lang}.yml',f'l_{lang}:\n'+''.join(f' {k}:0 "{v}"\n' for k,v in entries.items()),bom=True)
     manifest={'source':str(game),'original_size':[WIDTH,OLD_HEIGHT],'size':[WIDTH,HEIGHT],

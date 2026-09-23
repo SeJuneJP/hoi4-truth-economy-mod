@@ -1,7 +1,7 @@
 strategic_region = {
  id = 318
  name = "afc_region_enderby_sea"
- provinces = { 13553 13554 13556 13560 13561 13566 13567 13568 13571 13574 13575 }
+ provinces = { 13557 13558 13559 13561 13564 13565 13566 13567 13570 13571 13572 }
  naval_terrain = ocean
  weather = {
   period = {

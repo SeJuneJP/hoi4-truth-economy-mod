@@ -1,7 +1,7 @@
 strategic_region = {
  id = 306
  name = "afc_region_marie_byrd"
- provinces = { 13441 13442 13443 13448 13449 13450 13455 13456 13457 13458 13462 13463 13466 13467 }
+ provinces = { 13476 13479 13482 }
  weather = {
   period = {
    between = { 0.0 30.0 }

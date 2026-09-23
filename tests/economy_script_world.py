@@ -25,11 +25,13 @@ class Scope:
     coastal: bool = False
     exists: bool = True
     base: dict = field(default_factory=dict)
+    at_war: bool = False
 
 
 class World:
     def __init__(self):
         self.global_scope = Scope('global')
+        self.targets = {}
         self.countries = []
         self.states = []
         self.effects = {}
@@ -92,6 +94,7 @@ class World:
             elif k=='has_dynamic_modifier': ok=get(v,'modifier') in s.mods
             elif k=='tag': ok=s.tag==v
             elif k=='exists':ok=s.exists==(v=='yes')
+            elif k=='has_war':ok=s.at_war==(v=='yes')
             elif k=='always':ok=v=='yes'
             elif k=='is_core_of':ok=self.scope(v,stack) in s.cores
             elif k=='is_on_continent':ok=s.africa if v=='africa' else False
@@ -105,8 +108,11 @@ class World:
 
     def execute(self,block,stack):
         s=stack[-1]
+        branch_taken=None
         for k,op,v in block:
-            if k in ('set_variable','add_to_variable','subtract_from_variable','multiply_variable','divide_variable'):
+            if k=='hidden_effect':
+                self.execute(v,stack)
+            elif k in ('set_variable','add_to_variable','subtract_from_variable','multiply_variable','divide_variable'):
                 key,_,raw=v[0];dest=s
                 if '.' in key:
                     prefix,key=key.split('.',1);dest=self.scope(prefix,stack)
@@ -117,13 +123,23 @@ class World:
             elif k=='clamp_variable':
                 key=get(v,'var');s.values[key]=min(self.value(get(v,'max'),stack),max(self.value(get(v,'min'),stack),self.value(key,stack)))
             elif k=='if':
-                if self.conditions(get(v,'limit'),stack):self.execute([e for e in v if e[0]!='limit'],stack)
+                branch_taken=self.conditions(get(v,'limit'),stack)
+                if branch_taken:self.execute([e for e in v if e[0]!='limit'],stack)
+            elif k=='else':
+                if branch_taken is None:raise AssertionError('else without if')
+                if not branch_taken:self.execute(v,stack)
+                branch_taken=None
             elif k in ('every_country','every_controlled_state'):
                 scopes=self.countries if k=='every_country' else [t for t in self.states if t.controller is s]
                 limits=[e[2] for e in v if e[0]=='limit']
                 for target in scopes:
                     frames=stack+[target]
                     if not limits or self.conditions(limits[0],frames):self.execute([e for e in v if e[0]!='limit'],frames)
+            elif k=='save_global_event_target_as': self.targets[v]=s
+            elif k=='clear_global_event_target': self.targets.pop(v,None)
+            elif k.startswith('event_target:'):
+                target=self.targets.get(k.split(':',1)[1])
+                if target is not None: self.execute(v,stack+[target])
             elif k in ('PREV','controller'):
                 self.execute(v,stack+[self.scope(k,stack)])
             elif k in ('set_state_flag','set_country_flag'):s.flags.add(v)

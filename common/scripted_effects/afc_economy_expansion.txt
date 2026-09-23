@@ -1,0 +1,101 @@
+# Factory counts are physical civilian + military buildings, including damaged
+# ones. Repairing a building does not create a new factory. Compare with a
+# 30-day baseline; only daily hooks advance clocks, never transfers/UI refresh.
+afc_econ_reset_expansion_window = {
+    set_variable = { afc_econ_window_factories = afc_econ_total_factories }
+    set_variable = { afc_econ_window_gdp = afc_econ_base_gdp_m }
+    set_variable = { afc_econ_window_states = afc_econ_state_count }
+    set_variable = { afc_econ_window_days = 0 }
+    set_variable = { afc_econ_window_award = 0 }
+}
+afc_econ_expansion_clock = {
+    if = {
+        limit = { check_variable = { afc_econ_expansion_days > 0 } }
+        subtract_from_variable = { afc_econ_expansion_days = 1 }
+    }
+    if = {
+        limit = { NOT = { check_variable = { afc_econ_expansion_days > 0 } } }
+        set_variable = { afc_econ_expansion_level = 0 }
+    }
+    add_to_variable = { afc_econ_window_days = 1 }
+    if = {
+        limit = { check_variable = { afc_econ_window_days > 29 } }
+        afc_econ_reset_expansion_window = yes
+    }
+}
+afc_econ_evaluate_expansion = {
+    if = {
+        limit = { NOT = { has_country_flag = afc_econ_expansion_ready } }
+        afc_econ_reset_expansion_window = yes
+        set_variable = { afc_econ_expansion_days = 0 }
+        set_variable = { afc_econ_expansion_level = 0 }
+        set_country_flag = afc_econ_expansion_ready
+    }
+    set_variable = { afc_econ_factory_gain = afc_econ_total_factories }
+    subtract_from_variable = { afc_econ_factory_gain = afc_econ_window_factories }
+    set_variable = { afc_econ_gdp_ratio = 1 }
+    if = {
+        limit = { check_variable = { afc_econ_window_gdp > 0 } }
+        set_variable = { afc_econ_gdp_ratio = afc_econ_base_gdp_m }
+        divide_variable = { afc_econ_gdp_ratio = afc_econ_window_gdp }
+    }
+    if = {
+        limit = {
+            check_variable = { afc_econ_window_award < 1 }
+            OR = {
+                check_variable = { afc_econ_factory_gain > 2 }
+                AND = {
+                    check_variable = { afc_econ_state_count > afc_econ_window_states }
+                    check_variable = { afc_econ_gdp_ratio > 1.05 }
+                }
+            }
+        }
+        set_variable = { afc_econ_window_award = 1 }
+        if = {
+            limit = { check_variable = { afc_econ_expansion_level < 2 } }
+            set_variable = { afc_econ_expansion_level = 1 }
+            set_variable = { afc_econ_expansion_days = 90 }
+        }
+    }
+    if = {
+        limit = {
+            check_variable = { afc_econ_window_award < 2 }
+            OR = {
+                check_variable = { afc_econ_factory_gain > 9 }
+                AND = {
+                    check_variable = { afc_econ_state_count > afc_econ_window_states }
+                    check_variable = { afc_econ_gdp_ratio > 1.25 }
+                }
+            }
+        }
+        set_variable = { afc_econ_window_award = 2 }
+        set_variable = { afc_econ_expansion_level = 2 }
+        set_variable = { afc_econ_expansion_days = 180 }
+    }
+    set_variable = { afc_econ_bubble = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_noncore_factories > afc_econ_core_factories } }
+        set_variable = { afc_econ_bubble = 1 }
+    }
+}
+afc_econ_expansion_output = {
+    set_variable = { afc_econ_efficiency_gain = 0 }
+    set_variable = { afc_econ_efficiency_cap = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_expansion_days > 0 } }
+        set_variable = { afc_econ_efficiency_gain = 0.1 }
+        set_variable = { afc_econ_efficiency_cap = 0.05 }
+        if = {
+            limit = { check_variable = { afc_econ_expansion_level > 1 } }
+            set_variable = { afc_econ_efficiency_gain = 0.2 }
+            set_variable = { afc_econ_efficiency_cap = 0.1 }
+        }
+    }
+    # Bubble overrides the expansion bonus instead of stacking both.
+    if = {
+        limit = { check_variable = { afc_econ_bubble > 0 } }
+        set_variable = { afc_econ_efficiency_gain = 0.15 }
+        set_variable = { afc_econ_efficiency_cap = 0.05 }
+        subtract_from_variable = { afc_econ_stability_modifier = 0.15 }
+    }
+}

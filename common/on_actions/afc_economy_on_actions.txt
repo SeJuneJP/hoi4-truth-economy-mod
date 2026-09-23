@@ -14,12 +14,13 @@ on_actions = {
             afc_econ_initialize = yes
             if = {
                 limit = { afc_econ_country = yes }
-                afc_econ_refresh_country = yes
+                afc_econ_daily_tick = yes
                 # Independent seven-day counter; does not depend on a tag surviving.
                 add_to_variable = { afc_econ_rank_days = 1 }
                 if = {
                     limit = { check_variable = { afc_econ_rank_days > 6 } }
                     afc_econ_rank_country = yes
+                    if = { limit = { has_country_flag = afc_econ_rankings_open } afc_econ_build_top_ten = yes }
                     set_variable = { afc_econ_rank_days = 0 }
                 }
             }

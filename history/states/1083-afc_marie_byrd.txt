@@ -11,6 +11,6 @@ state = {
   force_disable_resistance = { clear = no }
   buildings = { infrastructure = 1 }
  }
- provinces = { 13441 13442 13443 13448 13449 13450 13455 13456 13457 13458 13462 13463 13466 13467 }
+ provinces = { 13476 13479 13482 }
  local_supplies = 0.0
 }

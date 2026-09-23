@@ -5,10 +5,11 @@ import json
 from pathlib import Path
 import re
 import shutil
+import sqlite3
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-DIRECTORIES = ('common', 'events', 'history', 'localisation', 'map', 'interface', 'gfx')
+DIRECTORIES = ('common', 'events', 'history', 'localisation', 'map', 'interface', 'gfx', 'portraits')
 EXCLUDED = {'__pycache__', '.pytest_cache', '.map-deps', '.hoi4-validation'}
 
 
@@ -86,6 +87,20 @@ def sync_userdir(source, userdir):
         report['launcher_mod'] = str(legacy)
     else:
         report['launcher_mod'] = str(generated)
+    launcher_db = userdir / 'launcher-v2.sqlite'
+    if launcher_db.is_file():
+        runtime_path = str((moddir / 'Africa colonize').resolve())
+        database = sqlite3.connect(launcher_db)
+        try:
+            columns = {row[1] for row in database.execute('pragma table_info(mods)')}
+            if 'dirPath' in columns:
+                database.execute(
+                    "update mods set dirPath=? where lower(dirPath) like ?",
+                    (runtime_path, '%africa colonize%'))
+                report['launcher_cache_path'] = runtime_path
+            database.commit()
+        finally:
+            database.close()
     report['userdir'] = str(userdir)
     return report
 

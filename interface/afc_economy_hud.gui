@@ -3,20 +3,22 @@ guiTypes = {
         name = "afc_economy_hud"
         position = { x = -170 y = 96 }
         orientation = upper_right
-        size = { width = 42 height = 42 }
+        size = { width = 94 height = 31 }
         clipping = no
         buttonType = {
             name = "afc_economy_button"
             position = { x = 0 y = 0 }
-            quadTextureSprite = "GFX_decision_category_generic"
+            quadTextureSprite = "GFX_button_94x31"
+            buttonFont = "hoi_16mbs"
             buttonText = "afc_economy_button"
+            pdx_tooltip = "afc_economy_open_hint"
         }
     }
     containerWindowType = {
         name = "afc_economy_rankings"
-        position = { x = -520 y = 96 }
+        position = { x = -520 y = 140 }
         orientation = upper_right
-        size = { width = 500 height = 390 }
+        size = { width = 500 height = 330 }
         clipping = no
         background = {
             name = "afc_economy_rankings_background"
@@ -28,14 +30,107 @@ guiTypes = {
             font = "hoi_18mbs"
             text = "afc_economy_global_ranking"
             maxWidth = 464
-            maxHeight = 348
+            maxHeight = 30
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_rankings_warning"
+            position = { x = 170 y = 16 }
+            font = "hoi_16mbs"
+            text = "afc_economy_warning"
+            maxWidth = 270
+            maxHeight = 26
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_column_rank"
+            position = { x = 18 y = 54 }
+            font = "hoi_16mbs"
+            text = "afc_economy_column_rank"
+            maxWidth = 48
+            maxHeight = 280
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_column_country"
+            position = { x = 70 y = 54 }
+            font = "hoi_16mbs"
+            text = "afc_economy_column_country"
+            maxWidth = 165
+            maxHeight = 280
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_column_population"
+            position = { x = 370 y = 54 }
+            font = "hoi_16mbs"
+            text = "afc_economy_column_population"
+            maxWidth = 110
+            maxHeight = 280
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_column_gdp"
+            position = { x = 240 y = 54 }
+            font = "hoi_16mbs"
+            text = "afc_economy_column_gdp"
+            maxWidth = 125
+            maxHeight = 280
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_summary"
+            position = { x = 18 y = 270 }
+            font = "hoi_16mbs"
+            text = "afc_economy_summary"
+            maxWidth = 455
+            maxHeight = 50
             format = left
             alwaystransparent = yes
         }
         buttonType = {
             name = "afc_economy_rankings_close"
             position = { x = 450 y = 8 }
+            quadTextureSprite = "GFX_closebutton"
+            buttonFont = "hoi_16mbs"
             buttonText = "afc_economy_close"
+            pdx_tooltip = "afc_economy_close_hint"
+        }
+    }
+    containerWindowType = {
+        name = "afc_economy_state_view"
+        position = { x = 456 y = 180 }
+        size = { width = 260 height = 96 }
+        clipping = no
+        background = {
+            name = "afc_economy_state_view_background"
+            quadTextureSprite = "GFX_afc_economy_state_background"
+        }
+        instantTextboxType = {
+            name = "afc_economy_state_view_title"
+            position = { x = 12 y = 8 }
+            font = "hoi_18mbs"
+            text = "afc_economy_state_view_title"
+            maxWidth = 236
+            maxHeight = 24
+            format = left
+            alwaystransparent = yes
+        }
+        instantTextboxType = {
+            name = "afc_economy_state_view_values"
+            position = { x = 12 y = 38 }
+            font = "hoi_16mbs"
+            text = "afc_economy_state_view_values"
+            maxWidth = 236
+            maxHeight = 48
+            format = left
+            alwaystransparent = yes
         }
     }
 }

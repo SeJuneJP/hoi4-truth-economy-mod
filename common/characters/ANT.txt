@@ -1,0 +1,16 @@
+characters = {
+	ANT_antarctic_scientist = {
+		name = ANT_antarctic_scientist
+		portraits = {
+			army = {
+				large = GFX_portrait_ENG_james_chadwick
+			}
+		}
+		scientist = {
+			traits = { scientist_trait_nuclear_specialist }
+			skills = {
+				specialization_nuclear = 1
+			}
+		}
+	}
+}

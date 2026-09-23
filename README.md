@@ -1,8 +1,8 @@
 # 殖民地拓展
 
-## 启动修复与精简包（2026-09-22）
+## 启动修复与检查进度（2026-09-23）
 
-运行包：`build/runtime/Africa colonize`，配套 `build/runtime/africa_colonize.mod`。要直接更新启动器读取的目录，运行 `python -B tools/runtime_package.py --sync-userdir "$env:USERPROFILE/Documents/Paradox Interactive/Hearts of Iron IV"`；该命令会保留已有启动器条目名称并修正为相对路径。手动安装时只移动这两项，保留源目录备用。已定位并修复地图纹理缓冲区越界：兼容尺寸为 5632×2304，只收紧南极扩展带，原世界像素不变。另修复 PP 解析、错误地区编号、BMP 调色板头、环绕交点和港口定位。安装、增量构建与验证说明见 [启动修复](docs/antarctica/startup-repair.md)。必须新开局，旧地图版本存档不兼容。
+当前检查包为 `build/runtime-audited/Africa colonize`，配套 `build/runtime-audited/africa_colonize.mod`；旧 `build/runtime` 不是本轮修复产物。地图采用 5632×2304，完整保留原版 2048 行并追加 256 行南极，避免原省份丢失和 2240 高度省界网格越界。已修复经济按钮绑定与渲染配置、ANT 无效规则及随机科学家肖像池。源目录 115 项测试通过，隔离游戏已越过开局崩溃点并正常退出；玩法、存读档和长期回归尚未全部验收。详见 [启动修复](docs/antarctica/startup-repair.md)。需要新开局，旧地图版本存档不兼容。
 
 ## 南极洲半幅地图（2026-09-22）
 

@@ -1,0 +1,19 @@
+# The added continent needs pools for engine-generated scientists at startup.
+# A named character alone does not provide a random generation fallback.
+continent = {
+    name = antarctica
+    scientist = {
+        male = {
+            "GFX_portrait_generic_europe_male_01"
+            "GFX_portrait_generic_europe_male_02"
+            "GFX_portrait_generic_europe_male_03"
+            "GFX_portrait_generic_europe_male_04"
+        }
+        female = {
+            "GFX_portrait_generic_europe_female_01"
+            "GFX_portrait_generic_europe_female_02"
+            "GFX_portrait_generic_europe_female_03"
+            "GFX_portrait_generic_europe_female_04"
+        }
+    }
+}

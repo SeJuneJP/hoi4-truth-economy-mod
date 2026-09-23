@@ -1,7 +1,7 @@
 strategic_region = {
  id = 308
  name = "afc_region_weddell"
- provinces = { 13507 13508 13513 13514 13519 13520 13524 13525 13526 }
+ provinces = { 13514 13516 13521 13522 13527 13528 }
  weather = {
   period = {
    between = { 0.0 30.0 }

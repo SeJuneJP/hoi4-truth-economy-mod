@@ -1,12 +1,1 @@
-afc_economy_dashboard = {
-    afc_economy_state_report = {
-        icon = generic_construction
-        state_target = any_controlled_state
-        on_map_mode = map_and_decisions_view
-        target_trigger = { FROM = { is_controlled_by = ROOT } }
-        visible = { is_ai = no }
-        available = { always = no }
-        complete_effect = { }
-        ai_will_do = { factor = 0 }
-    }
-}
+afc_economy_retired = { }

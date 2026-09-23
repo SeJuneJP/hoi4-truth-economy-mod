@@ -15,14 +15,14 @@ class MapTransformTests(unittest.TestCase):
 
     def test_position_shift_preserves_ids_height_and_rotation(self):
         original = '1;naval_base;2946.00;11.63;1364.00;0.45;3838\n'
-        got = self.builder.shift_delimited(original, (4,), 768)
-        self.assertEqual(got, '1;naval_base;2946.00;11.63;2132.00;0.45;3838\n')
+        got = self.builder.shift_delimited(original, (4,), 192)
+        self.assertEqual(got, '1;naval_base;2946.00;11.63;1556.00;0.45;3838\n')
 
     def test_strait_sentinels_are_not_coordinates(self):
         original = 'From;To;Type;Through;start_x;start_y;stop_x;stop_y;name;Comment\n1;2;sea;3;-1;-1;-1;-1;;Auto\n4;5;sea;6;100;200;300;400;;Explicit\n'
-        got = self.builder.shift_delimited(original, (5,7), 768, sentinel=True)
+        got = self.builder.shift_delimited(original, (5,7), 192, sentinel=True)
         self.assertIn('1;2;sea;3;-1;-1;-1;-1;;Auto', got)
-        self.assertIn('4;5;sea;6;100;968.00;300;1168.00;;Explicit', got)
+        self.assertIn('4;5;sea;6;100;392.00;300;592.00;;Explicit', got)
 
     def test_extended_indexed_raster_keeps_palette_and_old_pixels(self):
         from PIL import Image
@@ -39,9 +39,9 @@ class MapTransformTests(unittest.TestCase):
 
     def test_approved_coast_is_below_original_map_and_clipped(self):
         import numpy as np
-        mask = self.builder.antarctic_mask(ROOT/'docs/antarctica-natural-earth.geojson',5632,2048,2816)
-        self.assertEqual(mask.shape,(768,5632))
-        self.assertFalse(mask[:150].any())
+        mask = self.builder.antarctic_mask(ROOT/'docs/antarctica-natural-earth.geojson',5632,1856,2048)
+        self.assertEqual(mask.shape,(192,5632))
+        self.assertGreater(np.count_nonzero(mask[:150]), 0)
         self.assertGreater(np.count_nonzero(mask[-1]),3000)
         self.assertTrue(mask.any())
 

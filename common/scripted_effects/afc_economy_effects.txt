@@ -28,6 +28,8 @@ afc_econ_refresh_state = {
         afc_econ_default_profile = yes
     }
     set_variable = { afc_econ_input_population = state_population_k }
+    set_variable = { afc_econ_input_population_m = state_population_k }
+    divide_variable = { afc_econ_input_population_m = 1000 }
     set_variable = { afc_econ_input_factories = building_level@industrial_complex }
     add_to_variable = { afc_econ_input_factories = building_level@arms_factory }
     set_variable = { afc_econ_input_working = non_damaged_building_level@industrial_complex }
@@ -117,6 +119,7 @@ afc_econ_refresh_country = {
             OR = {
                 NOT = { has_country_flag = afc_econ_ready }
                 NOT = { has_country_flag = afc_econ_hud_population_ready }
+                NOT = { has_country_flag = afc_econ_expansion_ready }
                 has_country_flag = afc_econ_dirty
                 NOT = { check_variable = { afc_econ_cached_state_count = afc_econ_state_count } }
             }
@@ -126,6 +129,14 @@ afc_econ_refresh_country = {
         clr_country_flag = afc_econ_dirty
         set_country_flag = afc_econ_ready
     }
+    if = {
+        limit = { NOT = { has_country_flag = afc_econ_health_ready } }
+        set_variable = { afc_econ_health = 50 }
+        set_variable = { afc_econ_health_delta = 0 }
+        set_country_flag = afc_econ_health_ready
+    }
+    afc_econ_evaluate_expansion = yes
+    afc_econ_publish_gdp = yes
     afc_econ_apply_output = yes
 }
 
@@ -137,6 +148,9 @@ afc_econ_sum_country = {
     set_variable = { afc_econ_population_m = 0 }
     set_variable = { afc_econ_effective_factories = 0 }
     set_variable = { afc_econ_working_factories = 0 }
+    set_variable = { afc_econ_total_factories = 0 }
+    set_variable = { afc_econ_core_factories = 0 }
+    set_variable = { afc_econ_noncore_factories = 0 }
     every_controlled_state = {
         # Sum millions to avoid national population overflow in fixed-point math.
         set_variable = { afc_econ_population_m = afc_econ_input_population }
@@ -147,10 +161,14 @@ afc_econ_sum_country = {
             add_to_variable = { afc_econ_captured_gdp_usd_m = PREV.afc_econ_captured_gdp_usd_m }
             add_to_variable = { afc_econ_effective_factories = PREV.afc_econ_effective_factories }
             add_to_variable = { afc_econ_working_factories = PREV.afc_econ_input_working }
+            add_to_variable = { afc_econ_total_factories = PREV.afc_econ_input_factories }
         }
         if = {
             limit = { check_variable = { afc_econ_input_core = 1 } }
-            controller = { add_to_variable = { afc_econ_core_gdp_usd_m = PREV.afc_econ_local_gdp_usd_m } }
+            controller = {
+                add_to_variable = { afc_econ_core_gdp_usd_m = PREV.afc_econ_local_gdp_usd_m }
+                add_to_variable = { afc_econ_core_factories = PREV.afc_econ_input_factories }
+            }
         }
     }
     set_variable = { afc_econ_local_gdp_usd_b = afc_econ_local_gdp_usd_m }
@@ -159,6 +177,9 @@ afc_econ_sum_country = {
     divide_variable = { afc_econ_captured_gdp_usd_b = 1000 }
     set_variable = { afc_econ_core_gdp_usd_b = afc_econ_core_gdp_usd_m }
     divide_variable = { afc_econ_core_gdp_usd_b = 1000 }
+    set_variable = { afc_econ_noncore_factories = afc_econ_total_factories }
+    subtract_from_variable = { afc_econ_noncore_factories = afc_econ_core_factories }
+    set_variable = { afc_econ_base_gdp_m = afc_econ_captured_gdp_usd_m }
     set_variable = { afc_econ_gdp_index = afc_econ_captured_gdp_usd_m }
     divide_variable = { afc_econ_gdp_index = 848.3 }
     set_variable = { afc_econ_industrial_index = afc_econ_effective_factories }
@@ -177,14 +198,62 @@ afc_econ_sum_country = {
     }
 }
 
-# National additive modifier adapter. Remove our previous contribution when
-# measuring other national bonuses, preventing compounding on daily refresh.
-# Building-specific and local construction bonuses still follow engine rules.
+# Economy health is independent from nominal GDP calibration. Damage and war
+# reduce it; an undamaged country at peace recovers gradually.
+afc_econ_update_health = {
+    set_variable = { afc_econ_health_delta = 0 }
+    if = {
+        limit = { has_war = yes }
+        subtract_from_variable = { afc_econ_health_delta = 0.05 }
+    }
+    set_variable = { afc_econ_damage_ratio = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_total_factories > 0 } }
+        set_variable = { afc_econ_damage_ratio = afc_econ_total_factories }
+        subtract_from_variable = { afc_econ_damage_ratio = afc_econ_working_factories }
+        divide_variable = { afc_econ_damage_ratio = afc_econ_total_factories }
+        multiply_variable = { afc_econ_damage_ratio = 0.5 }
+        subtract_from_variable = { afc_econ_health_delta = afc_econ_damage_ratio }
+    }
+    if = {
+        limit = {
+            AND = {
+                NOT = { has_war = yes }
+                check_variable = { afc_econ_total_factories > 0 }
+                NOT = { check_variable = { afc_econ_damage_ratio > 0 } }
+            }
+        }
+        add_to_variable = { afc_econ_health_delta = 0.03 }
+    }
+    add_to_variable = { afc_econ_health = afc_econ_health_delta }
+    clamp_variable = { var = afc_econ_health min = 0 max = 100 }
+    set_variable = { afc_econ_health_trend = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_health_delta > 0.01 } }
+        set_variable = { afc_econ_health_trend = 1 }
+    }
+    if = {
+        limit = { check_variable = { afc_econ_health_delta < -0.01 } }
+        set_variable = { afc_econ_health_trend = -1 }
+    }
+    if = {
+        limit = { NOT = { check_variable = { afc_econ_total_factories > 0 } } }
+        set_variable = { afc_econ_health = 50 }
+        set_variable = { afc_econ_health_delta = 0 }
+        set_variable = { afc_econ_health_trend = 0 }
+    }
+}
+
+# Bounded modifiers independent of nominal exchange-rate calibration.
 afc_econ_apply_output = {
-    set_variable = { afc_econ_output_delta = afc_econ_industrial_factor }
-    subtract_from_variable = { afc_econ_output_delta = 1 }
+    set_variable = { afc_econ_output_delta = afc_econ_health }
+    subtract_from_variable = { afc_econ_output_delta = 50 }
+    divide_variable = { afc_econ_output_delta = 500 }
     set_variable = { afc_econ_military_modifier = afc_econ_output_delta }
     set_variable = { afc_econ_construction_modifier = afc_econ_output_delta }
+    set_variable = { afc_econ_stability_modifier = afc_econ_output_delta }
+    set_variable = { afc_econ_war_support_modifier = afc_econ_output_delta }
+    afc_econ_expansion_output = yes
     if = {
         limit = { NOT = { has_dynamic_modifier = { modifier = afc_economy_output } } }
         add_dynamic_modifier = { modifier = afc_economy_output }
@@ -215,11 +284,14 @@ afc_econ_rank_country = {
 
 afc_econ_initialize = {
     if = {
-        limit = { NOT = { has_global_flag = afc_econ_initialized } }
+        limit = { OR = { NOT = { has_global_flag = afc_econ_initialized } NOT = { has_global_flag = afc_econ_version_2 } } }
         afc_econ_historical_profiles = yes
         set_global_flag = afc_econ_initialized
+        set_global_flag = afc_econ_version_2
         every_country = {
             limit = { afc_econ_country = yes }
+            every_controlled_state = { clr_state_flag = afc_econ_cached }
+            set_country_flag = afc_econ_dirty
             afc_econ_refresh_country = yes
         }
         every_country = {
@@ -232,6 +304,7 @@ afc_econ_initialize = {
 # The economy button is a UI-only toggle. The cache itself is refreshed by
 # on_daily and rankings are recalculated every seven days.
 afc_economy_toggle_rankings = {
+    afc_econ_build_top_ten = yes
     if = {
         limit = { has_country_flag = afc_econ_rankings_open }
         clr_country_flag = afc_econ_rankings_open
@@ -241,4 +314,180 @@ afc_economy_toggle_rankings = {
 
 afc_economy_close_rankings = {
     clr_country_flag = afc_econ_rankings_open
+}
+
+# Publish from the unscaled total, never multiply yesterday's published GDP.
+afc_econ_publish_gdp = {
+    set_variable = { afc_econ_cycle_factor = afc_econ_health }
+    divide_variable = { afc_econ_cycle_factor = 500 }
+    add_to_variable = { afc_econ_cycle_factor = 0.9 }
+    set_variable = { afc_econ_captured_gdp_usd_m = afc_econ_base_gdp_m }
+    multiply_variable = { afc_econ_captured_gdp_usd_m = afc_econ_cycle_factor }
+    set_variable = { afc_econ_captured_gdp_usd_b = afc_econ_captured_gdp_usd_m }
+    divide_variable = { afc_econ_captured_gdp_usd_b = 1000 }
+}
+
+# Called ONLY by the daily hook; refreshes and UI clicks do not advance time.
+afc_econ_daily_tick = {
+    afc_econ_expansion_clock = yes
+    set_variable = { afc_econ_previous_gdp = afc_econ_captured_gdp_usd_m }
+    afc_econ_refresh_country = yes
+    afc_econ_update_health = yes
+    afc_econ_publish_gdp = yes
+    afc_econ_apply_output = yes
+    set_variable = { afc_econ_gdp_change = afc_econ_captured_gdp_usd_m }
+    subtract_from_variable = { afc_econ_gdp_change = afc_econ_previous_gdp }
+    set_variable = { afc_econ_gdp_trend = 0 }
+    if = {
+        limit = { check_variable = { afc_econ_gdp_change > 0.001 } }
+        set_variable = { afc_econ_gdp_trend = 1 }
+    }
+    if = {
+        limit = { check_variable = { afc_econ_gdp_change < -0.001 } }
+        set_variable = { afc_econ_gdp_trend = -1 }
+    }
+}
+
+afc_econ_build_top_ten = {
+    every_country = { clr_country_flag = afc_econ_top_selected }
+    clear_global_event_target = afc_econ_top_1
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_1
+        }
+    }
+    event_target:afc_econ_top_1 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 1 }
+    }
+    clear_global_event_target = afc_econ_top_2
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_2
+        }
+    }
+    event_target:afc_econ_top_2 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 2 }
+    }
+    clear_global_event_target = afc_econ_top_3
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_3
+        }
+    }
+    event_target:afc_econ_top_3 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 3 }
+    }
+    clear_global_event_target = afc_econ_top_4
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_4
+        }
+    }
+    event_target:afc_econ_top_4 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 4 }
+    }
+    clear_global_event_target = afc_econ_top_5
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_5
+        }
+    }
+    event_target:afc_econ_top_5 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 5 }
+    }
+    clear_global_event_target = afc_econ_top_6
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_6
+        }
+    }
+    event_target:afc_econ_top_6 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 6 }
+    }
+    clear_global_event_target = afc_econ_top_7
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_7
+        }
+    }
+    event_target:afc_econ_top_7 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 7 }
+    }
+    clear_global_event_target = afc_econ_top_8
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_8
+        }
+    }
+    event_target:afc_econ_top_8 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 8 }
+    }
+    clear_global_event_target = afc_econ_top_9
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_9
+        }
+    }
+    event_target:afc_econ_top_9 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 9 }
+    }
+    clear_global_event_target = afc_econ_top_10
+    set_variable = { global.afc_econ_top_value = -1 }
+    every_country = {
+        limit = { afc_econ_country = yes has_country_flag = afc_econ_ready NOT = { has_country_flag = afc_econ_top_selected } }
+        if = {
+            limit = { check_variable = { afc_econ_captured_gdp_usd_m > global.afc_econ_top_value } }
+            set_variable = { global.afc_econ_top_value = afc_econ_captured_gdp_usd_m }
+            save_global_event_target_as = afc_econ_top_10
+        }
+    }
+    event_target:afc_econ_top_10 = {
+        set_country_flag = afc_econ_top_selected
+        set_variable = { afc_econ_gdp_rank = 10 }
+    }
 }

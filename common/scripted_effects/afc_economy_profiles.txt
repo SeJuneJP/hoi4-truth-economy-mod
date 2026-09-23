@@ -197,8 +197,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     40 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     41 = {
@@ -682,8 +682,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     137 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     138 = {
@@ -957,98 +957,98 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     192 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     193 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     194 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     195 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     196 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     197 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     198 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     199 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     200 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     201 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     202 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     203 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     204 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     205 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     206 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     207 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     208 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     209 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     210 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     211 = {
@@ -1062,243 +1062,243 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     213 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     214 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     215 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     216 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     217 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     218 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     219 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     220 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     221 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     222 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     223 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     224 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     225 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     226 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     227 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     228 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     229 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     230 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     231 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     232 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     233 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     234 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     235 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     236 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     237 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     238 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     239 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     240 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     241 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     242 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     243 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     244 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     245 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     246 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     247 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     248 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     249 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     250 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     251 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     252 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     253 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     254 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     255 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     256 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     257 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     258 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     259 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     260 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     261 = {
@@ -1307,23 +1307,23 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     262 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     263 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     264 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     265 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     266 = {
@@ -1412,8 +1412,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     283 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     284 = {
@@ -1432,8 +1432,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     287 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     288 = {
@@ -1622,8 +1622,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     325 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     326 = {
@@ -1642,13 +1642,13 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     329 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     330 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     331 = {
@@ -1752,8 +1752,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     351 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     352 = {
@@ -1982,68 +1982,68 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     397 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     398 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     399 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     400 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     401 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     402 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     403 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     404 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     405 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     406 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     407 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     408 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     409 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     410 = {
@@ -2577,8 +2577,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     516 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     517 = {
@@ -2797,208 +2797,208 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     560 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     561 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     562 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     563 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     564 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     565 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     566 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     567 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     568 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     569 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     570 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     571 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     572 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     573 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     574 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     575 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     576 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     577 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     578 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     579 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     580 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     581 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     582 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     583 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     584 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     585 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     586 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     587 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     588 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     589 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     590 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     591 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     592 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     593 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     594 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     595 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     596 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     597 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     598 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     599 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     600 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     601 = {
@@ -3007,38 +3007,38 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     602 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     603 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     604 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     605 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     606 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     607 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     608 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     609 = {
@@ -3062,53 +3062,53 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     613 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     614 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     615 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     616 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     617 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     618 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     619 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     620 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     621 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     622 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     623 = {
@@ -3182,8 +3182,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     637 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     638 = {
@@ -3217,8 +3217,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     644 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     645 = {
@@ -3252,28 +3252,28 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     651 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     652 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     653 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     654 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     655 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     656 = {
@@ -3282,8 +3282,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     657 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     658 = {
@@ -3657,8 +3657,8 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     732 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     733 = {
@@ -3707,18 +3707,18 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     742 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     743 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     744 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     745 = {
@@ -3727,58 +3727,58 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     746 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     747 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     748 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     749 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     750 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     751 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     752 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     753 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     754 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     755 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     756 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     757 = {
@@ -3792,13 +3792,13 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     759 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     760 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     761 = {
@@ -4082,93 +4082,93 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     817 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     818 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     819 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     820 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.120 }
         set_state_flag = afc_econ_profile
     }
     821 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     822 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     823 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     824 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     825 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     826 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     827 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     828 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     829 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     830 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     831 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     832 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     833 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     834 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     835 = {
@@ -4367,48 +4367,48 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     874 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     875 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     876 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     877 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     878 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     879 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     880 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     881 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     882 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 45.000 }
+        set_variable = { afc_econ_productivity = 0.800 }
         set_state_flag = afc_econ_profile
     }
     883 = {
@@ -5157,58 +5157,58 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     1032 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1033 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1034 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1035 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1036 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1037 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1038 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1039 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1040 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1041 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1042 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1043 = {
@@ -5217,18 +5217,18 @@ afc_econ_historical_profiles = {
         set_state_flag = afc_econ_profile
     }
     1044 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1045 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1046 = {
-        set_variable = { afc_econ_person_value = 68.000 }
-        set_variable = { afc_econ_productivity = 1.000 }
+        set_variable = { afc_econ_person_value = 20.000 }
+        set_variable = { afc_econ_productivity = 0.350 }
         set_state_flag = afc_econ_profile
     }
     1047 = {

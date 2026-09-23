@@ -1,7 +1,7 @@
 strategic_region = {
  id = 312
  name = "afc_region_victoria"
- provinces = { 13606 13608 13609 13610 13613 13615 13616 13617 13621 13623 13625 13629 13631 }
+ provinces = { 13599 13600 13605 13607 13612 }
  weather = {
   period = {
    between = { 0.0 30.0 }

@@ -68,16 +68,73 @@ class GameEconomyTests(unittest.TestCase):
         w.call('afc_econ_refresh_country',c)
         self.assertEqual(target.values['afc_econ_input_factories'],3)
 
-    def test_output_adapter_does_not_compound_and_preserves_external_bonuses(self):
-        w=World();c=w.country('USA');w.state(c,pop=300000,c=2)
+    def test_refresh_does_not_advance_health_or_compound_output(self):
+        w=World();c=w.country('JAP');w.state(c,productivity=.239)
+        w.call('afc_econ_refresh_country',c)
+        c.values['afc_econ_health']=Decimal(75)
         c.base['industrial_capacity_factory']=Decimal('.4')
-        c.base['production_speed_buildings_factor']=Decimal('.2')
-        for _ in range(30):w.call('afc_econ_refresh_country',c)
-        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('-.25'))
-        self.assertEqual(c.values['afc_econ_construction_modifier'],Decimal('-.25'))
+        for _ in range(30): w.call('afc_econ_refresh_country',c)
+        self.assertEqual(c.values['afc_econ_health'],75)
+        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('.05'))
         c.base['industrial_capacity_factory']=Decimal('.6')
         w.call('afc_econ_refresh_country',c)
-        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('-.25'))
+        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('.05'))
+
+    def test_low_nominal_gdp_does_not_penalize_japan_or_reward_population(self):
+        w=World()
+        for tag,prod in [('JAP',.239),('CHI',.35),('SOV',.8),('MON',.12)]:
+            c=w.country(tag);w.state(c,pop=10000000,productivity=prod)
+            w.call('afc_econ_refresh_country',c)
+            self.assertEqual(c.values['afc_econ_military_modifier'],0,tag)
+            self.assertEqual(c.values['afc_econ_stability_modifier'],0,tag)
+
+    def test_war_bombing_repairs_and_peace_affect_actual_gdp(self):
+        w=World();c=w.country('JAP');s=w.state(c)
+        w.call('afc_econ_refresh_country',c)
+        start=c.values['afc_econ_captured_gdp_usd_m']
+        c.at_war=True
+        w.call('afc_econ_daily_tick',c)
+        war=c.values['afc_econ_captured_gdp_usd_m']
+        self.assertLess(war,start)
+        self.assertEqual(c.values['afc_econ_gdp_trend'],-1)
+        s.values['non_damaged_building_level@industrial_complex']=Decimal(0)
+        w.call('afc_econ_daily_tick',c)
+        damaged=c.values['afc_econ_captured_gdp_usd_m']
+        self.assertLess(damaged,war)
+        s.values['non_damaged_building_level@industrial_complex']=Decimal(2)
+        c.at_war=False
+        w.call('afc_econ_daily_tick',c)
+        self.assertGreater(c.values['afc_econ_captured_gdp_usd_m'],damaged)
+        self.assertEqual(c.values['afc_econ_gdp_trend'],1)
+
+    def test_health_bounds_and_stable_at_equilibrium(self):
+        w=World();c=w.country('USA');w.state(c)
+        w.call('afc_econ_refresh_country',c)
+        c.values['afc_econ_health']=Decimal(100)
+        for _ in range(2): w.call('afc_econ_daily_tick',c)
+        self.assertEqual(c.values['afc_econ_health'],100)
+        self.assertEqual(c.values['afc_econ_gdp_trend'],0)
+        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('.1'))
+        c.values['afc_econ_health']=Decimal(0);c.at_war=True
+        w.call('afc_econ_daily_tick',c)
+        self.assertEqual(c.values['afc_econ_health'],0)
+        self.assertEqual(c.values['afc_econ_military_modifier'],Decimal('-.1'))
+
+    def test_top_ten_sorts_all_countries_with_ties_and_rebuilds(self):
+        w=World()
+        for i in range(12):
+            c=w.country('C'+str(i));w.state(c,pop=400000+i*10000)
+            w.call('afc_econ_refresh_country',c)
+        w.countries[11].values['afc_econ_captured_gdp_usd_m']=w.countries[10].values['afc_econ_captured_gdp_usd_m']
+        w.call('afc_econ_build_top_ten',w.countries[0])
+        selected=[w.targets['afc_econ_top_'+str(i)] for i in range(1,11)]
+        self.assertEqual(len(set(selected)),10)
+        self.assertEqual(selected,sorted(w.countries,key=lambda c:c.values['afc_econ_captured_gdp_usd_m'],reverse=True)[:10])
+        selected[0].exists=False
+        w.countries[0].values['afc_econ_captured_gdp_usd_m']=Decimal(99999)
+        w.call('afc_econ_build_top_ten',w.countries[0])
+        self.assertIs(w.targets['afc_econ_top_1'],w.countries[0])
+        self.assertNotIn(selected[0],w.targets.values())
 
     def test_dockyards_are_excluded_and_no_factory_population_is_not_zero(self):
         w=World();c=w.country('USA');s=w.state(c,pop=400000,c=0,person=15)

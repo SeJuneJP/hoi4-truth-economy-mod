@@ -1,5 +1,5 @@
 capital = 1085
-set_research_slots = 0
+set_research_slots = 1
 set_stability = 1
 set_war_support = 0
 set_popularities = { neutrality = 100 }

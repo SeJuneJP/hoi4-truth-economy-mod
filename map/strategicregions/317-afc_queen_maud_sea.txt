@@ -1,7 +1,7 @@
 strategic_region = {
  id = 317
  name = "afc_region_queen_maud_sea"
- provinces = { 13527 13528 13529 13531 13534 13535 13536 13540 13541 13542 13546 13547 13549 }
+ provinces = { 13529 13530 13531 13532 13535 13536 13537 13538 13539 13542 13543 13544 13549 13550 13551 13552 13555 }
  naval_terrain = ocean
  weather = {
   period = {

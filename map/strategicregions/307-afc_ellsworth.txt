@@ -1,7 +1,7 @@
 strategic_region = {
  id = 307
  name = "afc_region_ellsworth"
- provinces = { 13472 13473 13477 13478 13479 13483 13487 13490 13493 13499 13501 }
+ provinces = { 13503 13508 13509 }
  weather = {
   period = {
    between = { 0.0 30.0 }
