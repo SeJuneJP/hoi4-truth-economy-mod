@@ -12,3 +12,6 @@ tools/.hoi4-validation/
 # Local editor artifacts
 tools/focus-editor/node_modules/
 tools/focus-editor/test-results/
+
+# Generated Steam Workshop package
+/workshop-upload/
