@@ -15,3 +15,7 @@ tools/focus-editor/test-results/
 
 # Generated Steam Workshop package
 /workshop-upload/
+
+# Local SteamCMD upload helpers
+docs/workshop-upload.md
+tools/upload_workshop.ps1
